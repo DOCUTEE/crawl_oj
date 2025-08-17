@@ -1,0 +1,889 @@
+[
+    {
+        "title": "DP_04",
+        "link": "https://uteoj.vn/solve/7259fb53-7e81-4666-b895-eca264b6883b/details",
+        "content": "Bài 4  Bạn đang tư vấn cho một công ty đầu tư nhỏ chuyên sâu về tính toán và họ có loại vấn đề sau mà  họ muốn giải quyết hết lần này đến lần khác. Một ví dụ điển hình của vấn đề này là như sau. Họ  đang thực hiện một mô phỏng trong đó họ xem xét  𝑛  ngày liên tiếp của một cổ phiếu nhất định,  tại một thời điểm nào đó trong quá khứ. Hãy đánh số các ngày  𝑖  = 1,2, ⋯ , 𝑛 ;  đối với mỗi ngày  𝑖 , họ  có giá  𝑝 ( 𝑖 ) cho mỗi cổ phiếu vào ngày đó. (Để đơn giản, chúng ta sẽ giả định rằng giá đã được cố  định trong mỗi ngày.) Giả sử trong khoảng thời gian này, họ muốn mua 1000 cổ phiếu vào một  ngày nào đó và bán tất cả những cổ phiếu này vào một ngày (sau đó). Họ muốn biết: Khi nào họ  nên mua và khi nào họ nên bán để kiếm được nhiều tiền nhất có thể? (Nếu không có cách nào để  kiếm tiền trong  𝑛  ngày, bạn nên báo cáo điều này.)  Ví dụ, với  𝑛  = 3, 𝑝 (1) = 9, 𝑝 (2) = 1, 𝑝 (3) = 5 thì bạn nên trả về “mua vào ngày 2, bán vào ngày 3”  (mua vào ngày 2 và bán vào ngày 3 có nghĩa là họ sẽ kiếm được 4 đô la cho mỗi cổ phiếu, mức  tối đa có thể trong khoảng thời gian đó).  Input.  - Dòng đầu tiên chứa chứa số nguyên n, là số lượng ngày.  - Dòng thứ hai chứa n số nguyên p[1], p[2], ..., p[n] là là giá cổ phiếu của từng ngày.  Output.  - Một số nguyên duy nhất là số tiền lớn nhất có thể kiếm được, nếu không có cách nào để  kiếm được tiền, hãy in ra 0.  Giới hạn.  - 2 ≤ n ≤ 50000.  - 1 ≤ a[i] ≤ 100000 với 1 ≤ i ≤ n.  Input  Output  5  5 3 7 1 6  5  5  10 8 6 4 2  0 ",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 161,
+        "number_solved": 153,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 20
+    },
+    {
+        "title": "DP_03",
+        "link": "https://uteoj.vn/solve/7fc2f13b-9f73-4196-9567-fbb3518cb7de/details",
+        "content": "Bài 3 Trong một trình xử lý văn bản, mục tiêu của in đẹp (pretty-printing) là lấy văn bản có lề phải  không đều, như thế này, Call me Ishmael.  Some years ago, never mind how long precisely, having little or no money in my purse,  and nothing particular to interest me on shore,  I thought I would sail about a little and see the watery part of the world.  Và biến nó thành văn bản có lề phải càng “đều” càng tốt, như  thế này.  Call me Ishmael. Some years ago, never mind how long precisely, having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. Để làm cho điều này đủ chính xác để chúng ta bắt đầu suy nghĩ về cách viết một máy in đẹp cho  văn bản, chúng ta cần tìm ra ý nghĩa của lề phải là “đều”. Vì vậy, giả sử văn bản của chúng ta bao  gồm một chuỗi từ,  𝑊  = { 𝑤 1 , 𝑤 2 , ⋯ , 𝑤 𝑛 }, trong đó wi bao gồm các ký tự  𝑐 𝑖 . Chúng ta có độ dài dòng  tối đa là  𝐿 . Chúng ta sẽ giả sử chúng ta có một phông chữ có chiều rộng cố định và bỏ qua các vấn  đề về dấu câu hoặc dấu gạch nối. Định dạng của  𝑊  bao gồm phân vùng các từ trong W thành các dòng. Trong các từ được gán cho  một dòng, phải có một khoảng trắng sau mỗi từ ngoại trừ từ cuối cùng; và do đó, nếu  𝑤 𝑗 , 𝑤 𝑗 +1 , ⋯ , 𝑤 𝑘 được gán cho một dòng, thì chúng ta sẽ có",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 120,
+        "number_solved": 110,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "DP_02",
+        "link": "https://uteoj.vn/solve/a1c9f3bb-2aa9-4f15-afe9-c4075dcfefb7/details",
+        "content": "Bài 2 Giả sử bạn đang điều hành một doanh nghiệp tư vấn nhẹ  - chỉ có bạn, hai cộng sự và một số thiết  bị thuê. Khách hàng của bạn được phân bổ giữa Bờ Đông và Bờ Tây, và điều này dẫn đến câu hỏi  sau. M ỗ i tháng, b ạ n có th ể đi ề u hành doanh nghi ệ p c ủ a mình t ừ m ộ t văn phòng  ở New York (NY) ho ặ c  t ừ m ộ t văn phòng  ở San Francisco (SF). Trong tháng  𝑖 , b ạ n s ẽ ph ả i ch ị u chi phí ho ạ t đ ộ ng là Ni  n ế u b ạ n đi ề u hành doanh nghi ệ p ngoài NY; b ạ n s ẽ ph ả i ch ị u chi phí ho ạ t đ ộ ng là  𝑆 𝑖 nếu bạn điều  hành doanh nghiệp ngoài SF. (Điều này phụ thuộc vào sự phân bổ nhu cầu của khách hàng trong  tháng đó.) Tuy nhiên, n ế u b ạ n đi ề u hành doanh nghi ệ p ngoài m ộ t thành ph ố trong tháng  𝑖 , r ồ i ngoài thành  ph ố kia trong tháng  𝑖 + 1, thì b ạ n ph ả i ch ị u chi phí di chuy ể n c ố đ ị nh là  𝑀 để chuyển đổi văn  phòng cơ sở. V ớ i chu ỗ i  𝑛 tháng, m ộ t k ế ho ạ ch là chu ỗ i  𝑛 đ ị a đi ể m  - m ỗ i đ ị a đi ể m b ằ ng v ớ i NY ho ặ c SF  - sao  cho đ ị a đi ể m th ứ 𝑖 ch ỉ ra thành ph ố mà b ạ n s ẽ đ ặ t tr ụ s ở vào tháng th ứ 𝑖 . Chi phí c ủ a m ộ t k ế ho ạ ch  là t ổ ng chi phí ho ạ t đ ộ ng cho m ỗ i tháng trong  𝑛 tháng, c ộ ng v ớ i chi phí di chuy ể n là  𝑀 cho mỗi  lần bạn chuyển đổi thành phố. Kế hoạch có thể bắt đầu ở bất kỳ thành phố nào. Bài toán.  Cho giá tr ị chi phí di chuy ể n  𝑀 và chu ỗ i chi phí ho ạ t đ ộ ng  𝑁 1 , ⋯ , 𝑁 𝑛 và  𝑆 1 , ⋯ , 𝑆 𝑛 , hãy tìm  một kế hoạch có chi phí tối thiểu. (Kế hoạch như vậy sẽ được gọi là tối ưu.) Ví d ụ .  Gi ả s ử 𝑛 = 4, 𝑀 = 10 và chi phí hoạt động được đưa ra bởi bảng sau. Month 1 Month 2 Month 3 Month 4 NY 1 3 20 30 SF 50 20 2 4 Sau đó, kế hoạch chi phí tối thiểu sẽ là chuỗi các địa điểm [NY, NY, SF, SF], với tổng chi phí là  1+3+2+4+10=20, trong đó số hạng cuối cùng của 10 phát sinh vì bạn thay đổi địa điểm một lần. Input. - Dòng đầu tiên chứa số nguyên n và m, là số lượng tháng trong kế hoạch và chi phí đổi địa  điểm. - Dòng thứ hai chứa n số nguyên A[1], ..., A[n], số thứ i là chi phí hoạt động tại NY. - Dòng thứ hai chứa m số nguyên B[1], ..., B[n],, số thứ i là chi phí hoạt động tại SF. Output.",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 222,
+        "number_solved": 214,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Nên dùng Heap hay Red-black tree đây?",
+        "link": "https://uteoj.vn/solve/4b6bfaac-4eac-4631-9f96-42b2a90a5ceb/details",
+        "content": "Đ ề b ài : N ên d ùng Heap hay  Red - black tr ee  đ ây? B ạ n  đ ư ợ c cung c ấ p m ộ t m ả ng s ố nguy ên A g ồ m N ph ầ n t ử v à hai s ố nguy ên  x v à k. B ạ n c ó th ể th ự c hi ệ n thao t ác  sau  đ ây b ấ t k ể s ố l ầ n ( c ó th ể l à  kh ông l ầ n) :  - T ăng ho ặ c gi ả m b ấ t k ỳ ph ầ n t ử n ào c ủ a A  đi 1. X ác  đ ị nh s ố l ầ n thao t ác c ầ n th ự c hi ệ n  ít nh ấ t  đ ể c ó k m ả ng con c ó  k ích th ư ớ c x g ồ m c ác ph ầ n t ử li ên ti ế p , m à c ác  m ả ng con n ày kh ông giao  nhau , m à t ấ t c ả c ác ph ầ n t ử trong t ừ ng m ả ng con l à gi ố ng nhau. Đ ầ u v ào : - D òng  đ ầ u ti ên g ồ m  ba s ố ngu y ên d ương N, x, k. - D òng ti ế p theo g ồ m N s ố nguy ên l à c ác ph ầ n t ử c ủ a m ả ng A. Đ ầ u ra :  - Y êu c ầ u c ủ a b ài to án R àn g bu ộ c : - 2  ≤ N  ≤ 10 5 - 2  ≤ x  ≤ N - 1  ≤ k  ≤ 15 - - 10 6 ≤ A i ≤ 10 6 - 2  ≤ x * k ≤ N V í d ụ :  Đ ầ u v ào Đ ầ u ra Gi ả i th ích 9 3 2 5  - 2 1 3 7 3 6 4  - 1 8 Bi ế n  đ ổ i th ành [5, 1, 1, 1, 7,  4 ,  4 , 4,  - 1 6 2 2 9  - 2  - 2  - 2 1 5 3 Bi ế n  đ ổ i th ành [9,  - 2,  - 2,  - 2,  - 2, 5]",
+        "categories": [
+            "datastructures",
+            "dynamic-programming"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 6,
+        "number_solved": 3,
+        "course": "Olympic Tin Học",
+        "point": 500
+    },
+    {
+        "title": "DP_01",
+        "link": "https://uteoj.vn/solve/e97904e6-c1e2-43a4-a3d4-f5d41b9ebeca/details",
+        "content": "Đề bài Bạn đang là một công nhân viên của một văn phòng tại HCMUTE, bạn sẽ được làm việc trong  n  tuần, mỗi tuần bạn được quyền lựa chọn một trong ba cách làm việc: Đầu vào Hàng đầu tiên chứa một số  n ( 2 ≤ n ≤ 1 0 0 0 0 ) , số tuần làm việc. Hàng tiếp theo chứa  n  số nguyên  L i ( 2 ≤ L i ≤ 1 0 0 ) , số tiền được nhận khi làm việc nhẹ. Hàng tiếp theo chứa  n  số nguyên  H i ( 2 ≤ H i ≤ 1 0 0 ) , số tiền được nhận khi làm việc căng thẳng. Đầu ra In ra số tiền bạn có thể kiếm được nhiều nhất. Ví dụ Input Output 3 46 10 50 17 95 77 145 Giải thích:  Bạn lựa chọn nghỉ làm tuần đầu cho thư giãn, làm căng thẳng ở tuần hai và làm việc nhẹ ở tuần ba. Làm công việc nhẹ  →  nhận được  L i  đô. Làm công việc căng thẳng  →  nhận được  H i  đô, nhưng tuần trước đó (tuần  i − 1  ) phải nghỉ. Không làm gì cả  →  nhận được 0 đô. Mục tiêu của bạn sẽ cố gắng làm việc trong  n  tuần và nhận được nhiều tiền nhất có thể.",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 266,
+        "number_solved": 231,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 400
+    },
+    {
+        "title": "Greedy_7",
+        "link": "https://uteoj.vn/solve/f45c4005-915b-4dcf-8905-1cf9ac71fe6c/details",
+        "content": "Công cụ tìm kiếm tiếng Tây Ban Nha cực kỳ phổ biến El Goog cần thực hiện một lượng tính toán  lớn mỗi lần biên dịch lại chỉ mục (index) của nó. May mắn thay, công ty có sẵn một siêu máy tính  lớn duy nhất, cùng với nguồn cung cấp PC cao cấp về cơ  bản là không giới hạn. H ọ đã chia t ổ ng th ể tính toán thành  𝑛 công vi ệ c riêng bi ệ t, đư ợ c dán nhãn  𝐽 1 , 𝐽 2 , ⋯ , 𝐽 𝑛 , có th ể đư ợ c  th ự c hi ệ n hoàn toàn đ ộ c l ậ p v ớ i nhau. M ỗ i công vi ệ c bao g ồ m hai giai đo ạ n: đ ầ u tiên c ầ n đư ợ c x ử lý trư ớ c trên siêu máy tính, sau đó c ầ n hoàn thành trên m ộ t trong các PC. Gi ả s ử r ằ ng công vi ệ c  𝐽 𝑖 c ầ n  𝑝 𝑖 giây th ự c hi ệ n trên siêu máy tính, ti ế p theo là  𝑓 𝑖 giây th ự c hi ệ n trên PC. Có ít nh ấ t  𝑚 ,( 𝑚 ≥  𝑛 ) PC khả dụng tại cơ sở, nên việc hoàn thành các công việc có thể được thực hiện hoàn toàn  song song  - t ất cả các công việc có thể được xử lý cùng một lúc. Tuy nhiên, siêu máy tính chỉ có  thể làm việc trên một công việc duy nhất tại một thời điểm, vì vậy các nhà quản lý hệ thống cần  phải đưa ra thứ tự để đưa các công việc vào siêu máy tính. Ngay khi công việ c đầu tiên theo thứ  tự được thực hiện trên siêu máy tính, nó có thể được chuyển giao cho PC để hoàn thành; tại thời  điểm đó, công việc thứ hai có thể được đưa vào siêu máy tính; khi công việc thứ hai được thực  hiện trên siêu máy tính, nó có thể tiến hành t rên PC bất kể công việc đầu tiên đã hoàn thành hay  chưa (vì các PC làm việc song song), và cứ tiếp tục như vậy. Giả sử rằng một lịch trình là thứ tự các công việc cho siêu máy tính và thời gian hoàn thành của  lịch trình là thời gian sớm nhất mà tất cả các công việc sẽ hoàn tất xử lý trên PC. Đây là một số  lượng quan trọng cần giảm thiểu, vì nó xác định tốc độ El Goo g có thể tạo ra một chỉ mục mới. Hãy thiết kế một thuật toán có thời gian đa thức để tìm ra một lịch trình có thời gian hoàn thành  càng nhỏ càng tốt. a. Lựa chọn tham (greedy choice) cho bài toán là gì? b. Chứng minh lựa chọn tham này sẽ dẫn tới lời giải tối ưu cho bài toán. c. Cung cấp mã giả để hiện thực bài toán và ước tính độ phức tạp của nó. Input. - Dòng đầu tiên chứa 1 số nguyên là số lượng công việc cần xử lý. - N dòng tiếp theo, mỗi dòng chứa 2 số nguyên J[i], F[i] lần lượt là thời gian thực hiện trên  siêu máy tính và trên PC của công việc thứ i. Output. - Một số nguyên duy nhất là  lịch trình có thời gian hoàn thành nhỏ nhất . Giới hạn. - 2 ≤  n  ≤ 100 . - 1 ≤ J [1] , F [ i ]  ≤ 1000. Input Output",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 166,
+        "number_solved": 150,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Greedy_6",
+        "link": "https://uteoj.vn/solve/3b5c835c-ee52-46e4-b494-a5f635071e24/details",
+        "content": "Bạn của bạn đang làm cố vấn trại hè, và anh ấy phụ trách tổ chức các hoạt động cho một nhóm  trại viên trung học cơ sở. Một trong các kế hoạch của anh ấy là bài tập ba môn phối hợp mini  sau: mỗi thí sinh phải bơi 20 vòng trong hồ bơi, sau đó đạp xe  10 km, rồi chạy 3 km. Kế hoạch là  cho các thí sinh ra ngoài theo cách xen kẽ, thông qua quy tắc sau: các thí sinh phải sử dụng hồ  bơi từng người một. Nói cách khác, thí sinh đầu tiên sẽ bơi 20 vòng, ra ngoài và bắt đầu đạp xe.  Ngay khi người đầu tiên ra kh ỏi hồ bơi, thí sinh thứ hai bắt đầu bơi 20 vòng; ngay khi người đó  ra ngoài và bắt đầu đạp xe, thí sinh thứ ba bắt đầu bơi và tiếp tục như vậy) M ỗ i thí sinh trong  𝑛 thí sinh có th ể có th ờ i gian bơi d ự ki ế n (th ờ i gian d ự ki ế n đ ể hoàn thành 20  vòng), th ờ i gian đ ạ p xe d ự ki ế n (th ờ i gian d ự ki ế n đ ể hoàn thành 10 km đ ạ p xe) và th ờ i gian ch ạ y  d ự ki ế n  (th ờ i  gian  đ ể hoàn  thành  3  km  ch ạ y)  không  gi ố ng  nhau  đư ợ c  mô  t ả b ở i  b ộ ba  ( 𝑠 [ 𝑖 ], 𝑏 [ 𝑖 ], 𝑟 [ 𝑖 ]). Bạn của bạn muốn quyết định lịch trình cho cuộc thi ba môn phối hợp: thứ tự sắp  xếp các lần xuất phát của thí sinh. Giả sử thời gian hoàn thành lịch trình là thời gian sớm nhất mà  tất cả thí sinh sẽ hoàn thành  cả ba chặng của cuộc thi ba môn phối hợp, giả sử mỗi người dành  chính xác thời gian bơi, đạp xe và chạy dự kiến của mình cho ba phần. (Một lần nữa, lưu ý rằng  những người tham gia có thể đạp xe và chạy cùng lúc, nhưng tối đa chỉ có một người có thể ở  trong hồ bơi vào bất kỳ lúc nào.) Thứ tự tốt nhất để cử người ra ngoài là gì, nếu một người muốn  toàn bộ cuộc thi kết thúc sớm nhất có thể? Chính xác hơn, hãy đưa ra một thuật toán hiệu quả tạo  ra một lịch trình có thời gian hoàn thành càng ngắn càng tốt. a. Lựa chọn tham (greedy choice) cho bài toán là gì? b. Chứng minh lựa chọn tham này sẽ dẫn tới lời giải tối ưu cho bài toán. c. Cung cấp mã giả để hiện thực bài toán và ước tính độ phức tạp của nó. Input. - Dòng đầu tiên chứa số nguyên  n là số lượng thí sinh. - N dòng tiếp theo, mỗi dòng chứa 3 số nguyên s[i], b[i], r[i], lần lượt là thời gian bơi, thời  gian đạp xe và thời gian chạy của thí sinh thứ i. Output. - Một số nguyên duy nhất là thời gian hoàn thành ngắn nhất của tất cả thí sinh. Giới hạn. - 2 ≤ n ≤ 100. - 1 ≤ s[i], b[i], r[i] ≤ 1000, với 1 ≤ i ≤ n. Input Output 3 20 40 50 30 20 10 40 30 20 120 3 20 40 50 130",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 177,
+        "number_solved": 166,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 120
+    },
+    {
+        "title": "Greedy_8",
+        "link": "https://uteoj.vn/solve/ffe6ac42-cceb-446f-bce6-80d2e1557870/details",
+        "content": "Gi ả s ử b ạ n có  𝑛 lu ồ ng video c ầ n đư ợ c g ử i, l ầ n lư ợ t, qua m ộ t liên k ế t truy ề n thông. Lu ồ ng  𝑖 bao g ồ m t ổ ng s ố bit bi  c ầ n đư ợ c g ử i, v ớ i t ố c đ ộ không đ ổ i, trong kho ả ng th ờ i gian  𝑡 𝑖 giây. B ạ n không th ể g ử i hai lu ồ ng cùng lúc, vì v ậ y b ạ n  c ầ n xác đ ị nh l ị ch trình cho các lu ồ ng: th ứ t ự g ử i chúng. B ấ t k ể th ứ t ự nào b ạ n ch ọ n, không th ể có b ấ t k ỳ đ ộ tr ễ nào  gi ữ a th ờ i đi ể m k ế t thúc c ủ a m ộ t lu ồ ng và th ờ i đi ể m b ắ t đ ầ u c ủ a lu ồ ng ti ế p theo. Gi ả s ử l ị ch trình c ủ a b ạ n b ắ t đ ầ u t ạ i  th ờ i đi ể m 0 (và do đó k ế t thúc t ạ i th ờ i đi ể m ∑ 𝑛 𝑖 =1  𝑡 𝑖 , b ấ t k ể th ứ t ự nào b ạ n ch ọ n). Gi ả s ử r ằ ng t ấ t c ả các giá tr ị 𝑏 𝑖 và  𝑡 𝑖 đều là số nguyên dương. Bây gi ờ , vì b ạ n ch ỉ là m ộ t ngư ờ i dùng, liên k ế t không mu ố n b ạ n chi ế m quá nhi ề u băng thông, vì v ậ y nó áp đ ặ t ràng  bu ộ c sau, s ử d ụ ng tham s ố c ố đ ị nh  𝑟 : ( ∗ ) Đ ố i v ớ i m ỗ i s ố t ự nhiên  𝑡 > 0, t ổ ng s ố bit b ạ n g ử i trong kho ả ng th ờ i gian t ừ 0 đ ế n  𝑡 không đư ợ c vư ợ t quá  𝑟𝑡 . Lưu ý rằng ràng buộc này chỉ áp dụng cho các khoảng thời gian bắt đầu từ 0, không áp dụng cho các khoảng thời  gian bắt đầu từ bất kỳ giá trị nào khác. Chúng ta nói rằng một lịch trình là hợp lệ nếu nó thỏa mãn ràng buộc ( ∗ ). Bài toán . Cho m ộ t t ậ p h ợ p  𝑛 lu ồ ng, m ỗ i lu ồ ng đư ợ c ch ỉ đ ị nh b ở i s ố lư ợ ng bit  𝑏 𝑖 và th ờ i lư ợ ng  𝑡 𝑖 c ủ a nó, cũng như  tham s ố liên k ế t  𝑟 , hãy xác định liệu có tồn tại một lịch trình hợp lệ hay không. Ví d ụ . Gi ả s ử chúng ta có  𝑛 = 3 luồng, với ( 𝑏 1 , 𝑡 1 ) = (2000,1),( 𝑏 2 , 𝑡 2 ) = (6000,2),( 𝑏 3 , 𝑡 3 ) = (2000,1), và gi ả s ử tham s ố c ủ a liên k ế t là  𝑟 = 5000. Khi đó, lịch trình chạy các luồng theo thứ tự 1, 2, 3 là hợp lệ, vì ràng buộc  ( ∗ ) được thỏa mãn: • 𝑡 = 1: toàn bộ luồng đầu tiên đã được gửi và 2000 < 5000 * 1 • 𝑡 = 2: một nửa luồng thứ hai cũng đã được gửi và 2000 + 3000 < 5000 * 2 • Các phép tính tương t ự gi ữ nguyên cho  𝑡 = 3 và  𝑡 = 4. a. Xem xét yêu cầu sau: Yêu c ầ u: T ồ n t ạ i m ộ t l ị ch trình h ợ p l ệ n ế u và ch ỉ n ế u m ỗ i lu ồ ng  𝑖 thỏa mãn  𝑏 𝑖 ≤  𝑟𝑡 𝑖 . Quyết định xem bạn nghĩ rằng tuyên bố là đúng hay sai và đưa ra bằng chứng cho tuyên bố hoặc phủ định của nó. b. Đưa ra m ộ t thu ậ t toán l ấ y m ộ t t ậ p h ợ p  𝑛 lu ồ ng, m ỗ i lu ồ ng đư ợ c ch ỉ đ ị nh b ở i s ố bit  𝑏 𝑖 và th ờ i lư ợ ng  𝑡 𝑖 , cũng  như tham s ố liên k ế t  𝑟 , và xác đ ị nh xem có t ồ n t ạ i m ộ t l ị ch trình h ợ p l ệ hay không. Th ờ i gian ch ạ y c ủ a thu ậ t toán  c ủ a b ạ n ph ả i là đa th ứ c theo  𝑛 . - Input . Dòng đầu tiên chứa 2 số nguyên n, r. N dòng ti ế p theo, m ỗ i dòng ch ứ a 2 s ố nguyên  𝑏 𝑖 và  𝑡 𝑖 lần lượt là số lượng bit và thời lượng của luồng thứ i - Output . Nếu tồn tại lịch trình hợp lệ thì in ra ‘YES’, ngược lại in ra ‘NO’. - Giới hạn . 1 ≤ n ≤ 100. 1 ≤ r ≤ 10000. 1 ≤  b [i] ≤ 10000 với 1 ≤ i ≤ n. 1 ≤  t [i] ≤ 100 với 1 ≤ i ≤ n.",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 143,
+        "number_solved": 116,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "Greedy_4",
+        "link": "https://uteoj.vn/solve/9362ccd3-7a02-44da-a1c3-22b9eb029a60/details",
+        "content": "M ộ t s ố b ạ n c ủ a b ạ n đã tham gia vào lĩnh v ự c khai thác d ữ li ệ u chu ỗ i th ờ i gian đang phát tri ể n  m ạ nh, trong đó ngư ờ i ta tìm ki ế m các m ẫ u trong chu ỗ i s ự ki ệ n x ả y ra theo th ờ i gian. Các giao  d ị ch mua t ạ i sàn giao d ị ch ch ứ ng khoán (nh ữ ng gì đang đư ợ c mua) là m ộ t ngu ồ n d ữ li ệ u có th ứ t ự t ự nhiên theo th ờ i gian. V ớ i m ộ t chu ỗ i  𝑆 gồm các sự kiện như vậy, bạn của bạn muốn có một  cách hiệu quả để phát hiện ra một số “mẫu” nhất định trong đó, ví dụ, họ có thể muốn biết liệu  bốn sự kiện  mua Yahoo, mua eBay, mua Yahoo,  mua Oracle . có x ả y ra trong chu ỗ i  𝑆 này theo th ứ t ự nhưng không nh ấ t thi ế t ph ả i liên ti ế p hay không. H ọ b ắ t  đ ầ u b ằ ng m ộ t t ậ p h ợ p các s ự ki ệ n có th ể x ả y ra (ví d ụ : các giao d ị ch có th ể x ả y ra) và m ộ t chu ỗ i  𝑆 g ồ m  𝑛 s ự ki ệ n này. M ộ t s ự ki ệ n nh ấ t đ ị nh có th ể x ả y ra nhi ề u l ầ n trong  𝑆 (ví d ụ : c ổ phi ế u Yahoo  có th ể đư ợ c mua nhi ề u l ầ n trong chu ỗ i  𝑆 ). Chúng ta s ẽ nói r ằ ng m ộ t chu ỗ i  𝑆 ′  là m ộ t chu ỗ i con c ủ a  𝑆 n ế u có cách xóa m ộ t s ố s ự ki ệ n nh ấ t đ ị nh kh ỏ i  𝑆 sao cho các s ự ki ệ n còn l ạ i, theo th ứ t ự , b ằ ng  v ớ i chu ỗ i  𝑆 ′ . Vì v ậy, ví dụ, chuỗi bốn sự kiện trên là một chuỗi con của chuỗi mua Amazon, mua Yahoo, mua eBay, mua Yahoo, mua Yahoo, mua Oracle . M ụ c tiêu c ủ a h ọ là có th ể nghĩ ra các chu ỗ i ng ắ n và nhanh chóng phát hi ệ n xem chúng có ph ả i là  chu ỗ i con c ủ a  𝑆 hay không. Vì v ậ y, đây là v ấ n đ ề h ọ đ ặ t ra cho b ạ n: đưa ra m ộ t thu ậ t toán l ấ y hai  chu ỗ i s ự ki ệ n,  𝑆 ′  có đ ộ dài  𝑚 và  𝑆 có đ ộ dài  𝑛 (m ỗ i chu ỗ i có th ể ch ứ a m ộ t s ự ki ệ n nhi ề u hơn m ộ t  l ầ n) và ki ể m tra trong th ờ i gian  𝑂 ( 𝑚 +  𝑛 ) xem  𝑆 ′  có ph ả i là chu ỗ i con c ủ a  𝑆 hay không. Bạn hãy  cung cấp một giải pháp (mã giả) để đạt được mục tiêu này. Input. - Dòng đầu tiên chứa  2 số nguyên n,  m ,  lần lượt là độ dài của chuỗi S và chuỗi S ′ . - Dòng thứ  hai chứa n số nguyên  S[1], S[2], ..., S[n] là các sự kiện của S. - Dòng thứ  ba chứa  m số nguyên  S ′ [1], S ′ [2], ..., S ′ [m] là các sự kiện của S ′ . Output. - Nếu S ′ là chuỗi con của S thì in ra ‘YES’, ngược lại in ra ‘NO’. Giới hạn. - 1  ≤ m  ≤ n  ≤ 100. - Các sự kiện là chuỗi chỉ chứa ký tự in thường và in hoa, độ dài các  chuỗi không vượt quá  10. Input Output 6 4 Amazon Yahoo eBay Yahoo Yahoo Oracle Yahoo eBay Yahoo Oracle YES 4 4 Yahoo eBay Yahoo Oracle Yahoo eBay Yahoo Oracle YES 3 2 NO",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 204,
+        "number_solved": 193,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "Greedy_3",
+        "link": "https://uteoj.vn/solve/8a2c067b-2636-4c22-9c98-fc1c74bba3e4/details",
+        "content": "M ộ t công ty v ậ n t ả i c ầ n v ậ n chuy ể n m ộ t lư ợ ng l ớ n các gói hàng t ừ A đ ế n B và h ọ ph ả i dùng m ộ t  s ố xe t ả i m ỗ i ngày gi ữ a hai đ ị a đi ể m. M ỗ i xe t ả i có gi ớ i h ạ n c ố đ ị nh  𝑊 v ề tr ọ ng lư ợ ng t ố i đa đư ợ c  phép ch ở . M ỗ i gói hàng  𝑖 có m ộ t tr ọ ng lư ợ ng  𝑤 𝑖 . Vì địa điểm B khá nhỏ, chỉ có nhiều nhất một  xe tải có thể có mặt tại B tại bất kỳ thời điểm nào. Chính sách của công ty yêu cầu các gói hàng  phải được vận chuyển theo thứ tự chúng đến; nếu không, khách hàng có thể khó chịu khi thấy một  gói hàng đến A sa u lại được chuy ển đến B nhanh hơn. Hiện tại, công ty đang sử dụng một thuật  toán tham đơn giản để đóng gói: họ đóng gói các gói hàng theo thứ tự chúng đến A và bất cứ khi  nào gói tiếp theo không vừa, họ sẽ cho xe tải đi. Nhưng họ tự hỏi liệu họ có thể đang sử dụng quá nhiều xe tải hay không và họ muốn biết ý kiến  của bạn về việc liệu tình hình có thể được cải thiện hay không. Đây là cách họ đang suy nghĩ. Có  lẽ người ta có thể giảm số lượng xe tải cần thiết bằng cách thỉnh thoảng gửi một xe tải ít đầy hơn,  và theo cách này cho phép một vài xe tải tiếp theo được đóng gói tốt hơn. Chứng minh rằng, đối với một tập hợp các hộp nhất định có trọng lượng được chỉ định, thuật toán  tham lam hiện đang được sử dụng thực sự giảm thiểu số lượng xe tải cần thiết. Bằng chứng của  bạn cần tuân theo loại phân tích đã được sử dụng cho bài toán lập l ịch theo khoảng thời gian  (interval scheduling): nó phải thiết lập tính tối ưu của thuật toán đóng gói tham lam này bằng cách  xác định một độ đo mà theo đó nó “vẫn dẫn trước” tất cả các giải pháp khác. Input. - Dòng đầu tiên chứa  2 số nguyên N, W, lần lượt là số gói hàng và trọng lượng tối đa của xe  tải. - Dòng thứ 2 chứa n số nguyên  w [1],  w [2], ...,  w [n], là  trọng lượng của các gói hàng . Output. - Một số nguyên duy nhất là số  lượng xe tải tối thiểu cần thiết để chở tất cả các gói hàng  theo thứ tự. Giới hạn. - 2  ≤ N ≤ 100 , 1  ≤ W  ≤ 1000 - 1 ≤ w[i] ≤ W với 1 ≤ i ≤ n. Input Output 4 10 5 6 5 4 3 4 2 0 1 2 3 4 1",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 235,
+        "number_solved": 229,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Card",
+        "link": "https://uteoj.vn/solve/af19cbc3-14bc-44de-b86f-386a02e4afdc/details",
+        "content": "M × N  c ác th ẻ tr ắ ng  đ ư ợ c s ắ p x ế p theo  M h àng v à  N c ộ t. G ọ i ( a ,  b )  l à th ẻ ở h àng th ứ a t ừ tr ên xu ố ng v à c ộ t th ứ b t ừ tr ái sang.  V ớ i m ỗ i  i =  1, ... ,K  b ạ n l àm theo th ao t ác sau :  V ớ i m ỗ i ( a ,  b ) m à  A i ≤ a  ≤ B i v à  C i  ≤ b  ≤ D i đ ổ i m à u th ẻ trong  ô  ( a ,  b ) (t ừ tr ắ ng sang  đen v à t ừ đen sang  tr ắ ng). Sau t ấ t c ả c ác thao t ác, c ó bao nh i êu th ẻ c ó m àu tr ắ ng? Đ ầ u v ào :  - D òng  đ ầ u ti ên g ồ m ba s ố nguy ên d ương  M, N, K (1  ≤ M  ≤ 10 9 ,  1  ≤ N  ≤ 10 9 , 1  ≤ K  ≤ 1 0 5 ) - K d òng ti ế p theo, m ỗ i d òng g ồ m b ố n s ố nguy ên d ương  A i , B i ,  C i , D i (1  ≤ A i ≤ B i ≤ M, 1  ≤ C i ≤ D i ≤ N ). Đ ầ u ra :  - S ố l ư ợ ng th ẻ m à u tr ắ ng sa u t ấ t c ả c ác thao t ác. V í d ụ :  Đ ầ u v ào Đ ầ u ra 6 5 3 2 4 1 4 4 6 3 5 1 2 3 5 11",
+        "categories": [
+            "segment-tree"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 11,
+        "number_solved": 6,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Greedy_2",
+        "link": "https://uteoj.vn/solve/689bbb02-51eb-43d3-b5f1-5b197d685b7b/details",
+        "content": "Bạn bè của bạn đang thành lập một công ty bảo mật cần xin giấy phép cho n phần mềm mã hóa  khác nhau. Do các quy định, họ chỉ có thể xin được những giấy phép này với mức giá tối đa là  một giấy phép mỗi tháng. M ỗ i gi ấ y phép hi ệ n đang đư ợ c bán v ớ i giá 100 đô la. Tuy nhiên, t ấ t c ả chúng đ ề u tr ở nên đ ắ t hơn  theo c ấ p s ố nhân: c ụ th ể , chi phí c ủ a gi ấ y phép  𝑗 tăng theo h ệ s ố 𝑟 𝑗 > 1 m ỗ i tháng, trong đó  𝑟 𝑗 là  m ộ t tham s ố cho trư ớ c. Đi ề u này có nghĩa là n ế u gi ấ y phép  𝑗 đư ợ c mua sau  𝑡 tháng n ữ a, thì chi  phí s ẽ là 100  ∗ 𝑟 𝑗 𝑡 . Chúng ta s ẽ gi ả đ ị nh r ằ ng t ấ t c ả các t ỷ l ệ tăng giá đ ề u khác bi ệ t; t ứ c là  𝑟 𝑖 ≠  𝑟 𝑗 đ ố i v ớ i các gi ấ y phép  𝑖 ≠  𝑗 (mặc dù chúng có cùng mức giá khởi điểm là 100 đô la). Câu hỏi đặt ra là: Giả sử công ty chỉ có thể mua tối đa một giấy phép mỗi tháng, thì công ty nên  mua các giấy phép theo thứ tự nào để tổng số tiền chi tiêu là nhỏ nhất có thể? Đưa ra m ộ t thu ậ t toán tham nh ậ n  𝑛 t ỷ l ệ tăng giá  𝑟 1 , 𝑟 2 , ⋯ , 𝑟 𝑛 và tính toán th ứ t ự mua gi ấ y phép sao  cho t ổ ng s ố ti ề n chi tiêu là nh ỏ nh ấ t. Th ờ i gian ch ạ y c ủ a thu ậ t toán c ủ a b ạ n ph ả i là đa th ứ c theo  𝑛 . a. Lựa chọn tham (greedy choice) cho bài toán là gì? b. Chứng minh lựa chọn tham này sẽ dẫn tới lời giải tối ưu cho bài toán. c. Cung cấp mã giả để hiện thực bài toán và ước tính độ phức tạp của nó. Input. - Dòng đầu tiên chứa số nguyên n, là số lượng giấy phép. - Dòng thứ 2 chứa n số nguyên r[1], r[2], ..., r[n] là tỉ lệ tăng giá của các giấy phép. Output. - Một số nguyên duy nhất là  chi phí mua giấy phép. Giới hạn. - 2 ≤ n  ≤ 10 - 2  ≤ r[i]  ≤ 11 v ớ i 1  ≤ i  ≤ n - r[i] ≠ r[j] v ớ i i ≠ j. Input Output 3 3 2 4 2100 10 2 3 4 5 6 7 8 9 10 11 23276700",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 246,
+        "number_solved": 213,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Greedy_1",
+        "link": "https://uteoj.vn/solve/bbafd4d7-1a4e-42f3-bc0c-5a6170e5afed/details",
+        "content": "Một người cần đi xe từ A đến B theo tuyến đường với các trạm tiếp nhiên liệu tại một số điểm  nhất định (0 =  𝑎 [1] <  𝑎 [2] < ... <  𝑎 [ 𝑛 ] =  𝐿 ) trên đường đi. Xe có sức chứa nhiên liệu để đi được quãng đường  tối đa là C. Bạn hãy thiết kế một  thuật toán tham để giúp người này đi từ A đến B sao cho phải  dừng tiếp nhiên liệu càng ít càng tốt. a. Lựa chọn tham (greedy choice) cho bài toán là gì? b. Chứng minh lựa chọn tham này sẽ dẫn tới lời giải tối ưu cho bài toán. c. Cung cấp mã giả để hiện thực bài toán và ước tính độ phức tạp của nó. Input. - Dòng đầu tiên chứa 3 số nguyên n, l, c, lần lượt là số trạm tiếp nhiên liệu, độ dài đường đi  và quãng đường tối đa của xe . - Dòng thứ 2 chứa n số nguyên a[1], a[2], ..., a[n], là vị trí các trạm xăng. Output. - Một số nguyên duy nhất là số lần dừng tiếp nhiên liệu ít nhất. Giới hạn . - 2  ≤ n  ≤ 100 , 1  ≤ c  ≤ 100 - 0 = a[1] < a[2] < ... < a[n] =  L - a[i+1]  – a[i] ≤ c với 1 ≤ i ≤ n - 1. Input Output 6 10 5 0 2 4 6 8 10 2 3 10  10 0  5 10 0",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 290,
+        "number_solved": 281,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Greedy_5",
+        "link": "https://uteoj.vn/solve/9f3fd509-0660-4a85-9172-e8d223f721c3/details",
+        "content": "Bài 5 Xem xét trên m ộ t con đư ờ ng  ở vùng quê t ừ A đ ế n B có m ộ t s ố ngôi nhà n ằ m r ả i rác t ạ i các đi ể m  𝑎 [ 𝑖 ], v ớ i  𝐴 = 0 <=  𝑎 [1] <  𝑎 [2] <  ⋯ <  𝑎 [ 𝑛 ] ≤  𝐵 . M ộ t công ty vi ễ n thông mu ố n đ ặ t các tr ạ m phát  sóng cho đi ệ n tho ạ i đi đ ộ ng trên con đư ờ ng này sao cho m ọ i ngôi nhà đ ề u n ằ m trong ph ạ m vi  𝑏 km tính từ một trong các trạm phát sóng. Hãy thiết kế một thuật toán tham hiệu quả để đạt được  mục tiêu này, sử dụng càng ít trạm phát sóng càng tốt. a. Lựa chọn tham (greedy choice) cho bài toán là gì? b. Chứng minh lựa chọn tham này sẽ dẫn tới lời giải tối ưu cho bài toán. c. Cung cấp mã giả để hiện thực bài toán và ước tính độ phức tạp của nó. Input. - Dòng đầu tiên chứa  2 số nguyên  n,  B,  b, lần lượt là số ngôi nhà và bán kinh của trạm phát  sóng. - Dòng thứ hai chứa n số nguyên a[1], a[2], ..., a[n] là vị trí các ngôi nhà. Output. - Một số nguyên duy nhất là số lượng trạm phát sóng tối thiểu cần sử dụng. Giới hạn. - 2 ≤  B ≤ 1 00 00 - 2  ≤ n  ≤ B - 1  ≤ b  ≤ 1000 - 0 = a[1] ≤ a[2]  ≤ ...  ≤ a[n] ≤ 100000 . Input Output 5  25  5 0 10 15 20 25 2 7  60  10 0 10 20 30 40 50 60 3",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 233,
+        "number_solved": 204,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 500
+    },
+    {
+        "title": "Không Bây Giờ Thì Bao Giờ",
+        "link": "https://uteoj.vn/solve/3a3a16f0-e518-4052-bd0d-183e14ee586e/details",
+        "content": "K h ô n g B â y G i ờ T h ì B a o G i ờ Đ ề B à i C h o m ộ t d ã y n h ị p h â n S đ ộ d à i N v à m ộ t h ằ n g s ố k . B ạ n đ ư ợ c c h o m ộ t l o ạ i t h a o t á c v ớ i d ã y n h ị p h â n n à y : H ã y t í n h s ố t h a o t á c í t n h ấ t đ ể b i ế n d ã y S t h à n h m ộ t d ã y t o à n ′ 1 ′ . Đ ầ u V à o Đ ầ u r a G i ớ i H ạ n C h ọ n m ộ t đ o ạ n c o n l i ê n t ụ c c ủ a d ã y n h ị p h â n đ ộ d à i k v à đ ả o n g ư ợ c g i á t r ị . T ứ c l à ′ 1 ′ đ ổ i s a n g ′ 0 ′ v à n g ư ợ c l ạ i . D ò n g đ ầ u t i ê n g ồ m h a i n g u y ê n d ư ơ n g c á c h n h a u b ở i k h o ả n g t r ắ n g l à N v à k . ( 1 ≤ k ≤ N ≤ 1 0 6 ) D ò n g t i ế p t h e o g ồ m m ộ t d ã y c ó N k í t ự c h ỉ g ồ m k í t ự ′ 0 ′ v à ′ 1 ′ . M ộ t s ố n g u y ê n d ư ơ n g d u y n h ấ t l à s ố t h a o t á c í t n h ấ t đ ể b i ế n d ã y t h à n h d ã y t o à n ′ 1 ′ . N ế u k h ô n g t h ể b i ế n d ã y t h à n h d ã y t o à n ′ 1 ′ t h ì i n r a − 1 . 4 0 % s ố t e s t đ ầ u t i ê n c ó N ≤ 2 0 . 6 0 % s ố t e s t c ò n l ạ i k h ô n g c ó r à n g b u ộ c g ì t h ê m .",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 38,
+        "number_solved": 21,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 400
+    },
+    {
+        "title": "Cây",
+        "link": "https://uteoj.vn/solve/74b580c0-ddb4-4d69-ad62-14536a2ffbee/details",
+        "content": "C â y Đ ề B à i C â y là khái niệm quan trọng trong l ý thu y ết đồ thị . C â y là một đồ thị v ô h ư ớng liên thông v à không có chu trình . C â y có một số tính chất nh ư : N h ư ng đâ y không phải là một bài v ề đồ thị câ y , đâ y là một bài v ề câ y ngoài đời thật . M ột hàng câ y có N cái câ y trong công v iên đ ư ợc x ếp thẳng hàng . C ó thể biểu diễn hàng câ y nà y trên một tr ụ c hoành v ới câ y th ứ i có hoành độ là x i . D ĩ nhiên sẽ không có hai câ y nào đ ư ợc trồng chung một hoành độ . C â y th ứ i có độ cao là h i mét . M ột ngà y nọ , công v iên cần giải tỏa hàng câ y nà y , họ sẽ bắt đầu bằng v iệc c ư a đổ nh ữ ng cái câ y . K hi c ư a một cái câ y , ng ư ời ta có thể qu y ết định cho nó đổ v ề bên trái hoặc bên phải . K hi câ y th ứ i đổ v ề bên trái , nó sẽ chiếm phần đất t ừ x i − h i + 1 đến x i . N g ư ợc lại khi đổ v ề bên phải , nó sẽ chiếm phần đất t ừ x i đến x i + h i − 1 . M ột cái câ y không đ ư ợc c ư a sẽ chiếm phần đất hoành độ x i . H ã y giúp công v iên chọn nhiều câ y nhất để c ư a sao cho các phần đất bị chiếm bởi các câ y là riêng biệt . Đ ầ u V à o D òng đầu tiên gồm một số ngu y ên d ư ơng du y nhất là N . ( 1 ≤ N ≤ 1 0 6 ) D òng tiếp theo gồm N số ngu y ên d ư ơng là hoành độ x i c ủ a các câ y đ ư ợc sắp x ếp tăng dần ( x 1 < x 2 < ... < x N − 1 < x N ) . ( 0 ≤ x i ≤ 1 0 9 ) S ố l ư ợng đ ư ờng đi gi ữ a một cặp đỉnh bất k ỳ trong câ y đúng bằng 1 . S ố l ư ợng cạnh ít hơn số l ư ợng đỉnh đúng bằng 1 .",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 29,
+        "number_solved": 21,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 400
+    },
+    {
+        "title": "Điểm Danh",
+        "link": "https://uteoj.vn/solve/9b789372-fae0-40e3-bc2f-c93b63428d23/details",
+        "content": "Đ i ể m d a n h Đ ề B à i B ảo đ ứ ng lớp một lớp có 3 0 học sinh . C ác bạn học sinh đ ư ợc đánh số t ừ 1 tới 3 0 . M ột hôm , B ảo điểm danh v à có 2 8 bạn có mặt . B ảo có danh sách các bạn có mặt nh ư ng không biết 2 bạn nào v ắng mặt , hã y giúp B ảo nhé . Đ ầ u V à o Đ ầ u r a V í d ụ G ồm 2 8 dòng , mỗi dòng gồm 1 số ngu y ên d ư ơng du y nhất là số th ứ t ự c ủ a bạn có mặt . M ột dòng du y nhất gồm 2 số ngu y ên d ư ơng cách nhau bởi một khoảng trắng là 2 số th ứ t ự c ủ a bạn v ắng mặt theo th ứ t ự tăng dần .",
+        "categories": [
+            "implementation",
+            "array-1D",
+            "set/map"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 107,
+        "number_solved": 94,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "Trả Vàng",
+        "link": "https://uteoj.vn/solve/e417a695-189f-48b6-9f44-c953543a034d/details",
+        "content": "T r ả V à n g Đ ề B à i M ột hôm H y hái trộm khế c ủ a v ư ờn nhà B all để ăn . B all bắt H y tại trận , H y đành dẫn B all đến một nơi nọ . N ơi đó có N thỏi v àng có cân nặng khác nhau , thỏi v àng th ứ i có cân nặng là a i kí . B all đ ư ợc lấ y t ù y ý số l ư ợng v àng . T u y nhiên , H y đề ra một số ngu y ên d ư ơng M . K hi số v àng B all lấ y đ ư ợc lớn hơn hoặc bằng M kí , B all sẽ lập t ứ c qua y v ề nhà v ới số v àng hiện có . B all thắc mắc rằng mình có thể lấ y đ ư ợc số kí v àng lớn nhất là bao nhiêu . H ã y giúp B all nhé . Đ ầ u V à o Đ ầ u r a G i ớ i H ạ n D òng đầu tiên gồm hai số ngu y ên d ư ơng N v à M . ( N ≤ 1 0 0 , M ≤ 2 0 0 0 ) D òng tiếp theo gồm N số ngu y ên d ư ơng a i . ( a i ≤ 1 0 0 ) M ột số du y nhất là số kí v àng lớn nhất B all có thể lấ y đ ư ợc . 4 0 % số test đầu tiên có N ≤ 2 0 6 0 % số test còn lại có a i ≤ 2 0",
+        "categories": [
+            "dynamic-programming",
+            "greedy"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 35,
+        "number_solved": 15,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "Rút Tiền ATM",
+        "link": "https://uteoj.vn/solve/518e630d-5f5c-47f3-95bf-a19f9f5efffe/details",
+        "content": "R ú t T i ề n A T M Đ ề B à i C ó m ộ t n h ó m n g ư ờ i g ồ m N n g ư ờ i c ù n g l ú c v à o c â y A T M đ ể r ú t t i ề n . T h ờ i g i a n d ự k i ế n đ ể n g ư ờ i t h ứ i r ú t t i ề n l à a i . G ọ i t i l à t ổ n g t h ờ i g i a n n g ư ờ i t h ứ i c h ờ v à r ú t t i ề n x o n g . G ọ i S l à t ổ n g t i c ủ a m ọ i n g ư ờ i , n ó i c á c h k h á c S = ∑ N 1 t i . V í d ụ c ó 5 n g ư ờ i v à t h ờ i g i a n d ự k i ế n r ú t t i ề n c ủ a m ỗ i n g ư ờ i l ầ n l ư ợ t l à [ 3 , 1 , 4 , 3 , 2 ] . N ế u t h ứ t ự c ủ a t ừ n g n g ư ờ i v à o l à [ 1 , 2 , 3 , 4 , 5 ] t h ì t 1 = 3 , t 2 = 3 + 1 = 4 , t 3 = 3 + 1 + 4 = 8 , t 4 = 3 + 1 + 4 + 3 = 1 1 , t 5 = 3 + 1 + 4 + 3 + 2 = 1 3 . v ậ y S = t 1 + t 2 + t 3 + t 4 + t 5 = 3 + 4 + 8 + 1 1 + 1 3 = 3 9 N h ư n g n ế u t h ứ t ự c ủ a t ừ n g n g ư ờ i v à o l à [ 2 , 5 , 1 , 4 , 3 ] t h ì t 2 = 1 , t 5 = 1 + 2 = 3 , t 1 = 1 + 2 + 3 = 6 , t 4 = 1 + 2 + 3 + 3 = 9 , t 3 = 1 + 2 + 3 + 3 + 4 = 1 3 . v ậ y S = t 2 + t 5 + t 1 + t 4 + t 3 = 1 + 3 + 6 + 9 + 1 3 = 3 2 . H ã y s ắ p x ế p t h ứ t ự v à o r ú t t i ề n c ủ a m ọ i n g ư ờ i s a o c h o g i á t r ị S đ ạ t n h ỏ n h ấ t . I n r a g i á t r ị S n h ỏ n h ấ t đ ó . Đ ầ u V à o Đ ầ u r a D ò n g đ ầ u t i ê n g ồ m d u y n h ấ t 1 s ố n g u y ê n d ư ơ n g N . ( N ≤ 1 0 3 ) D ò n g t i ế p t h e o g ồ m N s ố n g u y ê n d ư ơ n g a i . ( a i ≤ 1 0 3 ) M ộ t d ò n g d u y n h ấ t g ồ m g i á t r ị S n h ỏ n h ấ t .",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 50,
+        "number_solved": 47,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "Lần đầu",
+        "link": "https://uteoj.vn/solve/8f48480e-785e-4955-9467-b311a3732b03/details",
+        "content": "L ầ n đ ầ u Đ ề B à i C ó b a t h a o t á c c ó t h ể đ ư ợ c s ử d ụ n g t r ê n m ộ t s ố n g u y ê n X : 1 . C h i a X c h o 3  ( c h ỉ c ó t h ể s ử d ụ n g t h a o t á c n à y n ế u X c h i a h ế t c h o 3 ) 2 . C h i a X c h o 2  ( c h ỉ c ó t h ể s ử d ụ n g t h a o t á c n à y n ế u X c h i a h ế t c h o 2 ) 3 . T r ừ X c h o 1 . C h o m ộ t s ố n g u y ê n d ư ơ n g N , c h ú n g t a m u ố n t ạ o r a s ố 1 b ằ n g c á c h s ử d ụ n g b a t h a o t á c t r ê n . I n r a s ố l ầ n s ử d ụ n g t h a o t á c í t n h ấ t . Đ ầ u V à o M ộ t d ò n g d u y n h ấ t g ồ m s ố n g u y ê n d ư ơ n g N ( N ≤ 1 0 6 ) . Đ ầ u R a M ộ t d ò n g d u y n h ấ t g ồ m s ố t h a o t á c í t n h ấ t đ ể t ạ o r a s ố 1 b ằ n g s ố N . S u b t a s k C ó 2 0 % s ố t e s t c ó s ố N l à l ũ y t h ừ a c ủ a 2 . C ó 2 0 % s ố t e s t c ó s ố N l à l ũ y t h ừ a c ủ a 3 . C ó 6 0 % s ố t e s t k h ô n g c ó r à n g b u ộ c g ì t h ê m .",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 38,
+        "number_solved": 33,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "058 - Robot",
+        "link": "https://uteoj.vn/solve/50da3d93-5036-44af-9b76-e0f5e8b8a6a7/details",
+        "content": "Bài :  Robot B ạ n c ó m ộ t con  Robot t ự t ìm  đ ư ờ ng. B ạ n  đ ặ t n ó v ào  m ộ t l ư ớ i c ó k ích th ư ớ c  n*m,  m ỗ i  ô trong l ư ớ i l à m ộ t b ả n ch ỉ d ẫ n h ư ớ ng  đi t ừ ô  đ ó. B ạ n c ó q truy v ấ n. M ỗ i truy  v ấ n cung c ấ p v ị tr í ban  đ ầ u c ủ a  Robot v à s ố ô Robot  di chuy ể n, nhi ệ m v ụ c ủ a b ạ n  l à t r ả l ờ i v ớ i m ỗ i truy v ấ n v ị tr í cu ố i c ùng c ủ a Robot l à  ở đ âu. Đ ầ u vào  : - D òng  đ ầ u ti ên g ồ m hai s ố nguy ên d ương n, m (2  ≤ n, m  ≤ 500) k ích th ư ớ c  c ủ a l ư ớ i. - n d òng ti ế p theo m ỗ i d òng g ồ m m k ý t ự ^ ( đi l ên) ,  v ( đi xu ố ng) , <  (sang  tr ái), > (sang ph ả i).  Đ ả m b ả o Robot kh ông bao gi ờ đi ra  kh ỏ i l ư ớ i. - D òng ti ế p  theo ch ứ a s ố nguy ên d ương q (1  ≤ q  ≤ 10 4 ) s ố l ư ợ ng truy v ấ n. - q d òng ti ế p theo m ỗ i d òng g ồ m 3 s ố nguy ên d ương x (1  ≤ x  ≤ n ),  y (1  ≤ y  ≤ m), k (1  ≤ k  ≤ 10 9 )  , v ị tr í ban  đ ầ u c ủ a Ro bot l à  ô  ở h àng x c ộ t y, v à Robot di  chuy ể n k  ô. Đ ầ u ra  :  G ồ m q d òng , m ỗ i d òng g ồ m hai  s ố nguy ên d ương x, y l à to ạ đ ộ ô m à  Robot d ừ ng l ạ i Ví d ụ : Đ ầ u vào Đ ầ u ra 3 4 >vv< >>>v ^<^< 3 1 1 5 3 1 7 1 4 2 3 4 2 3 2 3 Đ ầ u v ào Đ ầ u ra 1 5 ><<<< 2 1 5 3 1 2 2 1 2 1  2",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 13,
+        "number_solved": 8,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "057_Tập con",
+        "link": "https://uteoj.vn/solve/0f2ac0ba-4308-4d04-a61c-7bb9474306a7/details",
+        "content": "Bài :  T ậ p con Ta  đ ị nh ngh ĩ a  đ ộ ch ênh l ệ ch  c ủ a m ộ t d ãy l à  ch ênh l ệ ch gi á tr ị gi ữ a ph ầ n t ử l ớ n  nh ấ t  v à ph ầ n t ử nh ỏ nh ấ t c ủ a d ãy . V í d ụ d ãy  [2, 1, 4] c ó  đ ộ c h ênh l ệ c h l à 3,  d ãy  [2, 2, 2] c ó  đ ộ ch ênh l ệ ch l à 0. B ạ n  đ ư ợ c cung c ấ p m ộ t d ãy A ,  b ạ n h ãy t ính t ổ n g  đ ộ ch ênh l ệ ch  c ủ a t ấ t c ả c ác d ãy  con  kh ông r ỗ ng  c ủ a  A.  V í d ụ v ớ i d ãy  [2, 1, 4] , c ác d ãy con kh ông r ỗ ng l à [2] ,  [2 , 1] ,  [2, 4],  [2, 1, 4],  [1 ],  [1, 4],  [4]. Đ ầ u vào  : - D òng  đ ầ u ti ên g ồ m s ố nguy ên d ương N k ích th ư ớ c  c ủ a d ãy. - D òng ti ế p theo ch ứ a N s ố nguy ên kh ông  âm A 1 , A 2 ,  ... , A N . Đ ầ u ra  :  M ộ t s ố nguyên  l à  đ áp  án c ủ a b ài to án.  Đ áp  án c ó th ể r ấ t l ớ n  n ên h ãy in ra  sau khi chia d ư ch o  10 9 +  7 R àng bu ộ c : - C ó  20% t estcase c ó N  ≤ 300, c òn l ạ i l à N  ≤ 300000. - A i < 2 3 1 V í d ụ : Đ ầ u vào Đ ầ u ra 3 5 2 8 18 Đ ầ u vào Đ ầ u ra 6 1 4 5 5 6 10 307",
+        "categories": [
+            "combinatorics"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 15,
+        "number_solved": 6,
+        "course": "Olympic Tin Học",
+        "point": 250
+    },
+    {
+        "title": "056_Thực hiện kế hoạch",
+        "link": "https://uteoj.vn/solve/c042ecfd-3ea9-4d75-a111-d8cfd90decf2/details",
+        "content": "Bài :  Th ự c hi ệ n k ế ho ạ ch HCMUTE c ó  N khoa , c ó  A i nh ân vi ên thu ộ c khoa  i (1  ≤ i ≤ N ) . Kh ông c ó nh ân  vi ên n ào thu ộ c nhi ề u khoa. HCMUTE  đang l ên k ế ho ạ ch d ự án li ên khoa. M ỗ i d ự án c ầ n ch ính x ác  K nh ân vi ên t ừ K khoa kh ác nhau. T ố i  đa bao nhi êu d ự án c ó th ể t ạ o ? Kh ông nh ân vi ên n ào c ó th ể tham gia nhi ề u d ự án. Đ ầ u vào  : - Dòng đ ầ u ti ên g ồ m hai s ố nguy ên d ương  N v à  K ( 1  ≤ K ≤ N ≤ 2 × 10 5 ) - D òng th ứ h ai g ồ m  N s ố nguy ên d ương  Ai (1  ≤ A i ≤ 10 12 ) Đ ầ u ra  :  M ộ t s ố nguy ên duy nh ấ t l à s ố d ự án t ố i  đa c ó th ể t ạ o. Ví d ụ : Đ ầ u vào Đ ầ u ra 3 3 2 3 4 2 Gi ả i thích :  C ó hai d ự án, m ỗ i d ự án g ồ m 1 nh ân vi ên trong m ỗ i khoa. Đ ầ u vào Đ ầ u ra 4 2 1 1 3 4 4 Đ ầ u vào Đ ầ u ra 4 3 1 1 3  4 2",
+        "categories": [
+            "ad-hoc",
+            "greedy",
+            "binary-search"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 35,
+        "number_solved": 12,
+        "course": "Olympic Tin Học",
+        "point": 290
+    },
+    {
+        "title": "054_Căn bậc ba",
+        "link": "https://uteoj.vn/solve/aec66678-8272-431c-b00f-fffe85aa118b/details",
+        "content": "ID : 05 4 , Title :  C ăn b ậ c ba B ạ n  đ ư ợ c cung c ấ p m ộ t s ố nguy ên d ương, nhi ệ m v ụ c ủ a b ạ n l à t ìm c ăn b ậ c ba c ủ a  s ố n ày. (B ài n ày xu ấ t hi ệ n  ở 1 k ỳ thi n ăm 2004 :v) Đ ầ u vào :  - M ộ t s ố nguy ên  d ương n (n  < 10 150 ) Đ ầ u ra: In ra c ăn b ậ c ba c ủ a n, k ế t qu ả l àm tr òn xu ố ng v ớ i 10 s ố sau d ấ u ch ấ m. Ví d ụ : Đ ầ u vào Đ ầ u ra 1 1.0000000000 Đ ầ u vào Đ ầ u ra 8 2 .0000000000 Đ ầ u vào Đ ầ u ra 1 000 10.0000000000 Đ ầ u vào Đ ầ u ra 2 1.2599210498 Đ ầ u vào Đ ầ u ra 33076161 321.0000000000",
+        "categories": [
+            "big-integer",
+            "math",
+            "binary-search"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 138,
+        "number_solved": 14,
+        "course": "Olympic Tin Học",
+        "point": 200
+    },
+    {
+        "title": "053_Chở người sang sông",
+        "link": "https://uteoj.vn/solve/bafa8365-77a7-4d8f-9bca-28e49871532f/details",
+        "content": "Ở m ộ t vùng đ ấ t xa xôi có m ộ t con sông l ớ n và m ộ t s ố ngôi làng n ằ m d ọ c theo nó. Các ngôi làng  đư ợ c đánh s ố t ừ 0 đ ế n M theo th ứ t ự d ọ c theo con sông. Kho ả ng cách gi ữ a hai ngôi làng liên  ti ế p chính xác là  1 d ặ m . Mirko s ố ng  ở ngôi làng s ố 0 . Anh  ấ y làm công vi ệ c v ậ n chuy ể n ngư ờ i gi ữ a các ngôi làng b ằ ng  chi ế c thuy ề n c ủ a mình. Hôm nay, Mirko s ẽ đi t ừ ngôi làng c ủ a mình đ ế n làng s ố M , và anh  ấ y  cũng s ẽ v ậ n chuy ể n m ộ t s ố hành khách trên đư ờ ng đi. Có  N ngư ờ i mu ố n đi l ạ i hôm nay, và v ớ i m ỗ i ngư ờ i, ta bi ế t đư ợ c  đi ể m xu ấ t phát và  đi ể m đ ế n c ủ a h ọ . Thuy ề n c ủ a Mirko có th ể ch ở bao nhiêu ngư ờ i cũng đư ợ c. Ví d ụ , ngư ờ i  A mu ố n đi t ừ làng  2 đ ế n làng 8 , và ngư ờ i  B mu ố n đi t ừ làng  6 đ ế n làng 4 . Như  thư ờ ng l ệ , Mirko s ẽ b ắ t đ ầ u t ừ ngôi làng  0 , đón  A ở làng  2 , đón  B ở làng  6 , quay l ạ i làng  4 đ ể th ả B xu ố ng, sau đó ti ế p t ụ c đi đ ế n làng  8 đ ể th ả A , r ồ i cu ố i cùng đi đ ế n đích là làng  M . Đây là k ị ch  b ả n đư ợ c mô t ả trong test case đ ầ u tiên. Hãy vi ế t m ộ t chương trình đ ể tính  s ố d ặ m ít nh ấ t mà Mirko ph ả i đi đ ể v ậ n chuy ể n t ấ t c ả hành  khách đ ế n đích c ủ a h ọ và đ ế n đư ợ c làng  M ở cu ố i hành trình. Đ ầ u v ào:  - D òng  đ ầ u ti ên g ồ m hai s ố nguy ên  N v à M ( 𝑁 ≤ 300000 , 3 ≤ 𝑀 ≤ 10 9 ) - N d òng ti ế p theo m ỗ i d òng g ồ m hai s ố nguy ên t ương ứ ng v ớ i  đi ể m xu ấ t ph át v à  đi ể m  đ ế n c ủ a N  ng ư ờ i. Đ ầ u ra:  - In ra  s ố nguy ên  duy nh ấ t l à s ố d ặ m  ít nh ấ t m à M irko c ầ n ph ả i  đi .  V í d ụ :  Đ ầ u v ào Đ ầ u ra 2 10 2 8 6 4 14 Đ ầ u v ào Đ ầ u ra 8 15 1 12 3 1 3 9 4 2 7 13 12 11 14 11 14 13 27",
+        "categories": [
+            "oi",
+            "sort"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 95,
+        "number_solved": 25,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "051_Nước mưa",
+        "link": "https://uteoj.vn/solve/42c366f8-493a-47f6-aeae-373ce69b02c8/details",
+        "content": "ID : 05 1 , Title :  N ư ớ c m ưa C ác kh ố i x ế p ch ồ ng l ên nhau trong m ộ t th ế gi ớ i hai chi ề u . K hi tr ờ i m ưa , n ư ớ c m ưa  t ích t ụ gi ữ a c ác kh ố i nh à. N ế u c ó  đ ủ m ưa , t ổ n g l ư ợ ng n ư ớ c m ưa t ích t ụ l à bao  nhi êu? Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m  hai s ố nguy ên H v à  W (1 ≤ H,  W  ≤ 500) l ầ n l ư ợ t l à chi ề u  cao v à chi ề u  r ộ ng c ủ a th ế gi ớ i. - Dòng ti ế p theo ch ứ a  W s ố nguyên  h i  (1 ≤ i ≤ n) ( 0  ≤  h i  ≤ H ) l ầ n  l ư ợ t l à chi ề u  cao c ủ a c ác to à nh à. Đ ầ u ra: In ra t ổ ng l ư ợ ng  n ư ớ c m ưa t ích t ụ . Ví d ụ : Đ ầ u vào Đ ầ u ra 4 4 3 0 1 4 5 Đ ầ u vào Đ ầ u ra 4 8 3 1 2 3 4 1 1 2 5 Đ ầ u vào Đ ầ u ra 3 5 0 0 0 2 0 0 Ả nh minh ho ạ v í d ụ : ",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 336,
+        "number_solved": 294,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "050_Học đếm trong mảng",
+        "link": "https://uteoj.vn/solve/b0179b18-0817-404f-b45f-d673305909af/details",
+        "content": "ID : 0 50 , Title :  H ọ c  đ ế m trong m ả ng Cho m ả ng A g ồ m n ph ầ n t ử v à m ộ t s ố nguy ên x, nhi ệ m v ụ c ủ a  b ạ n l à  đ ế m xem  trong m ả ng A s ố l ầ n xu ấ t hi ệ n c ủ a x. Đ ầ u vào :  - D òng  đ ầ u ti ên  g ồ m hai  s ố nguy ên d ương n (1 ≤ n  ≤ 1000) s ố l ư ợ ng ph ầ n t ử c ủ a m ả ng v à x ( - 1000  ≤ x  ≤ 1000 ) gi á tr ị c ầ n ki ể m tra. - D òng ti ế p theo ch ứ a n s ố nguy ên a i  (1  ≤ i  ≤ n) ( - 1000  ≤ a i  ≤ 1000) l à c ác  ph ầ n t ử c ủ a m ả ng. Đ ầ u ra: In ra s ố l ầ n xu ấ t hi ệ n c ủ a x trong m ả n g A. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 3 1 2 3 4 5 1",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 540,
+        "number_solved": 515,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "049_Tìm kiếm trong mảng",
+        "link": "https://uteoj.vn/solve/82776523-ef83-45e0-92b9-ace4393fde8d/details",
+        "content": "ID : 04 9 , Title :  T ìm ki ế m trong m ả ng Cho m ả ng A g ồ m n ph ầ n t ử v à m ộ t s ố nguy ên x, nhi ệ m v ụ c ủ a b ạ n l à ki ể m tra xem  trong m ả ng A c ó t ồ n t ạ i x kh ông. Đ ầ u vào :  - D òng  đ ầ u ti ên  g ồ m hai  s ố nguy ên d ương n (1  ≤ n  ≤ 1000) s ố l ư ợ ng ph ầ n t ử c ủ a m ả ng v à x ( - 1000  ≤ x  ≤ 1000 ) gi á tr ị c ầ n ki ể m tra. - D òng ti ế p theo ch ứ a n s ố nguy ên a i  (1  ≤ i  ≤ n) ( - 1000  ≤ a i  ≤ 1000) l à c ác  ph ầ n t ử c ủ a m ả ng. Đ ầ u ra: In ra  YES  n ế u  x xu ấ t hi ệ n trong A, ngư ợ c l ạ i in ra  NO Ví d ụ : Đ ầ u vào Đ ầ u ra 5 3 1 2 3 4 5 YES",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 512,
+        "number_solved": 481,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "048_Xoay ma trận",
+        "link": "https://uteoj.vn/solve/61b96149-6a38-440b-b452-e25f1b36300c/details",
+        "content": "ID : 048, Title : Xoay ma tr ậ n Cho ma tr ậ n A g ồ m n dòng và n c ộ t. Hãy xoay ma tr ậ n theo 90 đ ộ theo chi ề u kim  đ ồ ng h ồ . Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m  s ố nguyên dương n ( 1 ≤  n ≤ 100) kích thư ớ c c ủ a ma  tr ậ n - n dòng ti ế p theo, dòng th ứ i (1 ≤ i ≤  n) ch ứ a  n s ố nguyên a ij (1 ≤ j ≤  n ) là  ph ầ n t ử th ứ j c ủ a dòng i. (1 ≤ a ij ≤ 1000) Đ ầ u ra: In  ra ma tr ậ n sau khi xoay 90 đ ộ theo chi ề u kim đ ồ ng h ồ .  Ví d ụ : Đ ầ u vào Đ ầ u ra 3 1 2 3 4 5 6 7 8 9 7 4 1 8 5 2 9 6 3",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 425,
+        "number_solved": 400,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "047_Ma trận xoắn ốc",
+        "link": "https://uteoj.vn/solve/8edc23d1-899b-41b6-b741-d3d9ee634f25/details",
+        "content": "ID : 047, Title : Ma tr ậ n xo ắ n  ố c Cho hai s ố nguyên dương n và m. In ra ma tr ậ n xo ắ n  ố c kích c ỡ n dòng và m c ộ t. Ví d ụ v ớ i ma tr ậ n xo ắ n  ố c v ớ i n = 5, m = 6 1  2  3  4  5 6  18 19 20 21 22 7  17 28 29 30 23 8  16 27 26 25 24 9  15 14 13 12 11 10  Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m hai s ố nguyên dương n , m (1 ≤ n, m ≤ 100) . Đ ầ u ra: In  ra ma tr ậ n xo ắ n  ố c kích thư ớ c n dòng, m c ộ t. Ví d ụ : Đ ầ u vào Đ ầ u ra 3 3 1 2 3  8 9 4  7 6 5",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 370,
+        "number_solved": 323,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "046_Phủ điểm",
+        "link": "https://uteoj.vn/solve/f98011c3-f67c-4bdd-9579-097d64363133/details",
+        "content": "ID : 046, Title : Ph ủ đi ể m Cho n hình ch ữ nh ậ t n ằ m trên m ặ t ph ẳ ng Đ ề - các. Hình th ứ i có góc trái dư ớ i là  (x 1 , y 1 ), góc ph ả i trên là (x 2 , y 2 ). Đ ế m s ố lư ợ ng đi ể m n ằ m trong ít nh ấ t m ộ t hình  ch ữ nh ậ t. Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m s ố nguyên dương n (1 ≤ n ≤ 100) s ố lư ợ ng hình ch ữ nh ậ t - n dòng ti ế p theo,  dòng th ứ i (1 ≤ i ≤ n) ch ứ a b ố n s ố nguyên x 1 , y 1 , x 2 , y 2  l ầ n  lư ợ t là to ạ đ ộ góc trái dư ớ i và ph ả i trên c ủ a hình ch ữ nh ậ t th ứ i  (1 ≤ x 1 ≤ x 2 ≤ 100), (1 ≤ y 1 ≤ y 2 ≤ 100). Đ ầ u ra: In ra  s ố lư ợ ng đi ể m n ằ m trong ít nh ấ t m ộ t hình ch ữ nh ậ t. V í d ụ : Đ ầ u vào Đ ầ u ra 2 1 1 2 2 1 1 3 3 9 Gi ả i thích : Có 9 đi ể m n ằ m trong ít nh ấ t m ộ t hình ch ữ nh ậ t (1, 1), (1, 2), (1, 3),  (2, 1), (2, 2), (2, 3), (3, 1), (3, 2), (3, 3)",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 204,
+        "number_solved": 192,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "045_Tổng đường chéo",
+        "link": "https://uteoj.vn/solve/c009a900-efbc-4cf9-b878-c8ac750bcfc4/details",
+        "content": "ID : 045, Title : T ổ ng đư ờ ng chéo Cho m ả ng hai chi ề u A g ồ m n hàng và m c ộ t và hai s ố nguyên dương x, y. Nhi ệ m  v ụ c ủ a b ạ n là tính t ổ ng các ph ầ n t ử n ằ m trên m ộ t trong hai đư ờ ng chéo đi qua ph ầ n  t ử n ằ m trên hàng x, c ộ t y (a xy ) Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m b ố n s ố nguyên dương n , m, x, y ( 1 ≤ n, m ≤ 100, 1  ≤ x  ≤ n, 1  ≤ y  ≤ m ) - n dòng ti ế p theo, dòng th ứ i (1 ≤ i ≤ n) ch ứ a m s ố nguyên a ij (1 ≤ j ≤ m) là  ph ầ n t ử th ứ j c ủ a dòng i. ( - 1000 ≤ a ij ≤ 1000) Đ ầ u ra: In ra t ổ ng các ph ầ n t ử n ằ m trên m ộ t trong hai đư ờ ng  chéo đi qua ph ầ n t ử n ằ m trên hàng x, c ộ t y Ví d ụ : Đ ầ u vào Đ ầ u ra 3 4 2 2 1  - 2 3 2 4  - 5 9 0 3 3 2  - 2 4 Gi ả i thích : Ph ầ n tô đ ỏ là các đi ể m n ằ m trên m ộ t trong hai đư ờ ng chéo đi qua đi ể m  x, y (x = 2, y = 2) đư ờ ng chéo đi qua. Ô màu xanh là ô (x, y) 1 - 2   3 2 4  - 5 9  0 3 3   2 - 2",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 360,
+        "number_solved": 305,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "044_Hiện diện",
+        "link": "https://uteoj.vn/solve/85937286-7b8e-4d7f-9cad-50ecf0d94ad2/details",
+        "content": "ID : 044, Title : Hi ệ n di ệ n Cho hai ma tr ậ n A g ồ m n hàng và m c ộ t và ma tr ậ n B g ồ m x hàng và y c ộ t. Hãy ki ể m tra xem B có xu ấ t hi ệ n trong A hay không. B xu ấ t hi ệ n trong A khi t ồ n  t ạ i m ộ t ma tr ậ n con c ủ a A b ằ ng B. Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m  b ố n s ố nguyên dương n , m, x, y ( 1 ≤ n, m , x, y ≤ 10) - n dòng ti ế p theo, dòng th ứ i (1 ≤ i ≤ n) ch ứ a m s ố nguyên a ij (1 ≤ j ≤ m) là  ph ầ n t ử th ứ j c ủ a dòng i. (1 ≤ a ij ≤ 100) - x dòng cu ố i cùng , dòng th ứ i (1 ≤ i ≤ x) ch ứ a m s ố nguyên b ij (1 ≤ j ≤ y) là  ph ầ n t ử th ứ j c ủ a dòng i. (1 ≤ b ij ≤ 100) Đ ầ u ra: In ra  YES  n ế u B xu ấ t hi ệ n trong A, ngư ợ c l ạ i in ra  NO Ví d ụ : Đ ầ u vào Đ ầ u ra 3 4 2 2 1 3 4 2 2 6 8 1 2 3 4 5 4 2 8 1 YES Gi ả i thích : Ph ầ n tô đ ỏ là ph ầ n B xu ấ t hi ệ n trong A. 1 3  4 2 2 6  8 1 2 3 4 5",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 346,
+        "number_solved": 319,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "043_Tổng cột",
+        "link": "https://uteoj.vn/solve/244c493e-521c-477a-bf37-05a4fa44f60b/details",
+        "content": "ID : 043, Title : T ổ ng c ộ t Cho m ả ng hai chi ề u A g ồ m n dòng và m c ộ t. Hãy tính t ổ ng t ừ ng c ộ t c ủ a A.  Đ ầ u vào :  - Dòng đ ầ u tiên g ồ m hai s ố nguyên dương n và m ( 1 ≤ n, m ≤ 100) - n dòng ti ế p theo, dòng th ứ i (1 ≤ i ≤ n) ch ứ a m s ố nguyên a ij (1 ≤ j ≤ m) là  ph ầ n t ử th ứ j c ủ a dòng i. ( - 10 9 ≤ a ij ≤ 10 9 ) Đ ầ u ra: In ra m ph ầ n t ử , ph ầ n t ử th ứ j (1 ≤ j ≤ m) là t ổ ng c ủ a c ộ t th ứ j.  Ví d ụ : Đ ầ u vào Đ ầ u ra 3 4 1  - 2 3 2 4  - 5 9 0 3 3 2  - 2 8  - 4 14 0",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 428,
+        "number_solved": 362,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "042_Tam giác Pascal",
+        "link": "https://uteoj.vn/solve/e70c4e3e-bd36-434e-b642-55b1a3da857a/details",
+        "content": "ID : 0 4 2 , Title :  Tam gi ác P ascal Cho m ộ t s ố nguy ên d ương n, in ra  tam gi ác P ascal k ích c ỡ n. V í d ụ tam gi ác P ascal k ích c ỡ 5 : 1  1 1 1 2 1 1 3 3 1 1 4 6 4 1 Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1  ≤ n  ≤ 50). Đ ầ u ra : In ra tam gi ác P ascal k ích c ỡ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 1 1 1 1 2 1 1 3 3 1",
+        "categories": [
+            "dynamic-programming",
+            "array-2D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 268,
+        "number_solved": 168,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "041_Dãy nón",
+        "link": "https://uteoj.vn/solve/bcfa0d9e-fb6c-4d11-8a1f-e81ab9fd3d96/details",
+        "content": "ID : 0 4 1 , Title :  D ãy n ón Cho d ãy A g ồ m n ph ầ n t ử . Ki ể m tra x em A c ó ph ả i l à d ãy n ón kh ông. M ộ t d ãy  đ ư ợ c g ọ i l à d ãy n ón n ế u t ồ n t ạ i ch ỉ s ố i ( 1  ≤ i  ≤ n) sao cho : - V ớ i m ọ i j <  i th ì  a j < a j + 1 - V ớ i m ọ i j  > i th ì  a j < a j  - 1 Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a d ãy a Dòng  th ứ hai  g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a d ãy A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra  YES  n ế u  d ãy A l à d ãy n ón, ng ư ợ c l ạ i  in ra  NO Ví d ụ : Đ ầ u vào Đ ầ u ra 4 1 4 10 2 YES Đ ầ u vào Đ ầ u ra 4 1 4  1  4 NO",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 387,
+        "number_solved": 291,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "040_Giá trị xuất hiện nhiều nhất",
+        "link": "https://uteoj.vn/solve/6f329676-c2a6-41db-bea0-b51666934e2c/details",
+        "content": "ID : 0 40 , Title :  Gi á tr ị xu ấ t  hi ệ n nhi ề u nh ấ t Cho m ả ng A g ồ m n ph ầ n t ử . T ìm gi á tr ị xu ấ t hi ệ n nhi ề u nh ấ t trong m ả ng A. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng  th ứ hai  g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra  gi á tr ị xu ấ t hi ệ n nhi ề u nh ấ t trong m ả ng A, n ế u c ó nhi ề u gi á tr ị xu ấ t  hi ệ n nh i ề u nh ấ t th ì in ra gi á tr ị l ớ n nh ấ t trong s ố đ ó. Ví d ụ : Đ ầ u vào Đ ầ u ra 8 - 1 2 3 2 2 3  - 1  - 1 2",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 432,
+        "number_solved": 395,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "039_Giá trị thường xuyên",
+        "link": "https://uteoj.vn/solve/a9de646e-fcd4-4142-b47c-c36b41b749ec/details",
+        "content": "ID : 039, Title : Giá tr ị thư ờ ng xuyên Cho m ả ng A g ồ m n ph ầ n t ử . Đ ế m s ố lư ợ ng giá tr ị xu ấ t hi ệ n nhi ề u hơn 2 l ầ n trong  m ả ng A.  Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng th ứ hai g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra  s ố lư ợ ng giá tr ị xu ấ t hi ệ n nhi ề u hơn 2 l ầ n trong m ả ng A.  Ví d ụ : Đ ầ u vào Đ ầ u ra 7 - 1 2 3 2 2 3  - 1 1",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 409,
+        "number_solved": 368,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "038_Độc nhất",
+        "link": "https://uteoj.vn/solve/1e8f9aa6-4cdd-4839-94ed-9c8acfb74c64/details",
+        "content": "ID : 03 8 , Title :  Đ ộ c nh ấ t Cho m ả ng A g ồ m n ph ầ n t ử . Xo á c ác ph ầ n t ử tr ùng nhau v à in ra m ả ng A theo th ứ t ự t ăng  d ầ n. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng  th ứ hai  g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra m ả ng A theo th ứ t ự t ăng d ầ n sau khi xo á c ác ph ầ n t ử tr ùng nhau Ví d ụ : Đ ầ u vào Đ ầ u ra 5 - 5  - 3 4 4 9 - 5  - 3 4 9 G i ả i th ích :  S ố 4 xu ấ t hi ệ n nhi ề u l ầ n (2 l ầ n) n ên xo á v à gi ữ l ạ i ch ính x ác 1 s ố 4.",
+        "categories": [
+            "array-1D",
+            "sort"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 424,
+        "number_solved": 399,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "037_Mảng giống nhau",
+        "link": "https://uteoj.vn/solve/e8f21e59-842a-435c-a04d-ce0d3bdfc3b7/details",
+        "content": "ID : 03 7 , Title :  M ả ng gi ố ng nhau Cho hai m ả ng A v à B  đ ề u g ồ m n ph ầ n t ử .  H ãy  x ác  đ ị nh xem hai m ả ng n ày c ó  gi ố ng nhau hay kh ông. Hai m ả ng  đ ư ợ c xem l à gi ố ng nhau kh i t ừ ng  gi á tr ị xu ấ t hi ệ n  s ố l ầ n gi ố ng n hau trong c ả hai m ả ng. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng  th ứ hai  g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Dòng  th ứ hai  g ồ m  n  s ố nguyên  b i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  B .  (  - 10 3 ≤  b i  ≤ 10 3 ). Đ ầ u ra : In ra  YES  n ế u m ả ng A v à m ả ng B gi ố ng nhau, ng ư ợ c l ạ i in ra  NO Ví d ụ : Đ ầ u vào Đ ầ u ra 5 3 4 5 5 1 1 5 5 4 3 YES G i ả i th ích :  S ố 3 xu ấ t hi ệ n 1 l ầ n trong c ả hai m ả ng S ố 4 xu ấ t hi ệ n  1 l ầ n trong c ả hai m ả ng S ố 1 xu ấ t hi ệ n 1 l ầ n trong c ả hai m ả ng S ố 5 xu ấ t hi ệ n 2 l ầ n trong c ả hai m ả ng N ên m ả ng A v à m ả ng B gi ố ng nha u (v ì  t ấ t c ả c ác gi á tr ị xu ấ t hi ệ n s ố l ầ n gi ố ng  nh a u trong c ả hai m ả ng).",
+        "categories": [
+            "array-1D",
+            "sort"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 413,
+        "number_solved": 386,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "036_Sắp xếp",
+        "link": "https://uteoj.vn/solve/d22d14ba-530c-4201-85d2-bbb3929e380b/details",
+        "content": "ID : 03 6 , Title :  S ắ p x ế p Cho m ả ng A g ồ m n ph ầ n t ử . In ra c ác ph ầ n t ử c ủ a m ả ng theo th ứ t ự t ừ b é t ớ i l ớ n. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra  c ác ph ầ n t ử c ủ a m ả ng theo th ứ t ự t ừ b é t ớ i l ớ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 - 3 1  - 5 9 4 - 5  - 3 1 4 9",
+        "categories": [
+            "array-1D",
+            "sort"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 358,
+        "number_solved": 345,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "035_Mảng con dương",
+        "link": "https://uteoj.vn/solve/2c16cf04-20e9-40bd-b72e-e0c809b90a35/details",
+        "content": "ID : 03 5 , Title :  M ả ng con d ương Cho m ả ng A g ồ m n ph ầ n t ử . H ãy t ìm  đo ạ n con li ên ti ế p d ài nh ấ t ch ỉ g ồ m  c ác ph ầ n  t ử d ương. Đ ầ u vào : D òng  đ ầ u ti ên g ồ m s ố n guy ên d ương n ( 1  ≤ n  ≤ 1000 )  s ố l ư ợ ng ph ầ n t ử c ủ a m ả ng a Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra  đ ộ d ài c ủ a  đo ạ n con  li ên ti ế p d ài nh ấ t ch ỉ g ồ m c ác ph ầ n t ử d ương,  n ế u kh ông c ó  đo ạ n con n ào th ì in ra  0 . Ví d ụ : Đ ầ u vào Đ ầ u ra 6 - 1  - 2 3 4 2  - 2 3",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 396,
+        "number_solved": 382,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "034_Đường tròn",
+        "link": "https://uteoj.vn/solve/8c82cca8-941b-4fef-b91c-0680ee409b64/details",
+        "content": "ID : 034, Title : Đư ờ ng tròn Cho n đi ể m trên đư ờ ng tròn. V ớ i a i là kho ả ng cách t ừ đi ể m th ứ i t ớ i đi ể m th ứ i + 1. Tìm kho ả ng cách nh ỏ nh ấ t t ừ đi ể m x t ớ i đi ể m y. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương n ( 1 ≤ n ≤ 1000 ) s ố đi ể m trên  đư ờ ng tròn. Dòng th ứ hai ch ứ a n s ố nguyên dương a i ( 1 ≤ i ≤ n) . V ớ i a n là kho ả ng cách t ừ đi ể m n t ớ i đi ể m 1. (1  ≤ a i ≤ 1000) Dòng cu ố i cùng ch ứ a hai s ố nguyên dương x và y ( 1 ≤ x, y ≤ n) Đ ầ u ra :  Tìm kho ả ng cách nh ỏ nh ấ t t ừ đi ể m x t ớ i đi ể m y. Ví d ụ : Đ ầ u vào Đ ầ u ra 3 1 2 2 1 3 2 Gi ả i thích : Đi ngư ợ c chi ề u kim đ ồ ng h ồ t ừ 1 v ề 3 v ớ i kho ả ng cách là 2. N ế u đi  theo chi ề u kim đ ồ ng h ồ t ừ 1 qua 2 r ồ i qua 3 thì kho ả ng cách là 3.",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 215,
+        "number_solved": 199,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "033_Mảng Palindrome",
+        "link": "https://uteoj.vn/solve/829fb187-9c8d-4c0d-8eb3-15f381d9fb87/details",
+        "content": "ID : 0 3 3 , Title :  M ả ng  P alindrome Cho m ả ng  A  g ồ m  n  s ố nguy ên.  Ki ể m tra xem m ả ng A c ó ph ả i l à m ả ng Palindrome  kh ông (Palin drome  l à  đ ố i x ứ ng) Ví  d ụ m ả ng  A = ( 1 1 , 2 , 3 , 2 , 11 ) ,  l à m ả ng Palind rome C òn  m ả ng A =  (123, 3,21), kh ông ph ả i l à m ả ng Palindrome Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A . Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i (  1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra YES n ế u m ả ng A l à m ả ng Palindrome, ng ư ợ c l ạ i in ra  NO Ví d ụ : Đ ầ u vào Đ ầ u ra 5  11 2 3 2 11 YES Đ ầ u vào Đ ầ u ra 3 1 23 3 21 NO",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 393,
+        "number_solved": 376,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "032_Xoay mảng",
+        "link": "https://uteoj.vn/solve/b8635d41-e281-4150-9805-88a3963a56c7/details",
+        "content": "ID : 032, Title : Xoay m ả ng Cho m ả ng  A  g ồ m  n  s ố nguyên.  Th ự c hi ệ n thao tác xoay trái m ả ng  k l ầ n r ồ i in ra  m ả ng. Ví d ụ m ả ng A = (1,2,3,4,5), sau khi xoay trái 1 l ầ n s ẽ tr ở thành (2,3,4,5,1) (ph ầ n  t ử đ ầ u tiên tr ở v ề cu ố i cùng). Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A  và s ố nguyên dương k ( 1 ≤ k ≤ n ) s ố l ầ n xoay trái .  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a m ả ng  A .  (  - 10 3 ≤ a i  ≤ 10 3 ). Đ ầ u ra : In ra m ả ng A  sau khi xoay trái  k l ầ n.  Ví d ụ : Đ ầ u vào Đ ầ u ra 5 2 1 2 3 4 5 3 4 5 1 2",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 304,
+        "number_solved": 299,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "030_Lớn thứ hai",
+        "link": "https://uteoj.vn/solve/c2bcc32b-9ca4-4057-8eb4-54772e53065c/details",
+        "content": "ID : 0 30 , Title :  L ớ n th ứ hai Cho m ả ng  A  g ồ m  n  s ố nguyên đ ôi m ộ t kh ác nhau,  t ìm gi á tr ị l ớ n th ứ hai c ủ a A. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i (  1 ≤ i ≤ n) c ủ a  m ả ng  A .  (  - 10 5 ≤ a i  ≤ 10 5 ). Đ ầ u ra : In ra m ộ t s ố nguy ên l à  gi á tr ị l ớ n th ứ hai c ủ a A. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 4 3 2 1 3",
+        "categories": [
+            "if-else",
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 416,
+        "number_solved": 407,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "029_Phần tử thủ lĩnh",
+        "link": "https://uteoj.vn/solve/83df08de-05b3-45ea-b980-7df8abe3ccc1/details",
+        "content": "ID : 02 9 , Title :  Ph ầ n t ử th ủ l ĩ nh Cho m ả ng  A  g ồ m  n  s ố nguyên,  đ ế m s ố lư ợ ng nh ữ ng ph ầ n t ử th ủ lĩnh c ủ a m ả ng,  bi ế t r ằ ng ph ầ n t ử th ủ lĩnh là ph ầ n t ử l ớ n hơn m ọ i ph ầ n t ử n ằ m bên ph ả i nó trong  m ả ng. Chú ý ph ầ n t ử cu ố i cùng do không có ph ầ n t ử nào n ằ m bên ph ả i nó nên nó không  ph ả i ph ầ n t ử th ủ lĩnh. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a  m ả ng  A .  (  1 ≤ a i ≤ 1 000 ). Đ ầ u ra : In ra s ố lư ợ ng  ph ầ n t ử th ủ lĩnh trong m ả ng. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 4 3 2 5  1 1 Gi ả i th ích : Ph ầ n t ử th ủ l ĩ nh duy nh ấ t trong m ả ng l à ph ầ n t ử th ứ 4 (gi á tr ị 5 ) .",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 320,
+        "number_solved": 289,
+        "course": "Nhập Môn Lập Trình",
+        "point": 300
+    },
+    {
+        "title": "028_Dương âm",
+        "link": "https://uteoj.vn/solve/8225dbde-e276-4c6e-af22-3fe02b3d73a8/details",
+        "content": "ID : 02 8 , Title :  D ương  âm Cho m ả ng  A  g ồ m  n  s ố nguyên,  Hãy s ắ p x ế p m ả ng xen k ẽ các ph ầ n t ử âm và  dương. Th ứ t ự tương đ ố i gi ữ a các ph ầ n t ử cùng âm ho ặ c dương không đư ợ c thay  đ ổ i. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a  m ả ng  A .  (  - 1 000 ≤ a i ≤ 1 000, a i ≠ 0 ). Đ ầ u ra : In m ả ng A  sau khi s ắ p x ế p th ỏ a mãn đi ề u ki ệ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 6 1 5  - 3 6 2  - 5 - 3 1  - 5 5 6 2 Gi ả i th ích :  Trong ví d ụ , các ph ầ n t ử đư ợ c s ắ p x ế p âm dương xen k ẽ . Khi h ế t ph ầ n  t ử âm, ti ế p t ụ c s ử d ụ ng các ph ầ n t ử dương còn l ạ i. T ương t ự v ớ i khi h ế t ph ầ n t ử d ương v à c òn ph ầ n t ử âm.",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 289,
+        "number_solved": 260,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "027_Giá trị lớn nhất",
+        "link": "https://uteoj.vn/solve/1a868f8d-13bf-4d6a-a6ad-3c6d9a03fe32/details",
+        "content": "ID : 02 7 , Title :  Gi á tr ị l ớ n n h ấ t Cho m ả ng  A  g ồ m  n  s ố nguyên,  tìm giá tr ị l ớ n nh ấ t và v ị trí xu ấ t hi ệ n c ủ a nó. N ế u  có nhi ề u giá tr ị l ớ n nh ấ t, in ra v ị trí xu ấ t hi ệ n đ ầ u tiên. M ả ng  b ắ t  đ ầ u  t ừ ch ỉ s ố 1. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a  m ả ng  A .  (  1 ≤ a i ≤ 1 000 ). Đ ầ u ra : In ra giá tr ị chênh l ệ ch l ớ n nh ấ t gi ữ a hai ph ầ n t ử liên ti ế p trong m ả ng. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 3 2 2 3 3 1 Gi ả i th ích :  Gi á tr ị l ớ n nh ấ t c ủ a m ả ng l à 3. V à v ị tr í  xu ấ t hi ệ n  đ ầ u ti ên c ủ a n ó l à 1.",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 322,
+        "number_solved": 296,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "026_Chênh lệch liên tiếp",
+        "link": "https://uteoj.vn/solve/fc5f155f-e876-40ab-8238-2d89d7e9feeb/details",
+        "content": "ID : 026, Title : Chênh l ệ ch liên ti ế p Cho m ả ng  A  g ồ m  n  s ố nguyên, hãy tìm giá tr ị chênh l ệ ch l ớ n nh ấ t gi ữ a hai ph ầ n t ử liên ti ế p trong m ả ng. Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1  < n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a  m ả ng  A .  ( 1 ≤ a i ≤ 1000). Đ ầ u ra :  In ra giá tr ị chênh l ệ ch l ớ n nh ấ t gi ữ a hai ph ầ n t ử liên ti ế p trong m ả ng. Ví d ụ : Đ ầ u vào Đ ầ u ra 6 1 7 5 4 10 1 9 Gi ả i thích : Giá tr ị chênh l ệ ch l ớ n nh ấ t gi ữ a hai ph ầ n t ử liên ti ế p trong m ả ng trên là  gi ữ a ph ầ n t ử th ứ 5 và ph ầ n t ử th ứ 6 (10 và 1).",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 411,
+        "number_solved": 396,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "025_Âm dương",
+        "link": "https://uteoj.vn/solve/a8c37330-5b46-4747-9fe7-b033dcc45f8d/details",
+        "content": "ID : 02 5 , Title :  Âm d ương Cho m ả ng  A  g ồ m  n  s ố nguyên,  Hãy di chuy ể n các ph ầ n t ử âm v ề đ ầ u m ả ng và các  ph ầ n t ử dương v ề cu ố i m ả ng. Th ứ t ự c ủ a các ph ầ n t ử cùng âm ho ặ c cùng dương  v ẫ n ph ả i đư ợ c gi ữ nguyên nh ư  ở m ả ng ban  đ ầ u . Đ ầ u vào : Dòng đ ầ u tiên g ồ m s ố nguyên dương  n  ( 1 ≤  n  ≤ 1000 ) s ố lư ợ ng ph ầ n t ử c ủ a m ả ng  A.  Dòng ti ế p theo g ồ m  n  s ố nguyên a i là ph ầ n t ử th ứ i ( 1 ≤ i ≤ n) c ủ a  m ả ng  A .  (  - 1 000 ≤ a i ≤ 1 000 , a i ≠ 0 ). Đ ầ u ra : In m ả ng A  sau khi s ắ p x ế p th ỏ a mãn đi ề u ki ệ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 1  - 2  - 5 6  - 4 - 2  - 5  - 4 1 6",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 308,
+        "number_solved": 289,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "024_Đảo ngược mảng",
+        "link": "https://uteoj.vn/solve/2a82e895-f0ae-4eb7-bfbf-c24c15cdaf59/details",
+        "content": "ID : 0 2 4 , Title :  Đ ả o ng ư ợ c m ả ng Cho m ả ng  A g ồ m  n s ố nguy ên d ương . H ãy in c ác ph ầ n t ử ở v ị tr í l ẻ theo th ứ t ự ng ư ợ c l ạ i. Ch ỉ s ố c ủ a m ả ng b ắ t  đ ầ u t ừ 1 . Đ ầ u vào : D òng đ ầ u ti ên ch ứ a s ố nguy ên d ương  n : s ố l ư ợ n g ph ầ n t ử trong m ả ng A D òng ti ế p theo ch ứ a  n s ố nguy ên  A i ( 1 ≤  i  ≤ n ) l à c ác ph ầ n t ử c ủ a m ả ng ( 1  ≤ A i ≤ 1000 ). Đ ầ u ra : I n c ác ph ầ n t ử ở v ị tr í l ẻ theo th ứ t ự ng ư ợ c l ạ i. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 1 2 4 5 3 3 4 1 Gi ả i th ích : C ác ph ầ n t ử ở v ị tr í l ẻ l à  {1, 4, 3} th ứ t ự ng ư ợ c  l ạ i  l à  {3, 4, 1}",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 347,
+        "number_solved": 326,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "023_Trung bình cộng",
+        "link": "https://uteoj.vn/solve/b99619ec-b603-441c-9f97-6479aec5f1a1/details",
+        "content": "ID : 0 2 3 , Title :  Trung  b ình c ộ ng Cho m ả ng  A g ồ m  n s ố nguy ên d ương. Nhi ệ m v ụ c ủ a b ạ n l à t ìm trung b ình c ộ ng c ủ a t ấ t c ả c ác  ph ầ n t ử trong m ả ng  A . Đ ầ u vào : D òng đ ầ u ti ên ch ứ a s ố nguy ên d ương  n : s ố l ư ợ n g ph ầ n t ử trong m ả ng A D òng ti ế p theo ch ứ a  n s ố nguy ên  A i ( 1  ≤ i  ≤ n ) l à c ác ph ầ n t ử c ủ a m ả ng ( 1  ≤ A i ≤ 1000 ). Đ ầ u ra : In ra m ộ t s ố th ự c l à trung b ình c ộ ng c ủ a t ấ t c ả c ác ph ầ n t ử c ủ a m ả ng  A đ ư ợ c l àm tr òn  t ớ i ch ữ s ố th ứ 3. Ví d ụ : Đ ầ u vào Đ ầ u ra 5 1 1 2 1 1 1 . 200",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 325,
+        "number_solved": 310,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "022_Giá trị nhỏ nhất",
+        "link": "https://uteoj.vn/solve/45bbb59a-ed7d-4c14-8cbe-39dda5efd6e4/details",
+        "content": "ID : 0 2 2 , Title :  Gi á tr ị nh ỏ nh ấ t Cho m ả ng  A  g ồ m  n  s ố nguy ên , t ìm gi á tr ị nh ỏ nh ấ t c ủ a m ả ng A . Đ ầ u vào : D òng  đ ầ u ti ên g ồ m s ố nguy ên d ương  n  ( 1  ≤ n  ≤ 1000 ) s ố l ư ợ ng ph ầ n t ử c ủ a m ả ng  A.  D òng ti ế p theo g ồ m  n  s ố nguy ên a i l à ph ầ n t ử th ứ i ( 1  ≤ i  ≤ n) c ủ a  m ả ng  A .  ( - 10 5 ≤ a i ≤ 10 5 ). Đ ầ u ra : M ộ t s ố nguyên duy nh ấ t l à gi á tr ị nh ỏ nh ấ t c ủ a m ả ng A. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 3 4 5 1 1",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 337,
+        "number_solved": 322,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "021_Phần tử chẵn",
+        "link": "https://uteoj.vn/solve/6bc5ee53-f16a-45dd-afba-5b7542572928/details",
+        "content": "ID : 0 21 , Title :  Ph ầ n t ử ch ẵ n Cho m ả ng  A  g ồ m  n  s ố nguy ên ,  đ ế m s ố l ư ợ ng ph ầ n t ử ch ẵ n c ủ a m ả ng A . Đ ầ u vào : D òng  đ ầ u ti ên g ồ m s ố nguy ên d ương  n  ( 1  ≤ n  ≤ 1000 ) s ố l ư ợ ng ph ầ n t ử c ủ a m ả ng  A.  D òng ti ế p theo g ồ m  n  s ố nguy ên a i l à ph ầ n t ử th ứ i ( 1  ≤ i  ≤ n) c ủ a  m ả ng  A .  ( - 1000  ≤ a i ≤ 1000). Đ ầ u ra : M ộ t s ố nguyên duy nh ấ t l à s ố l ư ợ ng ph ầ n t ử trong m ả ng A. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 3 4 5 1 1",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 329,
+        "number_solved": 321,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "020_Kiểm tra chữ số chung",
+        "link": "https://uteoj.vn/solve/74b88878-320a-4fc1-b7a4-30f7b3208e71/details",
+        "content": "ID : 0 20 , Title :  Ki ể m tra  ch ữ s ố c hu ng Cho hai s ố nguy ên  a  v à  b .  In ra  1 n ế u ch ính x ác m ộ t  ch ữ s ố xu ấ t hi ệ n  trong  c ả a  v à  b , ng ư ợ c l ạ i  in ra  0 . Đ ầ u vào : D òng duy nh ấ t ch ứ a hai s ố nguy ên  a  v à  b  ( 10 ≤ a , b  ≤ 99). Đ ầ u ra : In ra  1 n ế u ch ính x ác m ộ t  ch ữ s ố xu ấ t hi ệ n  trong  c ả a  v à  b , ng ư ợ c l ạ i in ra  0 . Ví d ụ : Đ ầ u vào Đ ầ u ra 12  23 1 Đ ầ u vào Đ ầ u ra 12 43 0",
+        "categories": [
+            "if-else"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 498,
+        "number_solved": 360,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "019_Kiểm tra một số nằm giữa",
+        "link": "https://uteoj.vn/solve/a3043e8a-63aa-40c5-acb0-c72f9164f50d/details",
+        "content": "ID : 0 19 , Title :  Ki ể m tra m ộ t s ố n ằ m gi ữ a Cho hai s ố nguy ên  a  v à  b .  In ra  1 n ế u ch ính x ác m ộ t trong  a  ho ặ c  b  n ằ m trong  kho ả ng  [10, 2 0] , ng ư ợ c l ạ i in ra  0 . Đ ầ u vào : D òng duy nh ấ t ch ứ a hai s ố nguy ên  a  v à  b  (0  ≤ a , b  ≤ 99). Đ ầ u ra : In ra  1 n ế u ch ính x ác m ộ t trong  a  ho ặ c  b  n ằ m trong kho ả ng  [10, 2 0] ,  ng ư ợ c l ạ i in ra  0 . Ví d ụ : Đ ầ u vào Đ ầ u ra 12 99 1 Đ ầ u vào Đ ầ u ra 8 99 0",
+        "categories": [
+            "if-else"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 483,
+        "number_solved": 420,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "018_Làm tròn số",
+        "link": "https://uteoj.vn/solve/be1d57b6-50a2-4c18-a305-20265ada47a0/details",
+        "content": "ID : 01 8 , Title :  L àm tr òn s ố B ạ n  đ ư ợ c  c ấ p hai s ố nguy ên d ương  a  v à  b  , nhi ệ m c ủ a c ủ a b ạ n l à t ính gi á tr ị c ủ a 𝒂 𝒃 v à in ra sau khi l àm tr òn l ên. Đ ầ u vào : M ộ t dòng g ồ m  2 s ố nguyên  a, b (1 ≤ a, b ≤ 10 6 ).  Đ ầ u ra: M ộ t  s ố nguy ên d ương duy nh ấ t l à  gi á tr ị c ủ a 𝒂 𝒃 sau khi l àm tr òn l ên. Ví d ụ : Đ ầ u vào Đ ầ u ra 4 2 2 Đ ầ u vào Đ ầ u ra 5 2 3",
+        "categories": [
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 494,
+        "number_solved": 422,
+        "course": "Nhập Môn Lập Trình",
+        "point": 2000
+    },
+    {
+        "title": "017_Bội chung nhỏ nhất",
+        "link": "https://uteoj.vn/solve/136d9765-5f94-4fd1-aa20-02e4985e8dd0/details",
+        "content": "ID : 01 7 , Title :  B ộ i chung nh ỏ nh ấ t B ạ n  đ ư ợ c cung c ấ p hai s ố nguy ên d ương  a  v à  b  , nhi ệ m v ụ c ủ a b ạ n l à t ìm b ộ i  chung nh ỏ nh ấ t c ủ a  a  v à  b. Đ ầ u vào : M ộ t dòng g ồ m  2 s ố nguyên  a, b (1 ≤ a, b ≤ 10 6 ).  Đ ầ u ra: M ộ t s ố nguy ên d ương duy nh ấ t l à b ộ i chung nh ỏ n h ấ t c ủ a  a v à  b . Ví d ụ : Đ ầ u vào Đ ầ u ra 3 7 21 Đ ầ u vào Đ ầ u ra 10 2 10",
+        "categories": [
+            "loop",
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 419,
+        "number_solved": 322,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "016_Ước chung lớn nhất",
+        "link": "https://uteoj.vn/solve/183f89a9-39be-4f63-9df0-f6c2a157909a/details",
+        "content": "ID : 01 6 , Title :  Ư ớ c chung l ớ n  nh ấ t B ạ n  đ ư ợ c cung c ấ p hai s ố nguy ên d ương  a  v à  b  , nhi ệ m v ụ c ủ a b ạ n l à t ìm  ư ớ c  chung l ớ n nh ấ t c ủ a  a  v à  b. Đ ầ u vào : M ộ t dòng g ồ m  2 s ố nguyên  a, b (1 ≤ a, b ≤ 10 6 ).  Đ ầ u ra: M ộ t s ố nguy ên d ương duy nh ấ t l à  ư ớ c chung l ớ n n h ấ t c ủ a  a v à  b . Ví d ụ : Đ ầ u vào Đ ầ u ra 21 7 7 Đ ầ u vào Đ ầ u ra 21 14 7",
+        "categories": [
+            "loop",
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 413,
+        "number_solved": 390,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "015_Đoạn thẳng",
+        "link": "https://uteoj.vn/solve/e17f8301-1139-4a50-8232-fab2d07cad0b/details",
+        "content": "ID : 01 5 , Title :  Đo ạ n th ẳ n g Cho hai đo ạ n th ẳ ng  A B và  C D n ằ m trên tr ụ c s ố . Đo ạ n th ẳ ng  A B kéo dài t ừ đi ể m  a đ ế n đi ể m  b , và đo ạ n th ẳ ng  C D kéo dài t ừ đi ể m  c đ ế n đi ể m  d . Hãy ki ể m tra xem hai đo ạ n th ẳ ng có đi ể m chu ng không? Đ ầ u vào : M ộ t d òng g ồ m  4 s ố nguy ên  a, b, c , d ( 1  ≤ a, b, c , d ≤ 1000 , a ≤ b, c  ≤ d ).  Đ ầ u ra:  N ế u hai  đo ạ n th ẳ ng c ó  ít nh ấ t m ộ t  đi ể m chung h ãy in ra  YES,  ng ư ợ c l ạ i in  ra  NO. Ví d ụ : Đ ầ u vào Đ ầ u ra 1 2 2 3 YES Đ ầ u vào Đ ầ u ra 1 2  3 4 NO",
+        "categories": [
+            "if-else",
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 478,
+        "number_solved": 435,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "014_Hình chữ nhật",
+        "link": "https://uteoj.vn/solve/4c892039-cf65-4c2f-a0f1-26215cc8a7c6/details",
+        "content": "ID : 01 4 , Title :  H ình ch ữ nh ậ t Cho  đ ộ d ài 3 c ạ nh  a, b, c  c ủ a h ình ch ữ nh ậ t, nhi ệ m v ụ c ủ a b ạ n l à t ìm ra  đ ộ d ài c ủ a  c ạ nh c òn l ạ i. Đ ầ u vào : M ộ t d òng g ồ m 3 s ố nguy ên  a, b, c  ( 1  ≤ a, b, c  ≤ 1000).  Đ ầ u v ào  đ ả m b ả o  lu ôn t ồ n t ạ i  đ áp  án. Đ ầ u ra:  In ra  đ ộ d ài c ủ a c ạ nh c òn l ạ i . Ví d ụ : Đ ầ u vào Đ ầ u ra 4 3 4 3",
+        "categories": [
+            "if-else"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 456,
+        "number_solved": 442,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "013_Hoá đơn tiền điện",
+        "link": "https://uteoj.vn/solve/7064d983-76ab-45ad-8210-bd354d71d6af/details",
+        "content": "ID : 013, Title : Hoá đơn ti ề n đi ệ n Ti ề n đi ệ n h àng tháng  đ ư ợ c t ính theo c ông th ứ c : - T ừ kWh 0 đ ế n 50 :  a  đ ồ ng / kWh - T ừ kWh 51 đ ế n 100 :  b  đ ồ ng / kWh - T ừ kWh 101 đ ế n 150 :  c  đ ồ ng / kWh - T ừ kWh 151 tr ở đi :  d  đ ồ ng / kWh Cho s ố kWh s ử d ụ ng là  x  và b ố n s ố nguyên  a, b, c, d  . Hãy tính giá ti ề n đi ệ n . Đ ầ u vào : M ộ t dòng g ồ m 5 s ố nguyên  x, a, b, c, d  (1 ≤ x, a, b, c, d ≤ 1000)  Đ ầ u ra:  In  ra giá ti ề n đi ệ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 60 1 2 3 4 70",
+        "categories": [
+            "if-else"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 506,
+        "number_solved": 478,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "012_Giai thừa",
+        "link": "https://uteoj.vn/solve/4f7beba6-e4b8-4a1b-b58c-26c891b7866f/details",
+        "content": "ID : 0 1 2 , Title :  G i a i th ừ a B ạ n  đ ư ợ c cung c ấ p s ố nguy ên kh ông  âm  n.  Nhi ệ m v ụ c ủ a b ạ n l à t ính  n ! Đ ầ u vào : M ộ t dòng g ồ m s ố nguy ên d ương  n  ( 0 ≤ n ≤ 20 ) Đ ầ u ra: In  ra  m ộ t s ố nguy ên l à gi á tr ị c ủ a  n! Ví d ụ : Đ ầ u vào Đ ầ u ra 5 120",
+        "categories": [
+            "loop"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 506,
+        "number_solved": 468,
+        "course": "Nhập Môn Lập Trình",
+        "point": 210
+    },
+    {
+        "title": "011_Số chẵn",
+        "link": "https://uteoj.vn/solve/60ca35e8-51e5-4004-9a5f-f3ea84c72056/details",
+        "content": "ID : 0 1 1 , Title :  S ố ch ẵ n B ạ n  đ ư ợ c cung c ấ p s ố nguy ên d ương  n.  In ra các s ố nguyên dương không vư ợ t quá  n và  chia h ế t cho  2 theo  th ứ t ự gi ả m d ầ n . Đ ầ u vào : M ộ t dòng g ồ m s ố nguy ên d ương  n  (2 ≤ n ≤ 1000) Đ ầ u ra: In ra các s ố nguyên dương không vư ợ t quá  n và  chia h ế t cho  2 theo  th ứ t ự gi ả m d ầ n . Ví d ụ : Đ ầ u vào Đ ầ u ra 7 6 4 2",
+        "categories": [
+            "if-else",
+            "loop"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 433,
+        "number_solved": 414,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "010_Vòng lặp",
+        "link": "https://uteoj.vn/solve/21b600c9-06f8-4114-bcc5-39ddfe2e1a05/details",
+        "content": "ID : 0 10 , Title :  V òng l ặ p Cho hai s ố nguy ên  l  v à  r .  H ãy in ra c ác s ố nguy ên n ằ m  trong kho ả ng  [ l, r ] theo th ứ t ự t ừ nh ỏ t ớ i l ớ n .  Đ ầ u vào : M ộ t dòng g ồ m hai s ố nguy ên  l  v à  r  (1  ≤ l ≤ r ≤ 100) Đ ầ u ra: M ộ t d òng g ồ m c ác s ố nguy ên n ằ m trong kho ả ng  [ l, r ] theo t h ứ t ự t ừ nh ỏ t ớ i l ớ n. Ví d ụ : Đ ầ u vào Đ ầ u ra 3 5 3 4 5",
+        "categories": [
+            "loop"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 510,
+        "number_solved": 487,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    },
+    {
+        "title": "009_Kiểm tra số nguyên tố",
+        "link": "https://uteoj.vn/solve/e859e957-b04d-4001-83ae-ef1493a9bd5d/details",
+        "content": "",
+        "categories": [
+            "if-else",
+            "loop",
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 495,
+        "number_solved": 383,
+        "course": "Nhập Môn Lập Trình",
+        "point": 1000
+    }
+]

@@ -1,0 +1,824 @@
+[
+    {
+        "title": "DuongDiROBOT",
+        "link": "https://uteoj.vn/solve/a7c3d5a7-e254-4866-922e-3a5a684ce14f/details",
+        "content": "1. B à i : Đ ư ờ n g đ i c ủ a R o b o t Cho một bảng vuông (n x n) ô (2<=n<=100) các ô ghi các số là 0 hoặc 1. Tìm đường đi của Robot, từ góc trái trên xuống góc phải dưới theo nguyên tắc chỉ được dịch chuyển sang phải và xuống dưới sao cho các số trên đường đi tạo thành một số nhị phân có giá trị lớn nhất. Dữ liệu vào : Nhập từ bàn phím gồm  - Dòng đầu tiên ghi giá trị  - n dòng tiếp theo, trên mỗi dòng ghi n số 0 hoặc 1 các số này cách nhau ít nhất một khoảng trắng. Dữ liệu ra : Ghi ra màn hình một số duy nhất là giá trị thập phân của số nhị phân được tạo thành ở trên. Ví dụ : INPUT OUTPUT 5  1  0  1  1  0 0  0  1  0  1 0  0  1  0  1 1  0  0  1  1 1  1  0  1  0 374",
+        "categories": [],
+        "difficulty": "Khó",
+        "number_participants": 38,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "DoiHe16Sang10",
+        "link": "https://uteoj.vn/solve/fa0f0b36-0b59-41c2-bca9-9e1220347986/details",
+        "content": "Trang 1/2 Câu 2: (2.5 điểm) Viết chương trình đổi một số từ hệ thập lục phân sang hệ thập phân. Dữ liệu vào:  Nhập từ bàn phím  một số duy nhất ở hệ thập lục phân. Dữ liệu ra: Xuất ra màn hình một số nguyên duy nhất thể hiện kết quả sau khi đổi sang hệ thập phân. Ví dụ: INPUT 1234 OUTPUT 466",
+        "categories": [
+            "math",
+            "string"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 363,
+        "number_solved": 101,
+        "course": "Nhập Môn Lập Trình",
+        "point": 50
+    },
+    {
+        "title": "DemTu",
+        "link": "https://uteoj.vn/solve/75ab7a47-ffe7-4ea8-ad63-64cce94aa2e9/details",
+        "content": "Trang  2 /2 ĐẾM TỪ Cho một chuỗi ký tự (chiều dài tối đa 200 ký tự) chỉ chứa các ký tự từ a đến z, A đến Z và ký tự trắng.  Yêu cầu: Đếm xem trong chuỗi vừa nhập có bao nhiêu từ? Các từ được phân biệt bởi ít nhất một ký tự trắng. Dữ liệu vào: Bàn phím gồm một dòng duy nhất chứa chuỗi cho trước ( cuối dòng không có ký tự xuống dòng (enter) ). Dữ liệu ra:  Xuất ra màn hình  một số nguyên duy nhất cho biết số từ đếm được. Ví dụ: INPUT Cong nghe Thong tin OUTPUT 4",
+        "categories": [
+            "string"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 651,
+        "number_solved": 277,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "CapSo",
+        "link": "https://uteoj.vn/solve/8a114916-c288-4101-9afa-d622d7266ac6/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Cho trước một số nguyên N (1 < N < 80). Hãy tìm tất cả các cặp số nguyên có 5 chữ số A, B thỏa  các điều kiện sau:  A/B = N ( A chia B đúng bằng N).  Các chữ số của A  và B  khác nhau từng đôi một. INPUT:  Nhập từ bàn phím, g ồm nhiều dòng mỗi dòng là một số  nguyên N (1<N<80). Khi nhập  đến số 0 thì kết thúc input. OUTPUT : Với mỗi N trong Input, xuất ra tất cả các cặp A,B tìm được theo thứ tự tăng dần của  A mỗi cặp trên 1 hàng theo dạng xxxxx / xxxxx =N. Nếu không có xuất ra chuỗi KHONG CO.  Kết quả của mỗi test cách nhau một dòng trắng. Ví dụ: CAPSO.INP CAPSO.OUT 61 62 0 KHONG CO 79546 / 01283 = 62 94736 / 01528 = 62",
+        "categories": [],
+        "difficulty": "Khó",
+        "number_participants": 37,
+        "number_solved": 6,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "DayNhiPhan",
+        "link": "https://uteoj.vn/solve/adcb20b5-ef8f-468f-a385-38b21b682a3f/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 SINH DÃY NH Ị PHÂN Vi ết ch ương tr ình nh ập v ào s ố tự nhi ên N (0<N<15) Xu ất ra tất các các d ãy s ố nhị phân có N bit. Ví d ụ input: 1 output: 0 1 ====== input 2 0 0 0 1 1 0 1 1",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 90,
+        "number_solved": 32,
+        "course": "Olympic Tin Học",
+        "point": 170
+    },
+    {
+        "title": "Fibo",
+        "link": "https://uteoj.vn/solve/3d2bc3f6-5843-4dfc-a924-3a1e1fb3459f/details",
+        "content": "Dãy số fibonaci được đinh nghĩa như sau: F 0  = 0 F 1  = 1 F i  = F i-1  + F i-2   (Với mọi  i >1) Yêu cầu: Tìm  F n  của dãy với n nhập từ bàn phím và n < =  50. Kết quả xuất ra màn hình một số  duy nhất là giá trị tìm được. Ví dụ  1 : INPUT 3 OUTPUT 2 Ví dụ  2 : INPUT 5 OUTPUT 5",
+        "categories": [
+            "math"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 447,
+        "number_solved": 138,
+        "course": "Nhập Môn Lập Trình",
+        "point": 60
+    },
+    {
+        "title": "FerryLoading",
+        "link": "https://uteoj.vn/solve/d7e232c8-1771-433d-a321-23b66e123020/details",
+        "content": "Website thi l ậ p trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Trư ớ c đây  khi c ầ n v ậ n chuy ể n xe ô tô qua sông ,  các  chi ế c phà đã đư ợ c  s ử d ụ ng r ấ t ph ổ bi ế n .  Khi  phà  qua sông,  nó s ẽ di chuy ể n trên m ộ t  tuy ế n  đư ờ ng  sông dành riêng cho nó . Xe  ô tô đ ế n b ế n s ẽ ph ả i ch ạ y lên phà t ừ m ộ t đ ầ u,  r ồ i  phà  ch ạ y  qua sông , l úc đ ế n b ờ bên kia  thì  xe  ch ạ y ra t ừ đ ầ u kia  c ủ a phà. M ộ t  chuy ế n  phà có th ể đưa n xe ô tô qua sông  trong  t phút và  quay  tr ở l ạ i trong  t phút . m chi ế c  xe đ ế n b ế n phà  theo m ộ t  l ị ch trình nh ấ t đ ị nh.  Nhi ệ m v ụ c ủ a b ạ n là tìm ra  kho ả ng th ờ i gian  ng ắ n nh ấ t  đ ể t ấ t c ả xe  có th ể đư ợ c v ậ n chuy ể n  qua sông , và s ố l ầ n  t ố i thi ể u  phà ch ạ y  qua b ờ bên kia sông đ ể chuy ể n h ế t s ố xe đó . Input: Dòng đ ầ u tiên  trong file input  ch ứ a  c ,  là  s ố lư ợ ng các  test .  Đ ầ u m ỗ i  test là các giá tr ị n, t,  m . m dòng ti ế p theo, m ỗ i  dòng cho bi ế t th ờ i đi ể m (đơn v ị : phút)  đi đ ế n  b ế n phà  c ủ a m ỗ i chi ế c xe.  Nhà đ i ề u hành có th ể cho  ch ạ y phà b ấ t  c ứ khi nào h ọ mu ố n, nhưng  ch ỉ có th ể cho lên  phà  các  chi ế c  xe đã đ ế n  b ế n t ừ trư ớ c th ờ i đi ể m  đó đ ế n hi ệ n t ạ i .  Output: Đ ố i v ớ i m ỗ i  test ,  c ầ n xu ấ t ra  m ộ t dòng  duy nh ấ t  ch ứ a 2 s ố nguyên: th ờ i  đi ể m  khi chi ế c  xe cu ố i cùng đ ư ợ c  đưa  sang  phía bên kia  b ờ sông, và s ố lư ợ ng t ố i thi ể u các chuy ế n đi qua b ờ bên kia c ủ a  phà đ ể mang  h ế t  s ố xe  qua sông  tính  t ớ i th ờ i đi ể m đó. V ớ i 0 < n, t, m < 1440. Th ờ i gian đ ế n  b ế n phà  c ủ a  m ỗ i  xe trong m ỗ i  test đư ợ c x ế p theo th ứ t ự không gi ả m. Input mẫu 2 2 10 10 0 10 20 30 40 50 60 70 80 90 2 10 3 10 30 40 Output  mẫu 100 5 50 2",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 5,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Restore",
+        "link": "https://uteoj.vn/solve/a7bdc65e-1d4a-4409-be83-834ff9143b7e/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Restore The number S is called the mean of two numbers R1 and R2 if S  is equal to (R1+R2)/2. Hung's birthday present for Quang was two integers R1 and R2. Quang promptly calculated their mean which also happened to be an integer but then lost R2! Help Quang restore R2. Input The first and only line of input contains two integers R1 and S, both between - 1000 and 1000. Output Output R2 on a single line. Sample test data input 11 15 output 19 input 4 3 output 2",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 59,
+        "number_solved": 27,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "TapCon",
+        "link": "https://uteoj.vn/solve/ae90e5bd-3562-4e47-a7d9-13d1b4910b48/details",
+        "content": "1 /3 pages Tập con Xét tập N số tự nhiên đầu tiên{1..N}.  Nếu N=3, ta có một cách chia tập này thành 2 tập con sao cho tổng các số trong 2 tập con này bằng nhau: {1,2} {3} Nếu N=4, ta có một cách chia: {1,4} {2,3} Nếu N=5 hoặc bằng 6, ta không có cách chia, vì tổng các số trong hai tập này là 15 và 21, không thể chia đôi. Nếu N=7 ta có 4 cách chia: {2,3,4,5}  {1,6,7} {1,3,4,6}  {2,5,7} {1,2,5,6}  {3,4,7} {3,5,6} {1,2,4,7} Yêu cầu:  Cho giá trị  N. Hãy  tính số cách chia. Không liệt kê ra các cách chia. Dữ liệu  vào:  nhập từ bàn phím một số  tự nhiên  duy nhất  N (2<N<100). Kết quả: xuất ra màn hình  một số tự nhiên cho biết có bao nhiêu cách chia. Ví dụ: INPUT: 8 OUTPUT 7",
+        "categories": [],
+        "difficulty": "Khó",
+        "number_participants": 97,
+        "number_solved": 13,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "ChenTang",
+        "link": "https://uteoj.vn/solve/a98708b6-7e9c-429e-a696-b740bfdf8587/details",
+        "content": "Cho A là một mảng các số nguyên có n (n<200)  phần tử  đã được sắp xếp tăng dần và một số  nguyên X. Yêu cầu:  Chèn X vào trong mảng sao cho mảng vẫn tăng . Dữ liệu vào:  từ bàn phím  có cấu trúc như sau: - Dòng đầu tiên là hai số nguyên dương n và x biểu diễn số phần tử của mảng A và  giá  trị  X . - Dòng tiếp theo là n số nguyên (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra:  xuất ra màn hình  một  dòng duy nhất chứa n+1  số nguyên  là các phần tử của mảng A  sau khi chèn X Ví dụ: INPUT 6  5 2  3  4  5  6  7  OUTPUT 2  3  4  5  5 6  7 ",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 420,
+        "number_solved": 145,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "LAMQUEN",
+        "link": "https://uteoj.vn/solve/b134a8dc-5f5e-4e26-b4b0-f896399683e1/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Làm quen B ạn Điệu l à sinh viên năm nh ất v à r ất l ư ời học. Tuy nhi ên b ạn n ày mu ốn v ư ợt qua tất cả các môn thi trong k ỳ thi học kỳ sắp tới. Ai đó đ ã mách b ảo với bạn Điệu rằng tất cả sinh viên năm hai tr ở đi đều có thể giúp bạn v ư ợt qua kỳ thi, nh ưng s ự thật không phải vậy. Sự thật l à không có ai có th ể giúp bạn Điệu v ư ợt qua tất cả các môn cả nh ưng t ất cả họ đều nghĩ rằng có ai đó có th ể giúp bạn Điệu v à h ọ giới thiệu cho bạn Điệu ng ư ời n à y. Trong m ột nhóm sinh vi ên năm hai tr ở l ên, b ạn Điệu chọn một sinh vi ên A đ ể nhờ giúp đ ỡ, sinh vi ên A nói không th ể v à gi ới thiệu cho bạn Điệu sinh vi ên B. B ạn Điệu nhờ sinh vi ên B, sinh viên B l ại nói không thể v à gi ới thiệu sinh vi ên C và c ứ thế cho đế n khi nhóm này không còn ai đ ể nhờ. Cu ối c ùng b ạn Điệu nhận ra rằng ph ương pháp này không mang l ại kết quả mong muốn cho b ạn v à b ạn Điệu vô c ùng th ất vọng. Tuy nhi ên, sau đó b ạn Điệu nhận ra rằng bằng cách n ày b ạn Điệu có thể l àm quen đư ợc rất nhiều sinh viên các khóa trư ớc. Yêu c ầu: Vi ết ch ương tr ình ch ỉ cho bạn Điệu ai l à ngư ời đầu ti ên b ạn n ên nh ờ giúp đỡ sao cho t ổng số sinh vi ên mà b ạn Điệu l àm quen đư ợc l à cao nh ất có thể. D ữ liệu v ào: t ừ b àn phím có c ấu trúc nh ư sau: D òng đ ầu ti ên ch ứa số nguy ên N (1 < N < 1000) ch ỉ số l ư ợng sinh vi ên trong nhóm. Các sinh viên đư ợc đánh số từ 1 đến N. Trong s ố N d òng ti ếp theo, d òng th ứ i (1 ≤ i ≤ N) ch ứa một số nguy ên x bi ểu thị sinh vi ên i s ẽ giới thiệu cho bạn Điệu sinh vi ên x . D ữ liệu ra: ghi ra màn hình m ột s ố nguy ên duy nh ất biểu thị sinh vi ên mà b ạn Điệu n ên nh ờ giúp đỡ đầu ti ên. N ếu có nhiều giải pháp, kết quả chỉ cần chỉ ra sinh vi ên có ch ỉ số nhỏ nhất. Ví d ụ: INPUT OUTPUT 3 3 3 1 2 INPUT OUTPUT 6 2 3 4 3 1 5",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 19,
+        "number_solved": 9,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "BAI3_TinhTienDien",
+        "link": "https://uteoj.vn/solve/a4e7405c-0d92-4fa8-91a2-d4de3bf171c0/details",
+        "content": "Trang 1/2 Cho X là số Kwh điện tiêu thụ trong tháng của một hộ gia đình. Yêu cầu: Xuất ra số tiền gia đình này phải trả biết quy định về điện như sau:  1 - 48 Kwh đầu tiên giá 600đ/Kwh 2 - 48 Kwh tiếp theo giá 1004đ/Kwh  3 - 48 kwh kế tiếp giá 1214đ/Kwh  4 - Từ kwh thứ 145 trở đi, giá 1594đ/Kwh  Dữ liệu vào: Được  nhập từ bàn phím  một số nguyên X duy nhất (0≤X≤500) biểu thị số  Kwh đã tiêu thụ. Dữ liệu ra:  Xuất ra màn hình  một số nguyên duy nhất cho biết số tiền phải trả. Ví dụ: Dữ liệu vào 155 Dữ liệu ra 15279",
+        "categories": [
+            "logic"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 347,
+        "number_solved": 111,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "SoNguyenToNhoNhat",
+        "link": "https://uteoj.vn/solve/3953cfa8-9cc5-4935-9792-1ae5c0e83ed9/details",
+        "content": "Cho A là một mảng các số nguyên dương có n (n<100)  phần tử . Yêu cầu: Tìm số nguyên tố có giá trị  nhỏ  nhất trong mảng. Dữ liệu vào: có cấu trúc như sau: - Dòng đầu tiên là một số nguyên dương duy nhất n biểu diễn số phần tử của mảng A. - Dòng tiếp theo là n số nguyên dương (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của mảng A (0<A[i]<30.000). Dữ liệu ra: một số nguyên duy nhất cho biết số tìm được. Trường hợp không có xuất ra số 0. Ví dụ: INPUT 6  2  3  4  5  6  7  OUTPUT 2",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 451,
+        "number_solved": 118,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "LuckyNumber",
+        "link": "https://uteoj.vn/solve/bc5ef405-4d50-41b6-ab94-c0e3948b05cd/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM : http://fit.hcmute.edu.vn:8901 S Ố MAY MẮN Trong các ch ữ số từ 0 tới 9 th ì 4 và 7 là ch ữ số may mắn c òn l ại l à không may m ắn. Một số nguyên đư ợc gọi l à may m ắn nếu nó chỉ chứa các chữ số may mắn. Viết ch ương tr ình tìm s ố nguyên dương may m ắn thứ K. INPUT M ột d òng duy nh ất chứa một số nguyên dương K (1 ≤ K ≤ 10 9 ). OUTPUT M ột d òng duy nh ất chứa số nguy ên dương may m ắn thứ K. Ví d ụ input 1 output 4 input 2 output 7 input 3 output 44",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 57,
+        "number_solved": 13,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "RatAttack",
+        "link": "https://uteoj.vn/solve/4371adf5-ccc1-4c0f-95f4-fd4fa9fb0f29/details",
+        "content": "BOOM  – ĐÁNH BOOM Vào m ộ t ngày đ ẹ p tr ờ i, chu ộ t c ố ng  ở thành ph ố New York đ ồ ng lo ạ t sinh sôi  n ả y n ở r ấ t nhanh. Chúng t ậ p trung theo b ầ y và l ậ p thành các “ ổ chu ộ t” ngay dư ớ i  c ố ng thoát nư ớ c c ủ a thành ph ố . H ệ th ố ng c ố ng rãnh c ủ a New York đư ợ c t ổ ch ứ c  dư ớ i d ạ ng m ộ t lư ớ i ô vuông. Các trinh sát viên đã đi kh ả o sát t ừ ng nơi và đưa ra b ả n  báo cáo chi ti ế t v ề v ị trí và s ố lư ợ ng chu ộ t c ố ng  ở t ừ ng nơi hang  ổ c ủ a chúng. Báo  cáo này cho bi ế t chu ộ t thư ờ ng s ố ng chung thành t ừ ng b ầ y t ạ i nh ữ ng đi ể mgiao nhau  c ủ a  các  ố ng  c ố ng. Nhi ệ m  v ụ c ủ a  b ạ n  là  ph ả i  tìm  v ị trí đ ặ t  qu ả bom hơi đ ộ c  (gas  bomb) – có đ ộ khu ế ch tán là d, ở m ộ t đi ể m giao nhau nào đó đ ể tiêu di ệ t đư ợ c nhi ề u  chu ộ t nh ấ t có th ể Gi ả s ử m ạ ng lư ớ i c ố ng rãnh có kích thư ớ c 1024 x 1024, các đi ể m giao nhau  c ủ a các ố ng c ố ng có t ọ a đ ộ ( 𝑥 , 𝑦 ) . N ế u như tìm ra đư ợ c nhi ề u đi ể m  ( 𝑥 , 𝑦 ) có kh ả năng tiêu di ệ t s ố lư ợ ng chu ộ t như nhau và s ố lư ợ ng này là nhi ề u nh ấ t,thì ch ỉ c ầ n nêu ra đi ể m  ( 𝑥 , 𝑦 ) có ch ỉ s ố nh ỏ nh ấ t. Các ch ỉ s ố v ị trí  ( 𝑥 , 𝑦 ) đư ợ c s ắ p x ế p theo t ọ a đ ộ x  trư ớ c,  k hi  t ọ a đ ộ x  b ằ ng  nhau  thì  xét đ ế n t ọ a đ ộ y. Xét  m ộ t  v ị trí  ( 𝑥 1 , 𝑦 1 ) và đ ộ khu ế ch tán c ủ a bom hơi đ ộ c là d. M ộ t đi ể m  ( 𝑥 2 , 𝑦 2 ) n ằ m trong ph ạ m vi khu ế ch tán  c ủ a bom ph ả i th ỏ a đi ề u ki ệ n sau: 𝑚𝑎𝑥 ( 𝑎𝑏𝑠 ( 𝑥 2 − 𝑥 1 ) , 𝑎𝑏𝑠 ( 𝑦 2 − 𝑦 2 ) ) ≤ 𝑑 D ữ li ệ u đ ầ u vào: - Dòng  đ ầ u tiên ch ứ a s ố lư ợ ng test T  ( 1 ≤ 𝑇 ≤ 10 ) . - V ớ i m ỗ i test, o d òng đ ầ u là ph ạ m vi khu ế ch tán d c ủ a bom  ( 1 ≤ 𝑑 ≤ 50 ) .  o d òng th ứ 2 ch ứ a n – là s ố lư ợ ng “ ổ chu ộ t”( 1 ≤ 𝑛 ≤ 20000 ).",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 17,
+        "number_solved": 1,
+        "course": "Olympic Tin Học",
+        "point": 250
+    },
+    {
+        "title": "SoHoanHaoMaxNhoHonX",
+        "link": "https://uteoj.vn/solve/41a08cd5-9c2d-4fc4-817e-ff05c80940f5/details",
+        "content": "Cho A là một mảng các số nguyên dương có n (n<50)  phần tử  (được đánh số từ 0 đến n-1) và  một số nguyên x. Yêu cầu: Tìm số hoàn hảo lớn nhất nhưng nhỏ hơn x. Dữ liệu vào:  Nhập từ thiết bị nhập chuẩn  có cấu trúc như sau: - Dòng đầu tiên lần lượt là hai số nguyên n và x biểu diễn số phần tử của mảng A và  phần tử x. - Dòng tiếp theo là n số nguyên dương nhỏ hơn 10.000 (mỗi số cách nhau ít nhất một  khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra:  Xuất ra thiết bị xuất chuẩn  một số nguyên duy nhất cho biết giá trị tìm được, nếu  không có thì xuất ra số 0. Ví dụ: INPUT 6  7 2  3  4  5  6  7  OUTPUT 6",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 313,
+        "number_solved": 63,
+        "course": "Nhập Môn Lập Trình",
+        "point": 300
+    },
+    {
+        "title": "Ant",
+        "link": "https://uteoj.vn/solve/835f0e2b-9a7f-4743-ac8d-b09d56627186/details",
+        "content": "Website thi l ậ p trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Họ nhà kiến tổ chức một trò chơi như sau để mừng năm mới. Những chú kiến quây thành một  vòng tròn. Kiến chúa sẽ đưa ra một con số và gọi nó là số M (Mồi). Bắt đầu, kiến chúa đếm số 1,  theo chiều kim đồng hồ, các chú kiến lần lượt đếm số tiếp theo. Đến lượt chú kiến đếm phải số  đúng bằng số M thì sẽ phải đi ra khỏi vòng tròn. Việc đếm lại từ 1 bắt đầu từ chú kiến tiếp theo,  theo chiều kim đồng hồ. Trò chơi kết thúc, khi chỉ còn lại một chú kiến. Chú kiến đó sẽ nhận được món qùa đầu năm của  họ nhà kiến. Biết số chú kiến ban đầu trên vòng tròn  và số M. Hãy xác định số thứ tự của chú kiến sẽ nhận  được phần thưởng may mắn. Các chú kiến được đánh số thứ tự theo chiều kim đồng hồ, bắt đầu  từ kiến chúa có số hiệu 1. Dữ liệu  Dòng 1: chứa số nguyên dương N, là số chú kiến trên vòng tròn.  Dòng 2: chứa số nguyên dương M. Kết qủa Gồm 1 dòng duy nhất, chứa số thứ tự của chú kiến sẽ nhận được món qùa đầu năm Giới hạn  1 ≤ N ≤ 10 12 .3 ≤ M ≤ 10 6 .  M ≤ N. Ví dụ Dữ liệu 7  3 Kết quả 4 Giải thích Thứ tự những chú kiến phải ra kh ỏi vòng tròn lần lượt là: 3 6 2 7 5 1. Chú kiến 4 là chú kiến may mắn!",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 23,
+        "number_solved": 2,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "UCLNHaiPhanTuMin",
+        "link": "https://uteoj.vn/solve/c10fe91f-baa3-442a-a8b8-9059dc3989b8/details",
+        "content": "Cho A là một mảng các số nguyên dương có n (n<10000)  phần tử  (được đánh số từ 0 đến n-1). Yêu cầu: Tìm ước chung lớn nhất của hai phần tử nhỏ nhất trong mảng. Dữ liệu vào:  Nhập từ thiết bị nhập chuẩn  có cấu trúc như sau: - Dòng đầu tiên là một số nguyên dương duy nhất n biểu diễn số phần tử của mảng A. - Dòng tiếp theo là n số nguyên dương nhỏ hơn 10.000 (mỗi số cách nhau ít nhất một  khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra: Ghi  ra thiết bị xuất chuẩn  một số nguyên duy nhất là giá trị tính được. Ví dụ: INPUT 6  20  6  28  50  15  7 0 OUTPUT 3",
+        "categories": [
+            "math",
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 388,
+        "number_solved": 109,
+        "course": "Nhập Môn Lập Trình",
+        "point": 60
+    },
+    {
+        "title": "DayConTangDan",
+        "link": "https://uteoj.vn/solve/c50b2fd0-6e38-4759-a7a9-686d19a86bb5/details",
+        "content": "Bài 1  : Dãy con tăng dần  Một dãy số a 1 , a 2 , a 3 , ... ..,a n  được gọi là dãy tăng nếu a 1 <=a 2 <=a 3 ...... <=a n Cho một dãy gồm tối đa  n số (1<=n<=10000) . Viết chương trình  tìm chiều dài dãy con liên tiếp tăng dần dài nhất trong dãy nói trên. Dữ liệu vào Nhập từ bàn phím  gồm : - Dòng đầu ghi giá trị n - n dòng tiếp theo gồm n số nguyên dương các số này cách nhau ít nhất một khoảng trắng. Dữ liệu ra  :  Xuất ra màn hình  1 số duy nhất là độ dài của dãy con liên tiếp dài nhất tìm được. Ví dụ : INPUT OUTPUT 11 1 4 10 8 3 4 3 1 1 2 5 4",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 81,
+        "number_solved": 31,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "TimXXuatHienCuoiCung",
+        "link": "https://uteoj.vn/solve/ce767885-654e-479b-a1a8-74b239554203/details",
+        "content": "Cho A là một mảng các số nguyên có n (n<200)  phần tử  và một số nguyên X. Yêu cầu:  Tìm vị trí xuất hiện cuối cùng của X trong mảng . Dữ liệu vào:  từ bàn phím  có cấu trúc như sau: - Dòng đầu tiên là hai số nguyên dương n và x biểu diễn số phần tử của mảng A và  giá  trị  X . - Dòng tiếp theo là n số nguyên (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra:  xuất ra màn hình  một  số nguyên duy nhất cho biết vị trí cuối cùng của X trong mảng  (Chỉ số bắt đầu từ 0). Nếu không tìm thấy xuất ra -1. Ví dụ: INPUT 6  5 2  3  4  5  6  7  OUTPUT 3",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 379,
+        "number_solved": 137,
+        "course": "Nhập Môn Lập Trình",
+        "point": 80
+    },
+    {
+        "title": "TBCKhongChiaHetChoX",
+        "link": "https://uteoj.vn/solve/8560ac6c-d373-43f3-bb57-12bda5042adb/details",
+        "content": "Trung Bình Cộng Không Chia Hết X Cho A là một mảng các số nguyên dương có n (n<100)  phần tử  (được đánh số từ 0 đến n- 1) và một số nguyên dương x. Yêu cầu: Tính trung bình cộng (làm tròn theo nguyên tắc phần thập phân <0.5 thì làm  tròn xuống, ngược lại làm tròn lên) các phần tử không chia hết cho x. Dữ liệu vào:  từ bàn phím  có cấu trúc như sau: - Dòng đầu tiên lần lượt là hai số nguyên dương n và x biểu diễn số phần tử của mảng A và phần tử x. - Dòng tiếp theo là n số nguyên dương nhỏ hơn 100.000 (mỗi số cách nhau ít  nhất một khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra:  xuất ra màn hình  một số nguyên duy nhất cho biết giá trị tính được. Ví dụ: INPUT 6  3 2  3  4  5  6  7  OUTPUT 5",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 400,
+        "number_solved": 100,
+        "course": "Nhập Môn Lập Trình",
+        "point": 60
+    },
+    {
+        "title": "TimMinCuaMaxDong",
+        "link": "https://uteoj.vn/solve/94e618d7-a053-4920-b1ee-3c7f7c8fb077/details",
+        "content": "Trang 1/2 Tìm Max nhỏ nhất Cho ma trận A kích thước M x N (0<M,N<100) chứa các số nguyên dương nhỏ hơn 100.000. Giả sử x i  là phần tử lớn nhất trên dòng i của ma trận A. Yêu cầu: Tìm phần tử x i  có giá trị nhỏ nhất. Dữ liệu vào: Nhập từ thiết bị nhập chuẩn (bàn phím) có cấu trúc như sau: - Dòng đầu tiên là hai số nguyên dương M, N biểu diễn kích thước của ma trận A (M dòng, N cột). - M dòng tiếp theo, mỗi dòng là N số nguyên (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là N phần tử của từng dòng tương ứng của ma trận. Dữ liệu ra: Xuất ra thiết bị xuất chuẩn (Màn hình) một số nguyên duy nhất cho biết giá trị tính được. Ví dụ: INPUT 3 4  3 1  5  6 4  5 2 3 8 9 7 6 OUTPUT 5",
+        "categories": [
+            "array-2D"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 388,
+        "number_solved": 163,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "Bai2_UCLNCua2PTMin",
+        "link": "https://uteoj.vn/solve/4ccb596c-0793-4ba8-b37e-c499ee035266/details",
+        "content": "Cho A là một mảng các số nguyên dương có n (n<10000)  phần tử  (được đánh số từ 0 đến n-1). Yêu cầu: Tìm ước chung lớn nhất của hai phần tử nhỏ nhất trong mảng. Dữ liệu vào: Được nhập từ bàn phím có cấu trúc như sau: - Dòng đầu tiên là một số nguyên dương duy nhất n biểu diễn số phần tử của mảng A. - Dòng tiếp theo là n số nguyên dương nhỏ hơn 10.000 (mỗi số cách nhau ít nhất một  khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra: Xuất ra màn hình một số nguyên duy nhất là giá trị tính được. Ví dụ: Dữ liệu vào 6  20  6  28  50  15  7 0 Dữ liệu ra 3",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 387,
+        "number_solved": 114,
+        "course": "Nhập Môn Lập Trình",
+        "point": 60
+    },
+    {
+        "title": "PhuongTrinhBac2",
+        "link": "https://uteoj.vn/solve/e2b94fb0-4fc1-4e24-b0bc-dff9d4cb7c20/details",
+        "content": "Xét phương trình ax 2 + bx + c = 0 Dữ liệu vào: một dòng duy nhất chứa 3 số thực a,b,c (mỗi số cách nhau ít nhất 1  khoảng trắng) của phương trình ax 2 + bx + c = 0. Dữ liệu ra: 1 một số nguyên duy nhất cho biết số lượng nghiệm theo nguyên tắc  như sau: Nếu phương trình vô nghiệm, xuất số 0. Nếu phương trình có nghiệm duy nhất, xuất số 1. Nếu phương trình có 2 nghiệm phân biệt, xuất số 2. Nếu phương trình có nghiệm kép, xuất số 3. Nếu phương trình có nghiệm tùy ý, xuất số 4. Ví dụ: INPUT 1 2 -3  OUTPUT 2",
+        "categories": [
+            "if-else",
+            "math"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 394,
+        "number_solved": 113,
+        "course": "Nhập Môn Lập Trình",
+        "point": 50
+    },
+    {
+        "title": "TrungBinhCong",
+        "link": "https://uteoj.vn/solve/72c83680-d890-4432-bd96-ae08d5ec1917/details",
+        "content": "Trang  1 /2 TRUNG BÌNH CỘNG Cho A là một mảng các số nguyên  dương có n (n<100)  phần tử  (0<A[i]<30000, 0≤i<n). Yêu cầu: Xuất ra trung bình cộng (lấy phần nguyên) các phần tử chia hết cho 5 trong mảng. Dữ liệu vào: nhập từ bàn phím có cấu trúc như sau: - Dòng đầu tiên là một số nguyên dương duy nhất n biểu diễn số phần tử của mảng A. - Dòng tiếp theo là n số nguyên (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra: xuất ra màn hình một số nguyên dương duy nhất cho biết giá trị tính được. Ví dụ: INPUT 6  10  3  10  2  15 7  OUTPUT 1",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 397,
+        "number_solved": 98,
+        "course": "Nhập Môn Lập Trình",
+        "point": 50
+    },
+    {
+        "title": "TongKyTuSo",
+        "link": "https://uteoj.vn/solve/2a6f2f66-6f7d-47e9-8842-76d057dcdad4/details",
+        "content": "Trang 1/2 T ổ ng Ký T ự S ố Cho m ộ t chu ỗ i ký t ự (chi ề u dài t ố i đa 200 ký t ự ) ch ỉ ch ứ a các ký t ự t ừ a đ ế n z, ký t ự tr ắ ng  và các ký s ố t ừ 0 đ ế n 9. Yêu c ầ u: Tính t ổ ng các ký s ố trong chu ỗ i ký t ự cho trư ớ c. D ữ li ệ u vào:  M ộ t dòng duy  nh ấ t ch ứ a chu ỗ i cho trư ớ c D ữ li ệ u ra:  M ộ t s ố nguyên duy nh ấ t cho bi ế t t ổ ng tìm đư ợ c Ví d ụ : INPUT abc1d23e OUTPUT 6",
+        "categories": [
+            "string"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 485,
+        "number_solved": 213,
+        "course": "Nhập Môn Lập Trình",
+        "point": 70
+    },
+    {
+        "title": "Chuoi",
+        "link": "https://uteoj.vn/solve/6b3e0ee7-1cf0-4e16-82a1-7a3397834171/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 3 : CHU ỖI Vi ết ch ương tr ình nh ập v ào m ột chuỗi S có chiều d ài t ối đa 100 ký tự ch ỉ gồm các ký tự ch ữ cái, chữ số v à kho ảng trắng . - Xu ất chuỗi S vừa nhập ra m àn hình. - Xu ất chuỗi S vừa nhập ra màn hì nh theo th ứ tự đảo ng ư ợc. - Xu ất các ký tự in hoa trong chuỗi m ỗi ký tự tr ên 1 dòng. - Tìm t ừ có chiều d ài dài nh ất trong chuỗi. - C hu ỗi chuẩn hóa l à chu ỗi không có ký tự trắng ở đầu v à cu ối, mỗi từ cách nhau đúng 1 kho ảng trắng. H ãy xóa b ớt các kho ảng trắng trong chu ỗi vừa nhập để chuỗi trở th ành chu ỗi chu ẩn hóa. D ữ liệu v ào : nh ập t ừ bàn phím : M ột d òng duy nh ất chứa chu ỗi ký tự. K ết quả : xu ất ra m àn hình g ồm các dòng : - Dòn g đ ầu ti ên ghi ch u ỗi vừa nhập . - Dòng th ứ 2 ghi chu ỗi đ ảo ng ư ợc của chuỗi vừa nhập. - Các dòng ti ếp theo, mỗi d òng ch ứa 1 ký tự là các ký t ự in hoa trong chuỗi . - Dòng ti ếp theo chứa t ừ có chi ều d ài dài nh ất trong c hu ỗi. Nếu có nhiều từ có chiều d ài b ằng nhau v à dài nh ất th ì xu ất ra từ bên trái nh ất trong số đó . - Dòng cu ối c ùng ghi chu ỗi sau khi đ ã đư ợc chuẩn hóa. Ví d ụ 1 : INPUT OUTPUT Dh Spkt T p. hcm Dh Spkt T p. hcm m ch. p T tkpS hD D S T Tp.hcm Dh Spkt Tp.hcm Ví d ụ 2: INPUT OUTPUT k hoa cntt k hoa cntt ttnc aohk khoa khoa cntt",
+        "categories": [
+            "string"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 365,
+        "number_solved": 59,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "ReOrder",
+        "link": "https://uteoj.vn/solve/7740fef0-1dca-4808-9c6d-5c264d3e7808/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Re o rder You will be given three integers A, B and C. The numbers will not be given in that exact order, but we do know that A is less than B and B less than C. In order to make for a more pleasant viewing, we want to rearrange them in the given order. Input The first line contains three positive integers A, B  and C, not necess arily in that order. All three numbers will be less than or equal to 100. The second line contains three uppercase letters 'A', 'B' and 'C' (with no spaces between them) representing the desired order. Output Output the A, B and C in the desired order on a single line, separated by single spaces. Sample test data input 1 5 3 ABC output 1 3 5 input 6 4 2 CAB output 6 2 4",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 65,
+        "number_solved": 26,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "THEOVET",
+        "link": "https://uteoj.vn/solve/6c45b509-dff5-4928-9bf0-35fcacdae447/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 THEO V ẾT Đoàn thám hi ểm sa m ạng Sahara xu ất phát t ừ điểm có tọa độ (XS,YS) sau N ngày kh ảo sát đ ã hoàn thành xu ất sắc các nhiệm vụ đề ra v à v ề tới đích an to àn ở  điểm có  t ọa đ ộ (XD,YD).  Đ ầu  mỗi  ng ày  trong  cu ộc  h ành trình,  khi  m ặt  trời  c òn  ch ưa  k ịp  tỏa  ánh  nắng chói chang  như mu ốn  thi êu  đ ốt  mọi  sinh  vật  tr ên  sa  m ạc,  đo àn  thám  hi ểm  di chuy ển  tới  điểm kh ảo  sát  mới,  cách  điểm  hiện  tại  một  đ ơn  v ị đ ộ  d ài  và  đi  theo  m ột  trong  số  4  h ư ớng:  Đông (E),  B ắc  (N), Tây  (W)  ho ặc  Nam  (S). Đư ờng  đi  đ ư ợc  ghi  lại  trong  nhật  kí công tác dư ới dạng xâu kí tự T chỉ chứa các kí tự thuộc tập {E, N, W, S}. Ví  d ụ,  từ  điểm xuất  phát  XS  =  1,  YS  =  2,  với  h ành  t rình  T  = ’ENWNEEESESWWSW’,  đi ểm đích  c ủa  chuyế n  kh ảo  sát  sẽ là XD  = 2, YD = 1. Tùy theo yêu c ầu thực tế, một điểm có thể đư ợc quay lại khảo sát nhiều lần. M ọi việc d ư ờng nh ư vô cùng t ốt đẹp nếu nh ư không có m ột sự cố nh ỏ: báo cáo công tác (in tr ên máy vi tính) b ị trả v ề để bổ sung chỉnh lý v ì trong xâu T xác đ ịnh h ành trình có m ột số kí tự lạ không ch ỉ h ư ớng đi, tức l à không thu ộc tập {E, N,W, S}! Ví d ụ, h ành trình tr ên có th ể bị g õ nh ầm v ào máy vi tính thành T = ’ENWNEYESEZWWSW’. C ần phải sửa lại các kí t ự sai để nhận đ ư ợc xâu đ ảm bảo từ điểm xuất phát (XS,YS) hành trình s ẽ k ết thúc ở điểm (XD,YD) . Hai cách s ửa đ ư ợc gọi l à khác nhau n ếu cho các xâu mô tả h ành trình khác nhau. Yêu c ầu: hãy giúp xác đ ịnh có bao nhi êu cách s ửa các kí tự sai để có một xâu h ành trình đúng và đưa ra xâu T có th ứ tự từ đi ển nhỏ nhất. D ữ liệu : T ừ b àn phím g ồm 2 d òng: - Dòng th ứ nhất ghi 4 số nguy ên XS, YS, XD, YD, có giá tr ị tuyệt đối không quá 106 , gi ữa các s ố cách nhau một dấu cách. - Dòng th ứ hai ghi xâu T có độ d ài không quá 255 ch ứa không quá 10 kí tự lạ. D ữ liệu đảm b ảo test có l ời giải. K ết quả : ghi ra màn hình : - Dòng th ứ nhất chứa một số nguy ên là s ố cách sửa; - Dòng th ứ hai chứa xâu T đ ã ch ỉnh lý có thứ tự từ điển nhỏ nhất. Ví d ụ: INPUT OUTPUT 1 2 2 1 ENWNEYESEZWWSW 2 ENWNEEESESWWSW",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 6,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "DOIXUNG",
+        "link": "https://uteoj.vn/solve/1d0c2690-cb41-408e-b664-ae0604773878/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 CHU ỖI ĐỐI XỨNG M ột  d ãy  ký  t ự  đ ư ợc  gọi  l à  đ ối  xứng  nếu  các ph ần  tử  cách  đều  đầu  v à  cu ối  gi ống nhau. Ví d ụ: “aba” là dãy đ ối xứng, “abba” l à dãy đ ối xứng. Cho dãy s t ạo bởi n ký tự gồm các chữ cái hoa v à thư ờng phân biệt v à các ch ữ số. Yêu c ầu: Xác đ ịnh xe m c ần xen th êm vào s ít nh ất là bao nhiêu ký t ự để thu đ ư ợc m ột d ãy đ ối xứng. D ữ liệu v ào : T ừ bàn phím có c ấu trúc nh ư sau: Dòng đ ầu ti ên là giá tr ị N ; 1 ≤ N ≤ 1000. T ừ d òng th ứ hai l à n ký t ự của d ãy vi ết li ền nhau. D ữ liệu ra : Đưa ra màn hình có n ội dung l à s ố nguy ên dương duy nh ất cho biết số ký t ự cần th êm vào. Ví d ụ: INPUT OUTPUT 6 1 a bacba",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 48,
+        "number_solved": 19,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Chen1phantuvaomang",
+        "link": "https://uteoj.vn/solve/7dbc7a59-6613-4e81-8963-6316f7200ab9/details",
+        "content": "Trang 1/2 Cho A là một mảng các số nguyên dương có n (0<n<100) phần tử đã có thứ tự tăng dần và một số nguyên x (0<x<10000). Yêu cầu: Chèn x vào mảng A sao cho A vẫn có thứ tự tăng dần, sau đó xuất ra phần tử ở vị trí giữa ( vị trí n/2, lấy phần nguyên ) của mảng. Dữ liệu vào:  Từ bàn phím  có cấu trúc như sau: - Dòng đầu tiên lần lượt là hai số nguyên dương n và x biểu diễn số phần tử của mảng A và phần tử x. - Dòng tiếp theo là n số nguyên dương nhỏ hơn 10.000 (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của mảng A. Dữ liệu ra:  Xuất ra màn hình  một số nguyên duy nhất là giá trị tìm được. Ví dụ: INPUT 5  4 2  3  5 6  7  OUTPUT 5",
+        "categories": [
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 542,
+        "number_solved": 230,
+        "course": "Nhập Môn Lập Trình",
+        "point": 200
+    },
+    {
+        "title": "Modulo",
+        "link": "https://uteoj.vn/solve/0b3ff206-df07-4788-aecb-739ec446ac10/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 MODULO Cho hai s ố nguy ên A và B, A modulo B là s ố d ư khi chia A cho B. Ví d ụ các số 7, 14, 27 và 38 khi modulo cho 3 s ẽ đ ư ợc lần l ư ợt l à 1, 2, 0, và 2 . Vi ết ch ư ơng tr ình nh ập v ào 10 s ố nguy ên, đ ếm xem n ếu modulo 10 số n ày cho 42 thì đư ợc bao nhi êu giá tr ị. INPUT G ồm  10 d òng, m ỗi d òng ch ứa một số nguy ên không âm K  (0<=K<=1000) OUTPUT M ột d òng duy nh ất chứa số l ư ợng kết quả khi modulo 10 số đó cho 42. Ví d ụ input 1 2 3 4 5 6 7 8 9 10 output 10 input 42 84 252 420 840 126 42 84 420 126 output 1 input 39 40 41 42 43 44 82 83 84 85 output 6 Gi ải thích ví dụ: - Trong ví d ụ 1, các s ố khi modulo cho 42 s ẽ đ ư ợc l à: 1, 2,3,4,5,6 ,7,8,9,10. V ậy có 10 kết quả - Trong ví d ụ 2, các số khi modulo cho 42 đều đ ư ợc l à 0. V ậy có 1 k ết qu ả. - Trong ví d ụ 3, các số khi modulo cho 42 đ ư ợc l à: 39, 40, 41, 0, 1, 2, 40, 41, 0 và 1 . V ậy có 6 k ết quả.",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 66,
+        "number_solved": 33,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "ChuoiDoiXung",
+        "link": "https://uteoj.vn/solve/01e90467-957b-4aca-b4e2-65ce1436a592/details",
+        "content": "Bài : Chuỗi đối xứng Một chuỗi được gọi là đối xứng nếu nó không có ít hơn một ký tự và nếu ta đọc từ trái sang phải  hay từ phải sang trái đều giống nhau. Ví dụ :  ‘ A ’  ;  ‘ TET ’  ;  ‘ CAOOAC ’  là chuỗi đối xứng ‘ BHABHCD ’  là chuỗi không đối xứng Viết chương trình nhập vào chuỗi ký tự cho trước S, có chiều dài n (1<=n<=20000) và cho biết  chiều dài chuỗi con đối xứng dài nhất. Chuỗi con của S là chuỗi gồm 1 số ký tự liên tiếp nhau  trong S có độ dài nhỏ hơn hoặc bằng n. Dữ liệu vào Nhập từ bàn phím,  gồm 2 dòng  : - Dòng đầu ghi giá trị n - Dòng sau gồm n ký tự liên tiếp gồm các ch ữ cái in hoa (A →  Z) Dữ liệu ra  :  Xuất ra màn hình  1 số duy nhất là độ dài của chuỗi con đối xứng dài nhất.  Ví dụ 1 : INPUT OUTPUT 18 IKACOBEGIGEBOCAHTM 13 Ví dụ 2 : INPUT OUTPUT 19 IKACOBEGIGEMHBEGIGE 5",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 82,
+        "number_solved": 35,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "CrossWord",
+        "link": "https://uteoj.vn/solve/aec2a944-5e7d-4a55-84d8-feea3dbbffc1/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 CROSSWORD Little Ivica solves crossword puzzles every day. In case you haven't seen one, a crossword puzzle starts on a grid of R×C squares, each of which is either empty or blocked. The player's task is to write words in consecutive empty squares vertically (top do wn) or horizontally (left to right). Ivica's  sister has  a  strange habit of  looking  at  crosswords  Ivica has  finished  solving, and  finding  the lexicographically smallest word in it. She only considers words at least 2 characters long. Write a p rogram that, given a crossword puzzle, finds that word Input The first line contains two integers R and C (2 ≤ R, C ≤ 20), the number of rows and columns in the crossword. Each of  the  following R  lines  contains  a  string of C  characters. Each of  th ose characters  is  either a lowercase letter of the English alphabet, or the character '#' representing a blocked square. The input will be such that a solution will always exist. Output Output the lexicographically smallest word in the crossword. Samp le test data input 4 4 luka o#a# kula i#a# output kala input 4 4 luka o#a# kula i#as output as input 4 5 adaca da##b abb#b abbac output abb",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 8,
+        "number_solved": 1,
+        "course": "Olympic Tin Học",
+        "point": 80
+    },
+    {
+        "title": "Sudoku",
+        "link": "https://uteoj.vn/solve/9f8aaef5-6e92-4cf8-bf08-89f5200fc9d7/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Sudoku In  the  game  of  Sudoku,  the  objective  is  to  place  integers  between  1  and  9  (inclusive) into a 9x9 grid so that each  row, each column, and each of the nine 3x3 boxes  contains all nine numbers. The starting board is partially filled in so that it is possible to  logically  deduce  the  values  of  the  other  cells.  Sudoku  puzzles  range  in  difficulty,  and  complex  analysis  methods are  required  to  solve  the  hardest  puzzles.  In  this  problem,  however, you will implement one of the simplest methods, cross - hatching. In cross - hatching, we select one of the nine numbers and, for each of its occurrences  in the grid, cross out the correspon ding row, column and 3x3 boxes. Now look for any 3x3  boxes where there is only one possible placement for the number and place it there. The first image below shows a very sparsely filled in Sudoku grid. However, even  in this grid it is possible to deduce  using cross - hatching that the number in the top left  cell is 4, as illustrated in the second image. You will be given a partially filled - in grid. Your task is to repeatedly apply the  cross - hatching method for different numbers until no more deductions can be made about  any number. The initial placement of the numbers in the grid may be invalid. It is also possible  that there will be no available cell for a number in a 3x3 box. In both  cases, you are to  report an error. INPUT Input will consist of 9 lines, each containing exactly 9 characters. Each character  will either be a digit between 1 and 9, or a period ('.') denoting an empty cell. OUTPUT If the input is valid and there is no cont radiction while solving, you should output  the  grid  in  the  same  format  it  was  given  in,  with  cells  filled  in  if  their  value  can  be  deduced using cross - hatching. Otherwise, output \"ERROR\" (quotes for clarity).",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 3,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 260
+    },
+    {
+        "title": "DP_ChoThueMay",
+        "link": "https://uteoj.vn/solve/8253e467-5093-4860-bb27-ae80e9fe4bfb/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Trung tâm tính toán hiệu năng cao nhận được đơn đặt hàng của n khách hàng. Khách hàng i  muốn sử dụng máy từ thời gian ai đến thời gian bi (0<ai<bi<=10000) và trả một số tiền là ci  (0<ci<=10000). Hãy bố trí lịch thuê máy để tổng số tiền thu được là lớn  nhất mà thời gian sử  dụng máy của 2 khách hàng bất kỳ được phục vụ đều không giao nhau (cả trung tâm chỉ có 1  máy cho thuê). Input: Dòng đầu ghi số n (0<n<=100 0). Dòng thứ i trong n dòng tiếp theo ghi ba số ai, bi và ci cách  nhau bởi một khoảng trắng. O utput: Dòng đầu tiên ghi hai số nguyên dương theo thứ tự là số lượng khách hàng nhận được phục vụ  và tổng tiền thu được. Dòng tiếp theo ghi chỉ số của những khách hàng được phục vụ. Input  Output 3 150 500 150 1 200 100 400 800 80 2 180 2 3 Giới hạn thời gian cho mỗi input: 2 giây.",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 20,
+        "number_solved": 1,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "ChiecNonKyDieu",
+        "link": "https://uteoj.vn/solve/66b00161-e02b-4f93-9009-d1db4096ee34/details",
+        "content": "Minh v ừ a mua đư ợ c m ộ t bàn quay may m ắ n. Anh vi ế t lên m ỗ i ô trên bàn quay m ộ t ch ữ  cái ti ế ng  Anh,  như sau (hình minh họ a cho testcase th ứ  3 trong ví d ụ  m ẫ u).  Không có ký t ự  nào xu ấ t hi ệ n 2 l ầ n  trong bàn quay, và bàn quay s ẽ đư ợ c quay theo chi ề u kim  đồ ng h ồ . Có m ộ t con  ch ấu đượ c gi ữ  c ố đị nh  ở  mép bàn ( con ch ấu đang chỉ  vào ký t ự  H trong   hình  ở  trên). Khi quay bàn quay , v ị  trí ch ỉ đị nh c ủ a con ch ấu cũng  s ẽ thay đ   ổ i theo tương    ứ ng v ớ i  chi ề u quay .  Minh th ự c hi ện độ ng tác quay K l ầ n. Sau m ỗ i l ầ n quay, Minh s ẽ  ghi l ạ i s ố  l ần thay đổ i v ị  trí c ủ a  con ch ấ u và ký t ự  mà con ch ấ u ch ỉ  vào sau khi quay xong. M ột ngư   ờ i b ạ n c ủa Minh tên là Sơn. Vô tình m ộ t l ần qua nhà Minh chơi, Sơn tìm thấ y m ả nh gi ấ y  ghi l ạ i các ghi chú c ủ a Minh . D ự a vào m ả nh gi ấy ghi chú đó, b ạn hãy giúp Sơn xác đị nh các ký  t ự đư ợ c vi ế t trên bàn  qu ay (gi ả  s ử  s ố lư ợ ng ô ch ữ  trên vòng qu ay đư ợ c bi ết trư  ớ c). Input Dòng  đ ầ u tiên ch ứ a s ố  nguyên  N (2 ≤  N   ≤  25)  - s ố lư ợ ng ô ch ữ  trên bánh xe , và K (1 ≤  K   ≤  100) - s ố  l ầ n quay bàn quay .  K dòng sau  ch ứ a ph ầ n mô t ả  mà Mi nh  đã  vi ế t cho  m ỗ i   l ầ n quay . M ỗ i dòng  ch ứ a m ộ t   s ố  nguyên S (1  ≤  S   ≤  100)  -  s ố lư ợ ng các l ầ n   ch ấ u thay đổ i  trong khi quay , và m ộ t ký t ự  in hoa  mà t ại đó  con  ch ấ u d ừ ng l ạ i.  Output N ế u không có bàn quay đáp ứ ng các yêu c ầ u  đư ợ c mô  t ả , xu ấ t ra ký t ự  ‘!’.  Ngư ợ c l ạ i, xu ấ t ra chu ỗ i các ký t ự đư ợ c vi ế t trên bàn quay ,  b ắt đ ầ u  t ừ  ký t ự đư ợ c ch ỉ  ra sau l ầ n quay cu ố i cùng . N ế u ký t ự  nào không  th ể xác đ   ị nh, thì xu ấ t ra ký t ự  ‘? ’ đ ể  thay th ế . ",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 4,
+        "number_solved": 1,
+        "course": "Olympic Tin Học",
+        "point": 160
+    },
+    {
+        "title": "Graph_BaiCo",
+        "link": "https://uteoj.vn/solve/321c4d0f-e1c8-44a0-a892-40acd16cbb58/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Chú bò  Bessie dự định cả ngày sẽ nhai cỏ xuân và ngắm nhìn cảnh xuân trên cánh đồng của nông  dân John, cánh đồng này được chia thành các ô vuông nhỏ với R (1 <= R <= 10 0 0) hàng và C (1  <= C < = 10 0 0) cột. Bessie ước gì có thể đếm được số khóm cỏ trên cánh đồng. Mỗi khóm cỏ trên bản đồ được đánh dấu bằng một ký tự  ‘ #‘ hoặc là 2 ký tự ‘#’ nằm kề nhau  (trên đường chéo thì không phải). Cho bản đồ của cánh đồng, hãy nói cho Bessie biết có bao  nhiêu khóm cỏ trên cánh đồng. Ví dụ như cánh đồng dưới dây với R=5 và C=6: . #.... ..#... ..#..# ...##. .#.... Cánh đồng này có 5 khóm cỏ: một khóm ở hàng đầu tiên, một khóm tạo bởi hàng thứ 2 và thứ 3  ở cột thứ 2, một khóm là 1 ký tự nằm riêng rẽ ở hàng 3, một khóm tạo bởi cột thứ 4 và thứ 5 ở  hàng 4, và một khóm cuối cùng ở hàng  5. Input  Dòng 1: 2 số nguyên cách nhau bởi dấu cách: R và C  Dòng 2..R+1: Dòng i+1 mô tả hàng i của cánh đồng với C ký tự, các ký tự là ‘#’ hoặc ‘.’ . Output  Dòng 1: Một số nguyên cho biết số lượng khóm cỏ trên cánh đồng. Input mẫu 5 6 .#.... ..#... ..#..# ...##. .#.... Output mẫu 5",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 12,
+        "number_solved": 4,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "CuoiKy_KTLT_HK2_2013_Bai3",
+        "link": "https://uteoj.vn/solve/0cc19701-b0eb-47ea-a3ec-6b18d565a552/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 BÀI  3 : Bài 3: (3 điểm) Cho một chuỗi ký tự S, hãy phân loại mỗi ký tự theo 4 kiểu sau: kiểu chữ thường, kiểu chữ in hoa, chữ số và kiểu “ khác ” (tức là các ký tự không thuộc ba loại trên) và cho biết mỗi loại có bao nhiêu ký tự. Dữ liệu vào: Một chuỗi ký tự S có tối đa 200 ký tự. Dữ liệu ra: Gồm 4 số nguyên a, b, c, d cho biết số ký tự của mỗi loại theo thứ tự lần lượt là số lượng của kiểu chữ thường (a), kiểu chữ in hoa (b), kiểu số (c) và kiểu khác (d), mỗi số cách nhau ít nhất một khoảng trắng Ví dụ: Dữ liệu vào Dữ liệu ra Hom nay la 13/07/2013 7 1 8 5 Giải thích ví dụ:  Có 7 ký tự thường là o,m,n,a,y,l . Có 1 ký tự in hoa là H Có 8 ký tự số là 1,3,0,7,2,0,1,3 Có 5 ký tự khác là 3 ký tự trắng  và 2 ký tự /",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 452,
+        "number_solved": 273,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 120
+    },
+    {
+        "title": "MODM",
+        "link": "https://uteoj.vn/solve/c1a7f1b7-8295-46f6-b4ed-ee5fd550fb5c/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 MODULO M Luka started driving international routes with his  truck. His biggest problem is the border with Slovenia. The border is a point of entr ance into the European Union, so every truck is thoroughly examined. Because of this, Luka always has to wait several hours there. To kill the time, he comes up with various logic and math games. In one of them, Luka first reads the numbers off of N lice nse plates and writes them down on a piece of paper. Then he tries to find an integer M greater than 1 such that all integers on the paper give the same remainder when divided by M. Luka tries to find as many such integers M as possible. Write a program t hat, given Luka's N integers, determines all such integers M. Input The first line contains the integer N (2 ≤ N ≤ 100), the number of integers on paper. Each of the following N lines contains one integer between 1 and 1 000 000 000 (one billion). All t hese integers will be distinct. The input data will guarantee that at least o ne integer M will always exist. Output Output all integers M separated by spaces, in any order. Sample test data input 3 6 34 38 output 2 4 input 5 5 17 23 14 83 output 3",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 4,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Triangle",
+        "link": "https://uteoj.vn/solve/c157e141-00fc-4252-a02f-112c68ff10be/details",
+        "content": "Bài 1: Tam giác Trong m ộ t cu ộ c thi, b ạ n nh ậ n đư ợ c sáu t ấ m th ẻ hình tam giác đ ề u, trên m ỗ i c ạ nh c ủ a tam giác đ ề u đó có m ộ t s ố hi ệ u (hình trên). Nhi ệ m  v ụ c ủ a  b ạ n  là  ghép  các  t ấ m  th ẻ l ạ i  đ ể đư ợ c  m ộ t  hình  l ụ c giác  theo quy  t ắ c  các  th ẻ hình  tam  giác  ch ỉ ghép  đư ợ c  v ớ i  nhau  n ế u  hai  c ạ nh  ghép  l ạ i  có cùng s ố hi ệ u. Đi ể m c ủ a b ạ n ghi đư ợ c trong cu ộ c thi này chính là t ổ ng s ố hi ệ u các c ạ nh c ủ a hình l ụ c giác mà b ạ n ghép đư ợ c. Hình bên d ư ớ i là hai l ụ c giác đư ợ c hình thà nh theo hai cách ghép khác nhau t ừ sáu tam giác trên và đi ể m c ủ a m ỗ i cách ghép tương ứ ng là 152 và 18. Yêu  c ầ u: Vi ế t  chương  tr ình  tìm  ra đi ể m  cao  nh ấ t  thu  đư ợ c  b ằ ng  cách  ghép sáu  th ẻ tam  giác  b ấ t  k ỳ .  N ế u  sáu  tam  giác  không  th ể ghép  thành  hình  thành  l ụ c gi ác theo yêu c ầ u thì đi ể m ghi đư ợ c là 0 (không). Bài 1: Tam giác Trong m ộ t cu ộ c thi, b ạ n nh ậ n đư ợ c sáu t ấ m th ẻ hình tam giác đ ề u, trên m ỗ i c ạ nh c ủ a tam giác đ ề u đó có m ộ t s ố hi ệ u (hình trên). Nhi ệ m  v ụ c ủ a  b ạ n  là  ghép  các  t ấ m  th ẻ l ạ i  đ ể đư ợ c  m ộ t  hình  l ụ c giác  theo quy  t ắ c  các  th ẻ hình  tam  giác  ch ỉ ghép  đư ợ c  v ớ i  nhau  n ế u  hai  c ạ nh  ghép  l ạ i  có cùng s ố hi ệ u. Đi ể m c ủ a b ạ n ghi đư ợ c trong cu ộ c thi này chính là t ổ ng s ố hi ệ u các c ạ nh c ủ a hình l ụ c giác mà b ạ n ghép đư ợ c. Hình bên d ư ớ i là hai l ụ c giác đư ợ c hình thà nh theo hai cách ghép khác nhau t ừ sáu tam giác trên và đi ể m c ủ a m ỗ i cách ghép tương ứ ng là 152 và 18. Yêu  c ầ u: Vi ế t  chương  tr ình  tìm  ra đi ể m  cao  nh ấ t  thu  đư ợ c  b ằ ng  cách  ghép sáu  th ẻ tam  giác  b ấ t  k ỳ .  N ế u  sáu  tam  giác  không  th ể ghép  thành  hình  thành  l ụ c gi ác theo yêu c ầ u thì đi ể m ghi đư ợ c là 0 (không). Bài 1: Tam giác Trong m ộ t cu ộ c thi, b ạ n nh ậ n đư ợ c sáu t ấ m th ẻ hình tam giác đ ề u, trên m ỗ i c ạ nh c ủ a tam giác đ ề u đó có m ộ t s ố hi ệ u (hình trên). Nhi ệ m  v ụ c ủ a  b ạ n  là  ghép  các  t ấ m  th ẻ l ạ i  đ ể đư ợ c  m ộ t  hình  l ụ c giác  theo quy  t ắ c  các  th ẻ hình  tam  giác  ch ỉ ghép  đư ợ c  v ớ i  nhau  n ế u  hai  c ạ nh  ghép  l ạ i  có cùng s ố hi ệ u. Đi ể m c ủ a b ạ n ghi đư ợ c trong cu ộ c thi này chính là t ổ ng s ố hi ệ u các c ạ nh c ủ a hình l ụ c giác mà b ạ n ghép đư ợ c. Hình bên d ư ớ i là hai l ụ c giác đư ợ c hình thà nh theo hai cách ghép khác nhau t ừ sáu tam giác trên và đi ể m c ủ a m ỗ i cách ghép tương ứ ng là 152 và 18. Yêu  c ầ u: Vi ế t  chương  tr ình  tìm  ra đi ể m  cao  nh ấ t  thu  đư ợ c  b ằ ng  cách  ghép sáu  th ẻ tam  giác  b ấ t  k ỳ .  N ế u  sáu  tam  giác  không  th ể ghép  thành  hình  thành  l ụ c gi ác theo yêu c ầ u thì đi ể m ghi đư ợ c là 0 (không).",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 6,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 50
+    },
+    {
+        "title": "Levels",
+        "link": "https://uteoj.vn/solve/51a17a44-3acf-474d-854a-82b2b8a6a1c1/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Levels Minh  has  developed  his  own  video  game.  The  game  has  N  levels  and  each  successfully completed level is worth a certain number of points, which add up to the  player’s total score on an online rank list of all players. Minh has ordered his levels  by  difficulty  from the easiest to the  most difficult, but he has  made a mistake an d  made  some difficult  levels worth less point than some of the easier ones.  To overcome this problem, Minh has decided to  reduce  the number of points for certain  levels with the goal of making the point sequence  strictly increasing  (so in the end easier  l evels are worth less point than the difficult ones).  Help Minh fix his video game in such a way that the  total number of points reduced is  minimal . Final points have to be positive. You can assume that a solution exists for each  test case.  INPUT The firs t line of input contains one positive integer N (1  ≤  N  ≤ 100), the number of levels.  The next  N  lines contain positive integers less than 20.000, the number of points that  Minh has associated with each level, from the first to the last level.  OUTPUT The  first and only line of output should contain one number  - the minimum total number  of points Minh has to subtract to fulfill requirements given in the task statement above.  SAMPLE TESTS input  3  5  5  5  input  4  5  3  7  5  output  3 output  6",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 13,
+        "number_solved": 10,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "SugerPackage",
+        "link": "https://uteoj.vn/solve/d5b0a9ce-c54a-4975-923c-b0a87aac0bfb/details",
+        "content": "Website thi l ậ p trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Minh là m ộ t ngư ờ i giao hàng , và đang làm vi ệ c trong nhà máy đư ờ ng .  Anh v ừ a nh ậ n đư ợ c m ộ t yêu c ầ u  t ừ ngư ờ i ch ủ :  giao chính xác  N k i lo g ram đư ờ ng đ ế n  c ử a hàng bánh k ẹ o Bibica .  Minh có th ể s ử d ụ ng  2 lo ạ i túi đ ự ng ,  lo ạ i túi  ch ứ a đ úng 3  kilogram , và  lo ạ i  túi  ch ứ a đ úng 5 kilogram đư ờ ng . Nhưng Minh l ạ i  mu ố n s ử d ụ ng càng ít túi càng t ố t .  Ví d ụ , n ế u anh ta ph ả i đi giao 18 kilogram đư ờ ng,  anh ta  có th ể s ử d ụ ng sáu túi 3 - kilogram .  Tuy nhiên, s ẽ t ố t hơn  n ế u Minh  s ử d ụ ng ba túi 5 - kilogram , và  m ộ t  túi  3 - kilogram ( t ổ ng c ộ ng  là b ố n túi ) . B ạ n hãy  giúp  Minh tìm s ố lư ợ ng t ố i thi ể u c ủ a các  túi c ầ n thi ế t đ ể v ậ n chuy ể n chính xác N kilogram đư ờ ng. INPUT Dòng đ ầ u tiên và  duy nh ấ t c ủ a đ ầ u vào ch ứ a m ộ t s ố nguyên N (3 ≤ N ≤ 5000) . OUTPUT Dòng đ ầ u tiên và  duy nh ấ t c ủ a đ ầ u ra ch ứ a s ố lư ợ ng t ố i thi ể u c ủ a túi mà  Minh ph ả i  s ử d ụ ng .  N ế u không th ể cung c ấ p chính xác N kilogram ,  xu ấ t r a - 1 .  H ạ n ch ế t h ờ i gian cho m ỗ i test : 1 giây.",
+        "categories": [
+            "brute-force"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 77,
+        "number_solved": 49,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "SPK2012_TongSo",
+        "link": "https://uteoj.vn/solve/9a76fd29-8701-4655-a855-5a8819b5b31f/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 T ổ ng các s ố Cho m ộ t chu ỗ i ký t ự (g ồ m các ch ữ cái t ừ a đ ế n z, A đ ế n Z, ký t ự s ố và d ấ u ch ấ m). Yêu c ầ u tính t ổ ng các s ố có trong dãy ký t ự này. Lưu ý: D ấ u ch ấ m ch ỉ xu ấ t hi ệ n nhi ề u nh ấ t là m ộ t l ầ n trong chu ỗ i. Ví d ụ : T ổ ng các s ố trong chu ỗ i “JD43FF4” là 43+4=47. T ổ ng các s ố trong chu ỗ i “AFDG45.4FASDF24S” là 45.4+24=69.4 T ổ ng các s ố trong chu ỗ i “AFDG.4FASDF23” là 0.4+23=23.4 D ữ li ệ u  vào:  Nh ậ p  t ừ thi ế t  b ị nh ậ p  chu ẩ n  (màn  hình  console)  m ộ t  chu ỗ i ký  t ự chi ề u  dài t ố i đa là 200 k ý t ự . D ữ li ệ u ra: Xu ấ t ra thi ế t b ị xu ấ t chu ẩ n (màn hình console) t ổ ng tính đư ợ c (ph ầ n th ậ p phân làm  tròn đ ế n  2  ch ữ s ố sau  d ấ u  ch ấ m).  T ổ ng  tính  đư ợ c  luôn  có  giá  tr ị nh ỏ hơn 2.000.000.000. D ữ li ệ u vào D ữ li ệ u vào D ữ li ệ u vào JD43FF4 AFDG45.4FASDF24S AFDG.4FASDF23 D ữ li ệ u ra D ữ li ệ u ra D ữ li ệ u ra 47.00 69.40 23.40",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 50,
+        "number_solved": 14,
+        "course": "Olympic Tin Học",
+        "point": 150
+    },
+    {
+        "title": "Bai3_BanDo",
+        "link": "https://uteoj.vn/solve/fc47f19b-1286-4144-ae07-c70d75c79e12/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 3: B ản đồ Hình bên d ư ới l à b ản đồ của một v ùng bi ển gồm M x N đơn v ị (M,N≤50). Đ ơn v ị tô đen là đ ất nổi, không tô đen l à nư ớc, ngo ài vùng là đ ất liền. Mi ền đất đ ư ợc tạo th ành t ừ các đ ơn v ị đất nối với nhau theo cạnh. Đ ảo l à m ột  miền sao cho từ một đ ơn v ị bất kỳ  thuộc miền đi theo 4 h ư ớng đông, tây, nam, b ắc v à qua các đơn v ị thuộc miền đều gặp n ư ớc. Bán đ ảo l à m ột miền không phải l à đ ảo v à t ừ một đ ơn v ị thuộc miền đi theo ít nhất 3 trong 4 hư ớng qua các đ ơn v ị thuộc miền sẽ gặp n ư ớc. Đ ảo không nằm trong đảo n ào khác g ọi l à đ ảo cấp 1, đảo nằm trong đảo cấp 1 gọi là đ ảo cấp 2, đảo nằm trong đảo cấp 2 l à đ ảo cấp 3... Yêu  c ầu: Xác  đ ịnh  số  l ư ợng  bán  đảo,  đảo  cấp  1,  đảo  cấp  2,  đảo  cấp  3... Ví d ụ: V ới bản đồ b ên dư ới, có 3 bán đảo, 5 đảo, trong đó có 4 đảo cấp 1 v à 1 đ ảo c ấp 2. D ữ liệu v ào: có c ấu trúc nh ư sau: Dòng đ ầu ti ên là 2 s ố nguy ên M, N. M dòng ti ếp theo, mỗi d òng ch ứa N số nguy ên 0 ho ặc 1, trong đó 0 chỉ đ ơn v ị không tô đen (nư ớc)  v à  1  ch ỉ  đ ơn  v ị  tô  đen  (đất  nổi).  Mỗi  số  nguy ên  cách  nhau  b ởi  ít  nhất  1 kho ảng trắng.",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 3,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "CuoiKy_KTLT_HK2_2013_Bai4_Camera",
+        "link": "https://uteoj.vn/solve/0ca7e2d0-04f6-4d17-b5bf-dbea3b2226c6/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 BÀI  4 : Bài 4: (2.5 điểm) Do yêu cầu về an ninh, một khu vực quân sự cần được lắp đặt các camera giám sát. Giả sử khu vực này có kích thước M x N và được chia thành một lưới M x N ô vuông, đánh số tọa độ như hình dưới. Biết rằng mỗi camera khi lắp đặt ở ô có tọa độ (x,y) thì chỉ quan sát được các vị trí (x-2, y), (x-1, y-1), (x-1, y), (x-1, y+1), (x, y-2), (x, y-1), (x, y), (x, y+1), (x, y+2), (x+1, y-1), (x+1, y), (x+1, y+1), (x+2, y).  Yêu cầu: Cho biết số ô vuông trong khu vực này có thể quan sát được khi lắp đặt các camera ở tọa độ cho trước. Dữ liệu vào: Dòng đầu tiên là 3 số nguyên M, N và X (0<M, N, X<200) cách nhau ít nhất 1 khoảng trắng với M, N là kích thước của khu vực quân sự (M x N), X là số lượng camera được lắp đặt trong khu vực này. X dòng tiếp theo, mỗi dòng 2 số nguyên cách nhau ít nhất một khoảng cách cho biết tọa độ được lắp đặt của các camera. Dữ liệu ra: Một số nguyên duy nhất cho biết số ô trong khu vực có thể quan sát được. Ví dụ : Bố trí các camera ở vị trí đánh dấu X như hình bên, các ô màu xám là những ô có thể quan sát được. Dữ liệu vào Dữ liệu ra 6 7 3 1 5 2 2 5 5 34 0 1 2 3 4 5 6 7 0 1 X 2 X 3 4 5 X 6",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 462,
+        "number_solved": 240,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "CuoiKy_KTLT_HK2_2013_Bai2",
+        "link": "https://uteoj.vn/solve/c1514cf1-b7fa-41e3-85a1-40626b4204cf/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 BÀI  2 :  Bài 2: (2 điểm) Cho một số nguyên n. Hỏi n có bao nhiêu bit 1 khi được biểu diễn ở dạng nhị phân 32 bit? Dữ liệu vào: Một số nguyên n (-10 9 ≤n≤10 9 ). Dữ liệu ra: Số lượng bit 1 của n. Ví dụ: Dữ liệu vào Dữ liệu ra 17 2 Giải thích ví dụ:  Dạng nhị phân của 17 là 00 ... 0010001, do đó 17 có 2 bit 1.",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 504,
+        "number_solved": 236,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 80
+    },
+    {
+        "title": "Alphabet",
+        "link": "https://uteoj.vn/solve/bd85eb36-9cac-4685-be3c-82f17bf0b655/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Alphabet A  list  of  words  written  in  some  unknown  alphabet  was  found.  It  is  known,  however, that these words are in alphabetic order.  Write a program that will find the unique alphabetic ordering of used letters, or  determine that no such ordering exists or that there is more than one possible solution.  INPUT The  first  line  of  input  contains  a  positive  integer  N  ( N  ≤  100),  the  number  of  words.  The following  N  lines contain the list of words found, one word per line. Each  word consists of at most 10 lowercase letters.  OUTPUT The first and only line of output should contain all letters in alphabetic order.  If no  such ordering exists, output ‘!’. If there is more than one solution, output ‘?’.  SAMPLE TESTS input  5 ula  uka  klua  kula  al  input  4  jaja  baba  baja  beba  input  3  marko  darko  zarko  output  luka output  ! output  ?",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 0,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 520
+    },
+    {
+        "title": "Graph_0MienCoLap",
+        "link": "https://uteoj.vn/solve/46e91262-1c03-45cc-b26e-b4182c7b6908/details",
+        "content": "Website thi lập trình onli ne ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Trên (0,1) - ma trận A cấp mxn (các phần tử có giá trị 0 hoặc 1), mỗi ma trận con của A mà các  phần tử đều có giá trị 0 gọi là  0 - miền . Một  0 - miền được gọi là “cô lập” nếu nó không dính với  một  0 - miền nào khác trong A. Tìm các  0 - miền cô lập của một ma trận  cho trước. Input Dữ liệu vào có dòng đầu là hai số nguyên dương m và n (m,n <= 1000); m dòng tiếp theo  mỗi dòng  ghi các giá trị (0,1) tương ứng của ma trận. Chỉ số dòng, cột trong ma  trận được bắt đầu tính từ 1. Output Kết quả đầu ra  gồm nhiều dòng, mỗi dòng gồm 4 số là chỉ số dòng, cột của góc trên trái và góc  dưới phải tương ứng của mỗi  0 - miền cô lập. Input mẫu Output mẫu 5 6 1 0 0 1 0 1 1 0 0 1 0 1 1 1 1 1 1 1 1 1 0 0 1 1 0 1 0 1 1 1 1 2 2 3 1 5 2 5 5 1 5 1 Giới hạn thời gian cho mỗi test: 1 giây.",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 3,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Mountain",
+        "link": "https://uteoj.vn/solve/0358e80d-a834-47a3-a81f-601f08198ac9/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Mountain Thong  has  recently  discovered  that  he’s  completely  out  of  shape.  He  actually  becomes tired while walking down the stairs! One morning he woke up and decided to  come  in good shape. His favourite sport is cycling, so he decided to ride a tour on the  local hills.  The route he is taking is described as a sequence of  N  numbers which represent  the height of the road at evenly spaced points of the route, from the beginning  to the end  of it. Thong is interested in the  largest segment of the route which goes up the hill  he  has  to  ride,  according  to  the  information he  has.  Let’s  call  such  a  segment  a  ‘climb’ .  Thong is too tired to bother about details, so he will only take into account the height  difference of a climb, not its length.  A  climb  is  more  strictly  defined  as  a  consecutive  increasing  subsequence  of  at  least two numbers describing the road. The size of the climb is the difference between the  last and first number in t he subsequence.  For  example,  let’s  consider  a  route  described  by  the  following  sequence  of  heights: 12 3 5 7 10 6 1 11 .  Underlined  numbers  represent  two  different  climbs. The size of the first climb  is 7. The second climb is larger, with size 10. Points  with heights 12 and 6 are not parts of any climb.  Help Thong and calculate the largest climb!  INPUT The first line of input contains a positive integer  N  (1  ≤  N  ≤ 1000), the number of  measured points on the route.  The  second  line  of  input  contains  N  positive  integers  Pi  (1  ≤  Pi  ≤  1000),  the  heights of measured points on the route.  OUTPUT The first and only line of output should contain the size of the largest climb. If the  route in the input does no t contain any climbs, output 0.  SAMPLE TESTS input  5  1 2 1 4 6  input  8  12 20 1 3 4 4 11 1  input  6  10 8 8 6 4 3  output  5 output  8 output  0 Second sample description:  climbs are 12 - 20, 1 - 3 - 4, and 4 - 11. 1 - 3 - 4 - 4 - 11 is not a  climb because sequence of numbers describing a climb has to be strictly increasing.",
+        "categories": [
+            "implementation"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 29,
+        "number_solved": 22,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "SPK2012_Fax",
+        "link": "https://uteoj.vn/solve/ae4de84f-9234-4547-9e8f-e51f986e5329/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Truy ề n fax M ộ t b ứ c fax là m ộ t b ả ng hình ch ữ nh ậ t các đi ể m ả nh (pixel) tr ắ ng ho ặ c đen. Bên dư ớ i là 3 ví d ụ v ề các b ứ c fax (đ ã đư ợ c phóng to). Nhi ệ m  v ụ c ủ a  b ạ n  là  vi ế t  chương  tr ình đ ể đ ế m  xem  có  bao  nhiêu  mi ề n  liên  thông  các pixel màu đen ( ô đen ) . Các ô đen đư ợ c g ọ i là liên thông nhau n ế u chúng có chung c ạ nh . Trong các b ứ c fax trên thì b ứ c fax 1 có 2 mi ề n liên thông, fax 2 có 3 mi ề n liên thông và fax 3 có 32 mi ề n liên thông. Trên th ự c t ế , đ ể gi ả m băng thông khi truy ề n b ứ c fax đi, ngư ờ i ta đ ã mã hóa b ứ c fax theo nguyên t ắ c sau: Ta tư ở ng tư ợ ng trong m ỗ i b ứ c fax có thêm m ộ t dòng tr ố ng bên trên như h ình ở bên dư ớ i. Sau đó m ỗ i pixel c ủ a b ứ c fax đư ợ c gán nhãn S (Same – Gi ố ng) ho ặ c D (Different - Khác) tùy thu ộ c vào vi ệ c nó gi ố ng hay khác v ớ i pixel ở dòng ngay trên nó. Nh ư v ậ y các b ứ c fax 1, 2, 3 ở trên đư ợ c gán nhãn nh ư bên dư ớ i. N ế u ta đ ọ c m ỗ i b ứ c fax theo th ứ t ự t ừ trên xu ố ng dư ớ i, t ừ trái qua ph ả i thì 3 b ứ c fax trên s ẽ là:",
+        "categories": [],
+        "difficulty": "Khó",
+        "number_participants": 7,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 230
+    },
+    {
+        "title": "SPK2012_Daydu",
+        "link": "https://uteoj.vn/solve/1c51ed33-d77b-4a6b-8222-bd78db85b5d5/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Dãy c hia đ ầ y đ ủ Cho m ộ t dãy g ồ m N s ố nguyên dương. B ằ ng cách ch ọ n ra trong dãy đ ã cho m ộ t s ố ph ầ n t ử theo đúng th ứ t ự mà nó xu ấ t hi ệ n ta đư ợ c m ộ t dãy con. Ví d ụ Đ ố i v ớ i dãy 6, 3, 11, 5, 7, 4, 3, 11, 5, 3 thì 3, 7, 11, 3 là dãy con, nh ưng 3, 3, 7 không là d ãy con. M ộ t dãy A 1 , A 2 ,...., A N đư ợ c g ọ i là chia đ ầ y đ ủ n ế u A i là ư ớ c s ố c ủ a A j v ớ i m ọ i i<j. Cho m ộ t dãy các s ố nguyên dương. Yêu c ầ u tính đ ộ dài dãy con dài nh ấ t c ủ a dãy đ ã cho sao cho dãy con này là dãy chia đ ầ y đ ủ . Ví d ụ : • Dãy 2 , 3, 7, 7, 8 , 14, 39, 145, 76, 320 có dãy con dài nh ất thỏa m ãn m ột d ãy chia đ ầy đủ l à 2, 8, 320 (chi ều d ài 3). • Dãy 2 ,  11,  16, 12 , 36 ,  60,  71,  17,  29, 144 , 288 ,  129,  432,  993  có  2  dãy  con  th ỏ a mãn dãy chia đ ầ y đ ủ có chi ề u dài 5 là 2 , 12 , 36 , 144 , 288 và 2 , 12 , 36 , 144 , 432. D ữ  liệu  v ào:  Nh ập  từ thi ết  bị  nhập  chuẩn dòng đ ầu  ti ên  là  s ố  nguy ên  dương  N (N ≤10000),  N  d òng  ti ếp  theo  mỗi  d òng  ch ứa  1  số  trong  d ãy  N  s ố  nguy ên  dương  A 1 , A 2 ,...A N. D ữ  l i ệu  ra:  Xuất  ra thi ết  bị  xuất  chuẩn m ột s ố  nguy ên  là đ ộ dài c ủa  d ãy  chia đ ầy  đủ dài nh ất con của d ãy đ ã cho. Ví d ụ: D ữ liệu v ào D ữ liệu v ào 9 2 3 7 8 14 39 145 76 320 14 2 11 16 12 36 60 71 17 29 144 288 129 432",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 11,
+        "number_solved": 4,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "NgayThangNam",
+        "link": "https://uteoj.vn/solve/d732eafb-c5ff-421d-b440-faeca5576d2b/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 1: Ngày Tháng Năm Vi ết ch ương tr ình nh ập v ào ba s ố nguyên D, M, Y tương ứng l à ba giá tr ị của ngày, tháng và năm . - Ki ểm tra xem ng ày tháng năm v ừa nhập có hợp lệ hay không. M ột năm có 12 tháng từ tháng 1 t ới tháng 12, các tháng 1,3,5,7,8,10,12 có 31 ng ày, các tháng 4,6,9,11 có 30 ngày, tháng 2 có 2 8 ngày nhưng n ếu l à năm nhu ận th ì tháng 2 có 29 ngày. N ăm nhu ận l à năm chia h ết cho 4 , và n ếu nó chia h ết cho 100 th ì ph ải chia hết cho 400 m ới l à năm nhu ận . - Cho bi ết ng ày này thu ộc quý mấy trong năm. Tháng 1,2,3 là quý 1, tháng 4,5,6 là quý 2, tháng 7,8,9 là quý 3, tháng 10,11,12 là quý 4. - Cho bi ết tháng v ừa nhập có bao nhiêu ngày. - Cho bi ết ng ày hôm sau c ủa ng ày v ừa nhập là ngày tháng năm nào. - Cho bi ết ng ày trư ớc của ng ày v ừa nhập l à ngày tháng năm nào. D ữ liệu v ào : nh ập t ừ bàn phím : G ồm một d òng duy nh ất chứa 3 số nguyên D, M, Y ( - 32000 <=D, M, Y <= 32000) tương ứng l à ngày, tháng, năm . K ết quả : xu ất ra m àn hình: - N ếu D, M, Y không ph ải l à m ột ng ày h ợp lệ th ì k ết quả xuất ra m àn hình ch ữ KHONG HOP LE duy nh ất . - N ếu D, M , Y là m ột ng ày h ợp lệ th ì k ết quả xuất ra m àn hình theo c ấu trúc nh ư sau: + Dòng đ ầu ti ên ghi ch ữ HOP LE + Dòng th ứ 2 chứa 1 số duy nh ất cho bi ết quý c ủa tháng đó. Giá trị quý từ 1 tới 4. + Dòng th ứ 3 chứa 1 s ố cho biết s ố ngày c ủa tháng. + Dòng th ứ 4 chứa 3 số  X    Y   Z  t ương ứng l à ngày, tháng, năm c ủa ng ày hôm sau ngày v ừa nhập. Mỗi số cách nhau ít nhất một khoả ng tr ắng. + Dòng th ứ 5 ch ứa 3 số P Q T tương ứng l à ngày, tháng, năm c ủa ng ày hôm trư ớc ngày v ừa nhập. Mỗi số cách nhau ít nhất một khoả ng tr ắng. V í d ụ 1 : INPUT OUTPUT 2 1 3    2012 HOP LE 1 31 22 3 2012 21  3  2012 V í d ụ 2 : INPUT OUTPUT 3 0 9 201 3 HOP LE 3 3 0 1 10 201 3 29 9 201 3",
+        "categories": [
+            "if-else"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 369,
+        "number_solved": 151,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Bai1_TrichSoNguyenTo",
+        "link": "https://uteoj.vn/solve/4624a8a3-28cb-49cd-82e9-bae42d700355/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Trích s ố nguy ên t ố S ố nguy ên t ố l à s ố chỉ chia hết cho 1 v à chính nó. Bài toán đ ặt ra l à hãy trích ra m ột số số nguyên t ố trung tâm trong danh sách các số thuộc phạm vi từ 1 đến N theo y êu c ầu sau: N ếu số l ư ợng số nguy ên t ố trong phạm vi từ 1 đến N l à ch ẵn th ì trích ra C*2 s ố nguy ên t ố trung tâm. N ếu số l ư ợng số nguy ên t ố trong phạm vi từ 1 đến N l à l ẻ th ì trích ra (C*2) - 1 s ố nguy ên t ố trung tâm. Ví d ụ: N=21, C=2  Dãy nguyên t ố trung tâ m: 5 7 11 13 N=18, C=2  5 7 11 N=18, C=18  2 3 5 7 11 13 17 N=100, C=7  17 19 23 29 31 37 41 43 47 53 59 61 67 D ữ liệu v ào: g ồm 2 số tr ên m ột d òng duy nh ất, số đầu ti ên là N (1 ≤ N ≤ 1000), s ố thứ 2 l à C (1 ≤ C ≤ N) D ữ liệu ra: Đưa ra thi ết bị xuất ch u ẩn (m àn hình) v ới nội dung l à dãy s ố nguy ên t ố trung tâm tìm đư ợc theo định nghĩa tr ên. N ếu số l ư ợng các số nguy ên t ố trong phạm vi từ 1 đến N không đ ủ theo y êu c ầu th ì xu ất ra tất cả các số nguy ên t ố trong phạm vi từ 1 đến N. Mỗi số trong d ãy s ố nguyên t ố trung tâm cách nhau đúng 1 ký tự trắng. Ví d ụ: INPUT 21 2 OUTPUT 5 7 11 13",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 34,
+        "number_solved": 14,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Card",
+        "link": "https://uteoj.vn/solve/684d639b-9971-46cc-8bdb-e2da9979681d/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Card The well - known magician David needs a program to help him design the back side  of  his cards. David first draws the upper left quarter of the card, mirrors it horizontally onto the  upper right quarter and then vertically mirrors the entire upper half onto the lower half. After the mirroring, David also adds a small error (changes the app earance of one  square) to help him determine which card it is (to cheat, if you will). Help David by writing a program that, given the design of the upper left quarter  and the location of the error, draws the entire back side. Here  are three examples of David's cards (the error is shaded gray): ###.##.### ########## .########. ..######.. #### . ##### ########## ..######.. .########. ########## ###.##.### #.#..#.# #.####.# #.####.# ........ .#.##.#. .#.##.#. ........ #.####.# #.####.# #.#. # #.# . #.##.## #.#..#.# ........ ..#..#.. ..#..#.. ........ #.#..#.# ##.##.## INPUT The first line of input contains two integers, R and C (1  ≤ R, C ≤ 50), the number  of rows and columns in the upper left quarter of the card. Each  of  the  R  following  lines  contains  C  characters  '.'  or  '#',  the  design  of  the  upper left quarter. The next line contains two integers, A and B (1  ≤ A ≤ 2R, 1 ≤ B ≤ 2C), the row  and column of the error. OUTPUT Output 2R rows, each containing 2C characters, the design of the back side.",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 9,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "KetBan",
+        "link": "https://uteoj.vn/solve/aea92f38-4cea-4501-8988-5c6e76e9ab27/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Tèo vừa mới chuyển vào học ở một trường mới. Để cho Tèo làm quen với các bạn trong  trường cô giáo cho Tèo chơi một trò chơi như thế này: Đầu tiên cô giáo sẽ giới thiệu một  bạn A trong lớp cho tèo kết bạn, Tèo tới kết bạn với bạn A xong rồi bạ n A này sẽ giới  thiệu cho Tèo kết bạn với một bạn B. Tèo kết bạn với bạn B xong bạn B này sẽ giới thiệu  cho Tèo một bạn C khác. Cứ như thế Tèo sẽ đi kết bạn cho tới khi nào không còn kết bạn  được với ai nữa thì thôi. Cô giáo biết trước khi Tèo tới kết bạn với ai thì bạn đó sẽ giới thiệu ai cho Tèo kết  bạn tiếp. Cô muốn tèo kết bạn càng nhiều càng tốt nên cô đang phân vân không biết giới  thiệu ai để Tèo kết bạn đầu Tiên thì Tèo sẽ kết được nhiều bạn nhất. Bạn hãy viết chương  trình giúp cô giáo nhé. Dữ liệu vào có cấu trúc như sau: Dòng đầu tiên chứa số nguyên N (1 < N < 1000)  chỉ số lượng sinh viên trong trường . Các sinh viên được đánh số từ 1 đến N.  Trong số N dòng tiếp theo, dòng thứ  i (1  ≤ i ≤ N)  chứa một số nguyên  x biểu thị sinh  viên  i sẽ giới thiệu cho bạn Tèo sinh viên  x . Dữ liệu ra có một số nguyên duy nhất biểu thị  bạn  sinh  viên  mà  cô giáo nên giới  thiệu để Tèo kết bạn đầu tiên. Nếu có nhiều giải pháp, kết quả chỉ cần chỉ ra sinh viên có  chỉ số nhỏ nhất. Input Output Input Output 3 3 3 1 2 6 2 3 4 3 1 1 5",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 22,
+        "number_solved": 6,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "SPK2012_BongRo",
+        "link": "https://uteoj.vn/solve/62ff1365-7532-4a2a-917f-fae03e114835/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bóng r ổ Trong m ộ t tr ậ n bóng r ổ có th ờ i gian chính xác là 48 phút, ti ể u ban chuyên môn mu ố n ghi l ạ i các th ố ng kê v ề đi ể m s ố . M ỗ i khi có m ộ t đ ộ i ghi đi ể m, ti ể u ban s ẽ ghi nh ậ n th ờ i đi ể m đ ể đ ế n cu ố i tr ậ n đ ấ u, t ổ ng th ờ i gian d ẫ n đi ể m c ủ a m ỗ i s ẽ đư ợ c th ố ng kê đ ể khán gi ả có thêm thông tin. D ữ li ệ u vào: Đư ợ c nh ậ p t ừ thi ế t b ị nh ậ p chu ẩ n (màn hình console) có c ấ u trúc như sau: Dòng đ ầ u tiên là m ộ t s ố nguyên N (1 ≤N≤100). N d òng ti ế p theo mô t ả s ự ki ệ n (ghi nh ậ n th ờ i đi ể m) khi m ộ t đ ộ i ghi đi ể m v ớ i đ ị nh d ạ ng như sau: S ố đ ầ u tiên là tên đ ộ i ghi đi ể m (ch ỉ là 1 ho ặ c 2), sau đó là m ộ t kho ả ng tr ắ ng, ti ế p theo là th ờ i gian theo đ ị nh d ạ ng MM:SS (phút: giây) mà đ ộ i đó v ừ a ghi đi ể m. Phút và giây đ ị nh d ạ ng theo 2 ch ữ s ố (trư ờ ng h ợ p s ố nh ỏ hơn 10 th ì ghi thêm s ố 0 phía trư ớ c). giá tr ị MM và SS l ầ n lư ợ t thu ộ c ph ạ m vi [00,47] và [00,59]. D ữ li ệ u ra: Xu ấ t ra thi ế t b ị xu ấ t chu ẩ n (màn hình console) g ồ m 2 dòng, m ỗ i dòng là t ổ ng t h ờ i  gian  theo  đ ị nh  d ạ ng MM:SS như  d ữ li ệ u  vào  mà  đ ộ i  1  (dòng đ ầ u)  và  đ ộ i  2  (dòng ti ế p theo) d ẫ n đi ể m trư ớ c trong tr ậ n đ ấ u đó. Lưu ý: M ỗ i dòng d ữ li ệ u ra không có kho ả ng tr ắ ng nào. Ví d ụ : D ữ li ệ u vào D ữ li ệ u vào D ữ li ệ u vào 1 1  20:00 3 1  01:10 2  21:10 2  31:30 5 1  01:10 1  02:20 2  45:30 2  46:40 2  47:50 D ữ li ệ u ra D ữ li ệ u ra D ữ li ệ u ra 28:00 00:00 20:00 16:30 45:30 00:10",
+        "categories": [],
+        "difficulty": "Dễ",
+        "number_participants": 8,
+        "number_solved": 2,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "DP_BoTriPhongHop",
+        "link": "https://uteoj.vn/solve/06b52a2b-e12c-4027-a385-24c00f98488d/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Có N cuộc họp đánh số từ 1 đến N đăng ký  làm việc tại một phòng hội thảo . Cuộc họp i cần  được bắt đầu tại thời điểm Ai và kết thúc tại thời điểm Bi (i=1,2,...N). Hai cuộc họp bất kỳ chỉ  được nhận phục vụ nếu các khoảng thời gian làm việc tươ ng ứng chỉ có thể đ ượ c giao nhau tại  đầu mút . H ãy tìm một lịch cho phòng hội thảo để có thể p hục vụ được nhiều cuộc họp nhất . Input: Dữ  l iệu vào gồm : • Dòng đầu tiên ghi giá trị N . • Dòng thứ i trong số N dòng tiếp ghi 2 số nguyên Ai và Bi cách nhau ít nhất một dấu trắng . Output: Kết  q uả  ra gồm có : • Dòng đầu tiên ghi giá trị K là số cuộc họp tối đa có thể bố trí được. • K dòng tiếp theo , m ỗ i dòng ghi số hiệu của cuộc họp được phục vụ theo trình tự lịch bố trí. Giớ i  h ạn kích thước : • N không quá 10000 • Các giá trị Ai, Bi (i=1,2,..N) không quá 32000. I nput mẫu output mẫu 5  3 1 3  1 2 4  4 1 6  5 3 5  7 9 ",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 22,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Bai2_ChuoiDoiXung",
+        "link": "https://uteoj.vn/solve/136dce5e-9ae2-41a6-b7ed-ff09ca75c032/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Chu ỗi đối xứng M ột d ãy ký t ự đ ư ợc gọi l à đ ối xứng nếu các ph ần tử cách đều đầu v à cu ối gi ống nhau. Ví d ụ: “aba” là dãy đ ối xứng, “abba” l à dãy đ ối xứng. Cho dãy s t ạo bởi n ký tự gồm các chữ cái hoa v à thư ờng phân biệt v à các ch ữ số. Yêu c ầu: Xác đ ịnh xem c ần xen th êm vào s ít nh ất là bao nhiêu ký t ự để thu đ ư ợc một d ãy đ ối x ứng. D ữ liệu v ào : có c ấu trúc nh ư sau: Dòng đ ầu ti ên là giá tr ị N ; 1 ≤ N ≤ 1000. T ừ d òng th ứ hai l à n ký t ự của d ãy vi ết li ền nhau. D ữ liệu ra : có n ội dung l à s ố nguy ên dương duy nh ất cho biết số ký tự ít nh ất c ần th êm vào. Ví d ụ: INPUT 6 a bacba OUTPUT 1",
+        "categories": [
+            "dynamic-programming",
+            "string"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 103,
+        "number_solved": 31,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "NMLT_Bai1_TangNghiemNgat",
+        "link": "https://uteoj.vn/solve/2ce4e777-469d-47d1-a65b-ee17d86a1582/details",
+        "content": "Cho một dãy các số nguyên có n (n<200) phần tử: A 0 , A 1 ,  ... ., A n-1 . Dãy đã cho được gọi là tăng  nghiêm ngặt nếu A i-1 <A i ( 1 , ) i n    (A i <70.000). Yêu cầu: Kiểm tra xem dãy đã cho có được gọi là tăng nghiêm ngặt không? Nếu có  xuất ra số -1 , nếu không thì xuất ra  vị trí i đầu tiên  kể từ đầu dãy không thỏa tính chất  A i-1 <A i . Dữ liệu vào: Được nhập từ bàn phím có cấu trúc như sau: - Dòng đầu tiên là một số nguyên dương duy nhất n biểu diễn số phần tử của dãy A. - Dòng tiếp theo là n số nguyên (mỗi số cách nhau ít nhất một khoảng trắng) lần lượt là n phần tử của dãy A. Dữ liệu ra: Xuất ra màn hình  một số nguyên duy nhất  cho biết giá trị tính được. Ví dụ: Dữ liệu vào 6  1  3  5  6  4  7  Dữ liệu ra 4",
+        "categories": [
+            "if-else",
+            "array-1D"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 470,
+        "number_solved": 158,
+        "course": "Nhập Môn Lập Trình",
+        "point": 70
+    },
+    {
+        "title": "DP_TheCatcher",
+        "link": "https://uteoj.vn/solve/284fa2c0-1396-46c7-aefe-807f937db05b/details",
+        "content": "Website thi l ậ p trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 M ộ t nhà th ầ u  quân s ự cho B ộ Qu ố c phòng M ỹ v ừ a hoàn thành m ộ t lo ạ t các th ử nghi ệ m sơ b ộ cho m ộ t lo ạ i tên l ử a phòng th ủ m ớ i g ọ i là The Catcher , có kh ả năng đánh ch ặ n cùng lúc nhi ề u  tên l ử a t ấ n công .  The Catcher có th ể di chuy ể n v ề phía trư ớ c, hư ớ ng  ngang, và  hư ớ ng  xu ố ng v ớ i t ố c đ ộ r ấ t nhanh ,  và nó có th ể đánh ch ặ n m ộ t tên l ử a t ấ n công mà không b ị hư h ỏ ng .  Tuy nhiên, m ặ c dù The Catcher có th ể đư ợ c b ắ n đ ể đ ạ t  đ ế n đ ộ cao b ấ t k ỳ lúc  ban đ ầ u ,  nhưng sau đó nó  không đ ủ s ứ c đ ể t ự di chuy ể n lên  cao  hơn n ữ a so v ớ i đ ộ cao c ủ a  tên l ử a trư ớ c đó  b ị ch ặ n . Các  cu ộ c th ử nghi ệ m  mà nhà th ầ u  th ự c hi ệ n là  mô ph ỏ ng  c ả nh  chi ế n trư ờ ng và  các  cu ộ c t ấ n công  thù đ ị ch trên  máy tính .  Do ch ỉ ki ể m tra ở m ứ c sơ b ộ , các mô ph ỏ ng ch ỉ th ự c nghi ệ m kh ả năng  di  chuy ể n  theo phương  th ẳ ng đ ứ ng c ủ a  The Catcher . Trong m ỗ i mô ph ỏ ng,  The Catcher đư ợ c b ắ n  vào m ộ t chu ỗ i các tên l ử a t ấ n công  t ạ i  nh ữ ng kho ả ng th ờ i gian c ố đ ị nh. Thông tin duy nh ấ t có  s ẵ n cho  The Catcher đ ố i v ớ i m ỗ i tên l ử a  bay  đ ế n  là đ ộ cao  có th ể đánh  ch ặ n và  th ứ t ự xu ấ t hi ệ n  c ủ a  các tên l ử a đó trong  dãy các tên l ử a. M ỗ i tên l ử a  trong m ỗ i  th ử nghi ệ m (m ỗ i test) đư ợ c th ể hi ệ n trong  dãy ch ỉ m ộ t l ầ n. K ế t qu ả c ủ a  m ỗ i  l ầ n th ử nghi ệ m là t ổ ng s ố tên l ử a b ị ch ặ n b ở i The Catcher trong l ầ n th ử nghi ệ m  đó . B ạ n  hãy  vi ế t m ộ t chương trình mà d ữ li ệ u đ ầ u vào  bi ể u di ễ n  các  mô  hình  tên  l ử a  cho m ộ t s ố th ử nghi ệ m khác nhau và k ế t qu ả đ ầ u ra  là  s ố lư ợ ng  tên l ử a  t ố i đa  mà  The Catcher có th ể đánh ch ặ n .  V ớ i b ấ t  m ộ t  k ỳ tên l ử a  t ấ n công trong m ộ t  l ầ n  th ử nghi ệ m (m ộ t test) ,  The Catcher có th ể đ ể đánh ch ặ n nó n ế u và ch ỉ n ế u đáp  ứ ng m ộ t trong hai đi ề u ki ệ n:  Tên l ử a  t ấ n công là tên l ử a đ ầ u tiên b ị đánh  ch ặ n  trong  cu ộ c  th ử nghi ệ m . Ho ặ c  T ên l ử a  t ấ n công  b ị ch ặ n  ở đ ộ cao  không l ớ n hơn  so v ớ i tên l ử a trư ớ c đó  b ị ch ặ n .",
+        "categories": [],
+        "difficulty": "Khó",
+        "number_participants": 12,
+        "number_solved": 3,
+        "course": "Olympic Tin Học",
+        "point": 50
+    },
+    {
+        "title": "Parade",
+        "link": "https://uteoj.vn/solve/9eb948c0-8fbc-4354-b86d-92deb42f796f/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 2 : Di ễ u hành Nhân k ỷ ni ệ m 21 năm thành công c ủ a Olympic tin h ọ c Sinh viên Vi ệ t Nam, ban t ổ ch ứ c ch ọ n ra trong s ố các sinh viên tham gia k ỳ thi M nam (đánh s ố t ừ 1 đ ế n M ) và M n ữ (đánh s ố t ừ 1 đ ế n M ) đi xe đ ạ p di ễ u hành ( cùng lúc ) quanh h ồ Hoàn Ki ế m . Có N chi ế c  xe  đ ạ p  ( N ≥ M ) ,  đư ợ c  đánh  s ố t ừ 1  đ ế n N .  M ỗ i  sinh  vi ên  có  s ở thích  v ề m ộ t s ố chi ế c xe nào đó. Yêu c ầ u: Hãy tìm cách ch ọ n nhi ề u nh ấ t các đôi nam n ữ sao cho m ỗ i b ạ n nam ch ở m ộ t b ạ n n ữ trên chi ế c xe h ợ p s ở thích c ủ a c ả 2 ngư ờ i . INPUT : nh ậ p  t ừ bàn  phím  như  sau: dòng  th ứ nh ấ t  ghi  2  s ố M,  N.  M  dòng  ti ế p theo, ph ầ n  t ử đ ầ u  m ỗ i dòng ghi K  là s ố lư ợ ng  xe  đ ạ p  mà  ngư ờ i  nam  th ứ i thích, K ph ầ n t ử ti ế p theo là danh sách các xe mà ngư ờ i đó thích. Tương t ự cho M dòng ti ế p theo, dòng th ứ i bi ể u di ễ n danh sách các xe mà ngư ờ i n ữ th ứ i thích OUTPUT : Ghi  ra màn  hình như  sau:  D òng đ ầ u  tiên  ghi  X  là  s ố c ặ p ch ọ n đư ợ c.  X dòng ti ế p theo, m ỗ i dòng ghi 3 s ố a, b, c, m ỗ i s ố cách nhau ít nh ấ t m ộ t kho ả ng tr ắ ng, bi ể u th ị ngư ờ i nam th ứ a ch ở ngư ờ i n ữ th ứ b trên chi ế c xe đ ạ p th ứ c. Ví d ụ : INPUT 3 4 2 1 2 2 2 4 2 3 4 1 4 2 1 2 2 3 4",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 3,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "Jump",
+        "link": "https://uteoj.vn/solve/5798e069-b98a-44d5-af8d-fb21d4f01c36/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Nhảy lò cò là trò chơi dân gian của Việt Nam. Người trên hành tinh X cũng rất thích trò chơi này  và họ đã cải biên trò chơi này như sau: Trên  mặt phẳng vẽ n vòng tròn được đánh số từ 1 đến n.  Tại vòng tròn i người ta điền số nguyên dương a i . Hai số trên hai vòng tròn tùy ý không nhất  thiết phải khác nhau. Tiếp đến người ta vẽ các mũi tên, mỗi mũi tên hướng từ một vòng tròn đến  một vòng tròn khác . Quy tắc vẽ mũi tên là: Nếu có ba số a i , a j , a k thỏa mãn a k = a i + a j thì vẽ mũi  tên hướng từ vòng tròn i đến vòng tròn k và mũi tên hướng từ vòng tròn j đến vòng tròn k. Người  chơi chỉ được di chuyển từ một vòng tròn đến một vòng tròn khác nếu có mũi tên xuất phát từ  một trong số các vòng tròn, di chyển theo cách mũi tên đã vẽ để đi đến các vòng tròn khác.  Người thắng cuộc sẽ là người tìm được cách di chuyển qua nhiều vòng tròn nhất. Ví dụ: Với 5 vòng tròn và các số trong vòng tròn là 1, 2, 8, 3, 5, trò c hơi được trình bày trong  hình dưới đây: Khi đó có thể di chuyển được nhiều nhất qua 4 vòng tròn (tương ứng với đường di chuyển được  tô đậm trên hình vẽ). Yêu cầu Hãy xác định xem trong trò chơi mô tả ở trên,  nhiều nhất có thể di chuyển được qua bao nhiêu  vòng tròn. Dữ liệu  Dòng đầu chứa số nguyên n (3 ≤ n ≤ 1000);   Dòng thứ hai chứa dãy số nguyên dương a 1 , a 2 , ..., a n (a i ≤ 10 9 , i=1, 2,..., n). Hai số liên tiếp trên một dòng được ghi cách nhau bởi dấu cách. K ết quả Ghi ra số lượng vòng tròn trên đường di chuyển tìm được.",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 7,
+        "number_solved": 0,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "DP_TamGiacSo",
+        "link": "https://uteoj.vn/solve/49743611-b0c9-4b59-b82c-e3bc60ea63db/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Let us consider a triangle of numbers in which a number appears in the first line, two numbers  appear in the second line etc. Develop a program which will c ompute the largest of the sums of  numbers that appear on the paths starting from the top towards the base, so that:   O n each path the next number is located on the row below, more precisely either directly  below or below and one place to the right;   T he number of rows is strictly positive, but less than 100;   A ll numbers are positive integers between  0 and 99.  Input In the first line integer n  - the number of test cases (equal to  about 1000). Then n test cases  follow. Each test case starts with the number of lines which is followed by their content.  Output For each test case write the determined value in a separate line.  Example Input: 2 3 1 2 1 1 2 3 4  1  1 2  4 1 2 2 3 1 1  O utput: 5 9",
+        "categories": [],
+        "difficulty": "Trung bình",
+        "number_participants": 7,
+        "number_solved": 6,
+        "course": "Olympic Tin Học",
+        "point": 50
+    },
+    {
+        "title": "SoNguyen",
+        "link": "https://uteoj.vn/solve/db0489a2-4b09-445a-b328-803d75de9c59/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 2 : S Ố NGUY ÊN Vi ết ch ương tr ình nh ập v ào m ột số nguy ên dương N. - Đ ếm số chữ số của N. - Tính t ổng các chữ số của N - Tìm s ố nguy ên dương K l ớn nhất sao cho 2 K <= N. D ữ liệu v ào : nh ập t ừ bàn phím : M ột số nguy ên duy nh ất  N ( 0 <= N <= 2 t ỉ ). K ết quả : xu ất ra m àn hình g ồm 3 d òng : - Dòng đ ầu ti ên ghi s ố chữ số của N - Dòng th ứ 2 ghi tổng các chữ số của N. - Dòng th ứ 3 ghi số nguy ên K tìm đư ợc. Nếu không có K n ào th ỏa y êu c ầu th ì xu ất ra - 1. Ví d ụ 1 : INPUT OUTPUT 437 3 14 8 Ví d ụ 2 : INPUT OUTPUT 1024 4 7 10",
+        "categories": [
+            "math",
+            "case-work"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 511,
+        "number_solved": 119,
+        "course": "Nhập Môn Lập Trình",
+        "point": 300
+    },
+    {
+        "title": "NumGame",
+        "link": "https://uteoj.vn/solve/9931db82-78f2-4491-b8d0-2a1e62fc09f5/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM http://fit.hcmute.edu.vn:8901 Hai bạn học sinh trong lúc nhàn rỗi nghĩ ra trò chơi sau đây. Mỗi bạn  chọn trước một dãy số gồm  n số nguyên. Giả sử dãy số mà bạn thứ nhất chọn là:  b 1 , b 2 , ..., b n còn dãy số mà bạn thứ hai chọn là  c 1 , c 2 , ..., c n Mỗi lượt chơi mỗi bạn đưa ra một số hạng trong dãy số của mình. Nếu bạn thứ nhất đưa ra số  hạng b i (1 ≤ i ≤ n), còn bạn thứ hai đưa ra số hạng c j (1 ≤ j ≤ n) thì giá của lượt chơi đó sẽ là  |b i +c j |.  Ví dụ: Giả sử dãy số bạn thứ nhất chọn là 1,  - 2; còn dãy số mà bạn thứ hai chọn là 2, 3. Khi đó  các khả năng có thể của một lượt chơi là (1, 2), (1, 3), ( - 2 , 2), ( - 2, 3). Như vậy, giá nhỏ nhất của  một lượt chơi trong số các lượt chơi có thể là 0 tương ứng với giá của lượt chơi ( - 2, 2).  Yêu cầu Hãy xác định giá nhỏ nhất của một lượt chơi trong số các lượt chơi có thể.  Dữ liệu  Dòng đầu tiên chứa số nguyên dươ ng n (n ≤ 10 5 )   Dòng thứ hai chứa dãy số nguyên b 1 , b 2 , ..., b n (|b i | ≤ 10 9 , i=1, 2, ..., n)   Dòng thứ hai chứa dãy số nguyên c 1 , c 2 , ..., c n (|c i | ≤ 10 9 , i=1, 2, ..., n)  Hai số liên tiếp trên một dòng được ghi cách nhau bởi dấu cách.  Kết quả Ghi ra giá  nhỏ nhất tìm được.  Ràng buộc  60% số tests ứng với 60% số điểm của bài có 1 ≤ n ≤ 1000.  Ví dụ Dữ liệu Kết q u ả 2 1  - 2 2 3 0",
+        "categories": [
+            "two-pointer",
+            "binary-search"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 62,
+        "number_solved": 42,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "TicTac",
+        "link": "https://uteoj.vn/solve/9286cc6f-86e2-4277-8ec1-ce9fd8ddef2b/details",
+        "content": "Website thi l ập tr ình online  ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 TicTacToe An, Binh, Chinh, Dinh, Huyen are starting a marathon game of tic - tac - toe, played  on an N×N board. Initially,  all squares on the board are empty and players take turns writing the first  letter of their name into any of the empty squares (because the players are elite, no two  players have the same first letter). The game ends when some player places 3 of his or her letters consecutively in a  row, column or diagonally. That player is declared the winner. Write a program that, given the state of the board, determines if the game is over  and who won if it is. INPUT The  first line of input contains the integer N (1  ≤ N ≤ 30), the size of the board. The following N lines contain N characters each. The characters will be uppercase  letters of the English alphabet or '.' (if the square is empty). The input data will be such t hat there is at most one winner. OUTPUT If  the  game  is  over,  output  the  first  letter  of  the  winner's  name.  If  not,  output  \"ongoing\" (even if the board is full). SAMPLE TESTS input input input 3  XOC XOC X . . 4 . . . . . . A . A A B . . B . B 3 ABB AAA BBA output output output X ongoing A",
+        "categories": [
+            "case-work"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 22,
+        "number_solved": 12,
+        "course": "Olympic Tin Học",
+        "point": 100
+    },
+    {
+        "title": "CuoiKy_KTLT_HK2_2013_Bai1",
+        "link": "https://uteoj.vn/solve/c1d058cb-475f-41fb-9aa6-9724dccbcaf6/details",
+        "content": "Website thi lập trình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 BÀI 1:  Bài 1 : (2.5 điểm) Trong một kỳ thi, kết quả thi của mỗi thí sinh được lưu trong một dãy các ký hiệu có dạng “ VXVVXVVVXX ” . Trong đó ký hiệu V cho biết câu trả lời tương ứng đúng và ký hiệu X cho biết câu trả lời tương ứng sai. Cách tính điểm cho mỗi bài thi (biết rằng số câu hỏi trong bài thi của thí sinh luôn nhỏ hơn 100) của thí sinh như sau: Câu trả lời sai tính 0 (không) điểm. Trong dãy các câu trả lời đúng liên tiếp nhau, câu trả lời đúng đầu tiên tính 1 (một) điểm, các câu trả lời đúng tiếp theo được tính bằng điểm của câu trả lời trước đó cộng thêm 1 (một)  điểm. Như vậy với kết quả thi là  “ VXVVXVVVXX ”  sẽ được tính điểm như sau: 1 + 0 + 1 + 2 + 0 + 1 + 2 + 3 + 0 + 0 = 10 điểm. Yêu cầu:  Viết chương trình tính điểm cho mỗi thí sinh. Dữ liệu vào : Một dòng duy nhất chứa kết quả thi của thí sinh. Giữa các ký hiệu V và X không có khoảng trắng. Dữ liệu ra:  Một số nguyên duy nhất cho biết điểm của bài thi đó. Ví dụ: Dữ liệu vào Dữ liệu vào VVXXVXXVVV VXVXVXVXVXVXVX Dữ liệu ra Dữ liệu ra 10 7",
+        "categories": [
+            "implementation"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 528,
+        "number_solved": 326,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 100
+    },
+    {
+        "title": "Mang1Chieu",
+        "link": "https://uteoj.vn/solve/d5d71975-3373-4c12-9c1f-130f194661dc/details",
+        "content": "Website thi l ập tr ình online ĐH SPKT Tp.HCM: http://fit.hcmute.edu.vn:8901 Bài 3 : M ẢNG 1 CHIỀU Vi ết ch ương tr ình nh ập v ào m ảng một chiều có N phần tử s ố nguy ên . - Xu ất mảng vừa nhập . - Xu ất các số nguy ên t ố trong mảng. S ố nguy ên t ố l à s ố t ự nhi ên ch ỉ chia hết cho 1 v à chính nó, s ố 1 và s ố âm không ph ải l à s ố nguy ên t ố. - Tính t ổng các số nguy ên t ố trong mảng . - Tìm s ố khác 0 có tr ị tuyệt đối nh ỏ nhất trong mảng . - Ki ểm tra xem mảng đ ã có th ứ tự tăng hay ch ưa . M ảng có thứ tự tăng l à m ảng có ph ần tử đ ứng tr ư ớc nhỏ h ơn ho ặc bằng phần tử đứng sau. - S ắp xếp mảng giảm dần . D ữ liệu v ào : nh ập t ừ bàn phím : Dòng đ ầu t iên ch ứa m ột số nguy ên duy nh ất  N ( 0 <= N <= 100 ). Dòng th ứ 2 chứa N số nguy ên tương ứng l à N ph ần tử của mảng. K ết quả : xu ất ra m àn hình g ồm 4 dòng : - Dòng đ ầu tiên ghi các ph ần tử của mảng v ừa nhập, mỗi phần tử cách nhau ít nhất 1 kho ảng trắng. - D òng th ứ 2 ghi danh sách các s ố nguy ên t ố trong mảng m ỗi số cách nhau ít nhất 1 kho ảng trắng , n ếu trong mảng không có số nguy ên t ố n ào thì ghi KHONG CO - Dòng th ứ 3 ghi m ột số nguy ên duy nh ất l à t ổng của các số nguy ên t ố . - Dóng th ứ 4 ghi m ột số nguy ên duy nh ất l à s ố khác 0 có trị tuyệt đối nhỏ nhất trong m ảng. Nếu không có ghi KHONG CO. - Dòng th ứ 5: nếu mảng đ ã có th ứ tự tăng th ì ghi TANG , n ếu ch ưa th ì ghi KHONG TANG - Dòng th ứ 6 ghi các phần tử của mảng sau khi đ ã s ắp xếp giảm, cách ph ần tử cách nhau ít nh ất 1 khoảng trắng. Ví d ụ 1 : INPUT OUTPUT 5 1 2 3 4 5 1 2 3 4 5 2 3 5 10 1 TANG 5 4 3 2 1 Ví d ụ 2: INPUT OUTPUT 5 30 - 20 - 9 - 17   10 30 - 20 - 9 - 17   10 KHONG CO 0 - 9 KHONG TANG",
+        "categories": [
+            "if-else",
+            "math",
+            "array-1D"
+        ],
+        "difficulty": "Trung bình",
+        "number_participants": 322,
+        "number_solved": 65,
+        "course": "Nhập Môn Lập Trình",
+        "point": 100
+    }
+]

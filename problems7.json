@@ -1,0 +1,15 @@
+[
+    {
+        "title": "DP_08",
+        "link": "https://uteoj.vn/solve/b24c3f42-1843-4cec-ba79-7d018018dc02/details",
+        "content": "Bài 8  Giả sử bạn đang tư vấn cho một công ty sản xuất thiết bị PC và vận chuyển đến các nhà phân phối  trên toàn quốc. Trong mỗi  𝑛  tuần tiếp theo, họ có một dự báo về nguồn cung thiết bị (được đo  bằng kg), phải được vận chuyển bằng một hãng vận tải hàng không. Nguồn cung của mỗi tuần có  thể được vận chuyển bởi một trong hai công ty vận tải hàng không, A hoặc B.  • Công ty A tính một mức giá cố định  𝑟  cho mỗi kg (do đó, chi phí vận chuyển một tuần  cung cấp  𝑠 𝑖 là  𝑟 ∗ 𝑠 𝑖 ).  • Công ty B ký hợp đồng với số tiền cố định  𝑐  mỗi tuần, không phụ thuộc vào trọng lượng.  Tuy nhiên, hợp đồng với công ty B phải được ký theo khối 4 tuần liên tiếp tại một thời điểm.  Đối với công ty PC, một lịch trình là sự lựa chọn của công ty vận tải hàng không (A hoặc B) cho  mỗi  𝑛  tuần, với hạn chế là công ty B, bất cứ khi nào được chọn, phải được chọn cho các khối 4  tuần liên tiếp tại một thời điểm. Chi phí của lịch trình là tổng số tiền được trả cho công ty A và B,  theo mô tả ở trên.  Đưa ra thuật toán thời gian đa thức nhận một chuỗi các giá trị cho trước  𝑠 1 ,  𝑠 2 ,  ⋯ ,  𝑠 𝑛 và trả về một  lịch trình có chi phí tối thiểu.  Ví dụ.  Giả sử  𝑟  = 1,  𝑐  = 10 và chuỗi các giá trị là   11, 9, 9, 12, 12, 12, 12, 9, 9, 11.  Khi đó, lịch trình tối ưu sẽ là chọn công ty A cho ba tuần đầu tiên, sau đó là công ty B cho một  khối bốn tuần liên tiếp, và sau đó là công ty A cho ba tuần cuối cùng.  Input.  - Dòng đầu tiên chứa số nguyên n, r, c là số lượng tuần, chi phí theo kg của công ty A, và  chi phí cố định của công ty B.  - Dòng thứ 2 chứa n số nguyên s[1], s[2], ..., s[n] là khối lượng hàng mỗi tuần.  Output.  - Một số nguyên duy nhất là chi phí của lịch trình tối ưu.  Giới hạn.  - 2 ≤ n ≤ 100.  - 1 ≤ r ≤ 40.  - 1 ≤ c ≤ 1000.  - 1 ≤ s[i] ≤ 50 với 1 ≤ i ≤ 50. ",
+        "categories": [
+            "dynamic-programming"
+        ],
+        "difficulty": "Dễ",
+        "number_participants": 86,
+        "number_solved": 64,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 1000
+    }
+]

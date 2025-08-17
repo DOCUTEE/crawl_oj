@@ -1,0 +1,17 @@
+[
+    {
+        "title": "054_Căn bậc ba",
+        "link": "https://uteoj.vn/solve/aec66678-8272-431c-b00f-fffe85aa118b/details",
+        "content": "ID : 05 4 , Title :  C ăn b ậ c ba B ạ n  đ ư ợ c cung c ấ p m ộ t s ố nguy ên d ương, nhi ệ m v ụ c ủ a b ạ n l à t ìm c ăn b ậ c ba c ủ a  s ố n ày. (B ài n ày xu ấ t hi ệ n  ở 1 k ỳ thi n ăm 2004 :v) Đ ầ u vào :  - M ộ t s ố nguy ên  d ương n (n  < 10 150 ) Đ ầ u ra: In ra c ăn b ậ c ba c ủ a n, k ế t qu ả l àm tr òn xu ố ng v ớ i 10 s ố sau d ấ u ch ấ m. Ví d ụ : Đ ầ u vào Đ ầ u ra 1 1.0000000000 Đ ầ u vào Đ ầ u ra 8 2 .0000000000 Đ ầ u vào Đ ầ u ra 1 000 10.0000000000 Đ ầ u vào Đ ầ u ra 2 1.2599210498 Đ ầ u vào Đ ầ u ra 33076161 321.0000000000",
+        "categories": [
+            "big-integer",
+            "math",
+            "binary-search"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 138,
+        "number_solved": 14,
+        "course": "Olympic Tin Học",
+        "point": 200
+    }
+]

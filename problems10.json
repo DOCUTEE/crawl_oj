@@ -1,0 +1,15 @@
+[
+    {
+        "title": "Không Bây Giờ Thì Bao Giờ",
+        "link": "https://uteoj.vn/solve/3a3a16f0-e518-4052-bd0d-183e14ee586e/details",
+        "content": "K h ô n g B â y G i ờ T h ì B a o G i ờ Đ ề B à i C h o m ộ t d ã y n h ị p h â n S đ ộ d à i N v à m ộ t h ằ n g s ố k . B ạ n đ ư ợ c c h o m ộ t l o ạ i t h a o t á c v ớ i d ã y n h ị p h â n n à y : H ã y t í n h s ố t h a o t á c í t n h ấ t đ ể b i ế n d ã y S t h à n h m ộ t d ã y t o à n ′ 1 ′ . Đ ầ u V à o Đ ầ u r a G i ớ i H ạ n C h ọ n m ộ t đ o ạ n c o n l i ê n t ụ c c ủ a d ã y n h ị p h â n đ ộ d à i k v à đ ả o n g ư ợ c g i á t r ị . T ứ c l à ′ 1 ′ đ ổ i s a n g ′ 0 ′ v à n g ư ợ c l ạ i . D ò n g đ ầ u t i ê n g ồ m h a i n g u y ê n d ư ơ n g c á c h n h a u b ở i k h o ả n g t r ắ n g l à N v à k . ( 1 ≤ k ≤ N ≤ 1 0 6 ) D ò n g t i ế p t h e o g ồ m m ộ t d ã y c ó N k í t ự c h ỉ g ồ m k í t ự ′ 0 ′ v à ′ 1 ′ . M ộ t s ố n g u y ê n d ư ơ n g d u y n h ấ t l à s ố t h a o t á c í t n h ấ t đ ể b i ế n d ã y t h à n h d ã y t o à n ′ 1 ′ . N ế u k h ô n g t h ể b i ế n d ã y t h à n h d ã y t o à n ′ 1 ′ t h ì i n r a − 1 . 4 0 % s ố t e s t đ ầ u t i ê n c ó N ≤ 2 0 . 6 0 % s ố t e s t c ò n l ạ i k h ô n g c ó r à n g b u ộ c g ì t h ê m .",
+        "categories": [
+            "greedy"
+        ],
+        "difficulty": "Khó",
+        "number_participants": 38,
+        "number_solved": 21,
+        "course": "Kỹ Thuật Lập Trình",
+        "point": 400
+    }
+]

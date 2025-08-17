@@ -1,0 +1,1217 @@
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 34: 051_Nước mưa
+✅ Saved problem 35: 050_Học đếm trong mảng
+✅ Saved problem 36: 049_Tìm kiếm trong mảng
+✅ Saved problem 37: 048_Xoay ma trận
+✅ Saved problem 38: 047_Ma trận xoắn ốc
+✅ Saved problem 39: 046_Phủ điểm
+✅ Saved problem 40: 045_Tổng đường chéo
+✅ Saved problem 41: 044_Hiện diện
+✅ Saved problem 42: 043_Tổng cột
+✅ Saved problem 43: 042_Tam giác Pascal
+✅ Saved problem 44: 041_Dãy nón
+✅ Saved problem 45: 040_Giá trị xuất hiện nhiều nhất
+✅ Saved problem 46: 039_Giá trị thường xuyên
+✅ Saved problem 47: 038_Độc nhất
+✅ Saved problem 48: 037_Mảng giống nhau
+✅ Saved problem 49: 036_Sắp xếp
+✅ Saved problem 50: 035_Mảng con dương
+✅ Saved problem 51: 034_Đường tròn
+✅ Saved problem 52: 033_Mảng Palindrome
+✅ Saved problem 53: 032_Xoay mảng
+✅ Saved problem 54: 030_Lớn thứ hai
+✅ Saved problem 55: 029_Phần tử thủ lĩnh
+✅ Saved problem 56: 028_Dương âm
+✅ Saved problem 57: 027_Giá trị lớn nhất
+✅ Saved problem 58: 026_Chênh lệch liên tiếp
+✅ Saved problem 59: 025_Âm dương
+✅ Saved problem 60: 024_Đảo ngược mảng
+✅ Saved problem 61: 023_Trung bình cộng
+✅ Saved problem 62: 022_Giá trị nhỏ nhất
+✅ Saved problem 63: 021_Phần tử chẵn
+✅ Saved problem 64: 020_Kiểm tra chữ số chung
+✅ Saved problem 65: 019_Kiểm tra một số nằm giữa
+✅ Saved problem 66: 018_Làm tròn số
+✅ Saved problem 67: 017_Bội chung nhỏ nhất
+✅ Saved problem 68: 016_Ước chung lớn nhất
+✅ Saved problem 69: 015_Đoạn thẳng
+✅ Saved problem 70: 014_Hình chữ nhật
+✅ Saved problem 71: 013_Hoá đơn tiền điện
+✅ Saved problem 72: 012_Giai thừa
+✅ Saved problem 73: 011_Số chẵn
+✅ Saved problem 74: 010_Vòng lặp
+✅ Saved problem 75: 009_Kiểm tra số nguyên tố
+✅ Saved problem 76: 008_Kiểm tra số nguyên tố
+✅ Saved problem 77: 007_Diện tích hình tròn
+✅ Saved problem 78: 006_Tam giác
+✅ Saved problem 79: 005_Nhỏ nhất và lớn nhất
+✅ Saved problem 80: 004_Phép nhân phức tạp
+✅ Saved problem 81: 003_A/B
+✅ Saved problem 82: 002_A+B
+✅ Saved problem 83: 001_HelloHCMUTE
+❌ Error at index 84: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 85: MaximumNumberLengthN
+✅ Saved problem 86: MinSumProductArray
+✅ Saved problem 87: CONTEST_002 : Bài 3
+✅ Saved problem 88: CONTEST_002 : Bài 2
+✅ Saved problem 89: CONTEST_002 : Bài 1
+✅ Saved problem 90: CONTEST_001 : Bài 1
+✅ Saved problem 91: CONTEST_001 : Bài 4
+✅ Saved problem 92: CONTEST_001 : Bài 3
+✅ Saved problem 93: CONTEST_001 : Bài 2
+✅ Saved problem 94: CONTEST_002 : Bài 4
+❌ Error at index 95: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+❌ Error at index 96: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 97: CONTEST_002 : Bài 5
+✅ Saved problem 98: KTLT_027 : Union2SortedArrray (Tag : 2 con trỏ)
+✅ Saved problem 99: KTLT_026 : Số lượng phân đoạn chênh lệch nhỏ. (Tag : 2 con trỏ)
+✅ Saved problem 100: KTLT_025 : Số lượng phân đoạn giá trị riêng biệt. (Tag : 2 con trỏ)
+✅ Saved problem 101: KTLT_024 : Số lượng phân đoạn với tổng lớn (Tag : 2 con trỏ)
+✅ Saved problem 102: KTLT_023 : Số lượng phân đoạn với tổng nhỏ (Tag : 2 con trỏ)
+✅ Saved problem 103: KTLT_022 : Phân đoạn với tổng lớn (Tag : 2 con trỏ)
+✅ Saved problem 104: KTLT_021 : Phân đoạn với tổng nhỏ (Tag : 2 con trỏ)
+✅ Saved problem 105: KTLT_020 : Mê cung (Tag : BFS (Loang)
+✅ Saved problem 106: KTLT_019 : Cộng trừ nhân chia (Tag : Case work)
+✅ Saved problem 107: BITWISE OPERATIONS
+✅ Saved problem 108: EDPC_Job (Tag : dp)
+✅ Saved problem 109: EDPC_Robot (Tag : dp)
+✅ Saved problem 110: EDPC_Coin row (Tag : dp)
+✅ Saved problem 111: EDPC_Dice Combinations (Tag : dp)
+✅ Saved problem 112: EDPC_Fibonacci 2 (Tag : divide and conquer, nhân ma trận)
+✅ Saved problem 113: EDPC_Fibonacci 1 (Tag : dp)
+✅ Saved problem 114: EDPC_Knapsack2 (Tag : dp)
+✅ Saved problem 115: EDPC_Knapsack1 (Tag : dp)
+✅ Saved problem 116: EDPC_Vacation (Tag : dp)
+✅ Saved problem 117: EDPC_Frog2 (Tag : dp)
+✅ Saved problem 118: EDPC_Frog1 (Tag : dp)
+✅ Saved problem 119: KTLT_018 - Đóng gói hình chữ nhật
+✅ Saved problem 120: KTLT_017 - Chuỗi con chung dài nhất
+✅ Saved problem 121: KTLT_016 - Dãy con tăng dài nhất(Bản khó)
+✅ Saved problem 122: KTLT_015 - Dãy con tăng dài nhất
+✅ Saved problem 123: KTLT_014 - Đổi tiền
+✅ Saved problem 124: Divide_and_Conquer 001 : Đếm nghịch thế
+✅ Saved problem 125: KTLT_013 - Một hàm đệ quy khác
+✅ Saved problem 126: KTLT_012 - Cân tạ
+✅ Saved problem 127: KTLT_011 - Đếm chuỗi con
+✅ Saved problem 128: KTLT_010 - Chia táo
+✅ Saved problem 129: KTLT_009 - Lễ hội phim
+✅ Saved problem 130: KTLT_008 - Giờ cao điểm
+✅ Saved problem 131: KTLT_007 - Vé xem hoà nhạc
+✅ Saved problem 132: KTLT_006 - Sang sông
+✅ Saved problem 133: KTLT_005 - Căn hộ
+✅ Saved problem 134: KTLT_004 - Số riêng biệt
+✅ Saved problem 135: KTLT_003 - Mảng con có tổng lớn nhất
+✅ Saved problem 136: KTLT_002 - Số nhỏ nhất
+✅ Saved problem 137: KTLT_001 - Mua sách
+❌ Error at index 138: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 139: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 140: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 141: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 142: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 143: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 144: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 145: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 146: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 147: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 148: Chương 1 - Bài 16 - MATHANG
+❌ Error at index 149: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 150: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 151: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 152: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 153: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 154: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 155: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 156: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 157: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 158: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 159: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 160: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 161: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 162: Chương 1 - Bài 3 - THOIGIAN
+✅ Saved problem 163: Chương 1 - Bài 2 - PHANSO
+✅ Saved problem 164: Chương 1 - Bài 1 - HOCSINH
+✅ Saved problem 165: Chương 03 - Bài 12 - Sum(Sum(n)) , n < 10^10
+✅ Saved problem 166: Chương 03 - Bài 11 - Product2BigNum
+✅ Saved problem 167: Chương 03 - Bài 10 - CountCharTypes
+✅ Saved problem 168: Chương 03 - Bài 09 - SortAndInsertArray
+✅ Saved problem 169: Chương 03 - Bài 08 - Sum(1/n) > A
+✅ Saved problem 170: Chương 03 - Bài 07 - Fibonacci(n)
+✅ Saved problem 171: Chương 03 - Bài 06 - Sum(x^n/n!)
+✅ Saved problem 172: Chương 03 - Bài 05 - Sum(1/n!)
+✅ Saved problem 173: Chương 03 - Bài 04 - Sum(n!)
+✅ Saved problem 174: Chương 03 - Bài 03 - Sum(1/Sum(n))
+✅ Saved problem 175: Chương 03 - Bài 02 - Sum(Sum(n)) , n < 10^6
+✅ Saved problem 176: Chương 03 - Bài 01 - XMuP
+✅ Saved problem 177: Chương 02 - Bài 12 - Minesweeper
+✅ Saved problem 178: Chương 02 - Bài 11 - SumDiffBigNum
+✅ Saved problem 179: Chương 02 - Bài 10 - IsValidDate
+✅ Saved problem 180: Chương 02 - Bài 09 - Decimal2BinaryOctalHexa
+✅ Saved problem 181: Chương 02 - Bài 08 - MinConvex
+✅ Saved problem 182: Chương 02 - Bài 07 - StringNormalization
+✅ Saved problem 183: Chương 02 - Bài 06 - Merge2Array
+✅ Saved problem 184: Chương 02 - Bài 05 - 1DArrayTo2DArray
+✅ Saved problem 185: Chương 02 - Bài 04 - 2DArrayTo1DArray
+✅ Saved problem 186: Chương 02 - Bài 03 - Insert_Delete_Update_Search_Array
+✅ Saved problem 187: Chương 02 - Bài 02 - BinarySearch
+✅ Saved problem 188: Chương 02 - Bài 01 - FindXSentinel
+✅ Saved problem 189: Bai4_ChuoiConChung
+✅ Saved problem 190: Bai2_TongPSToiGian
+✅ Saved problem 191: BAI4_MINE
+✅ Saved problem 192: BAI3_DAYCON
+✅ Saved problem 193: BAI2_TimViTriPSGanXNhat
+✅ Saved problem 194: BAITAP_TOHOP
+❌ Error at index 195: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 196: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 197: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+❌ Error at index 198: Message: no such element: Unable to locate element: {"method":"css selector","selector":".textLayer"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 199: MAXNUMBER_HARD
+✅ Saved problem 200: 4_THOADUOC
+✅ Saved problem 201: 3_MAX
+❌ Error at index 202: Message: 
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 203: 1_FIBO
+✅ Saved problem 204: BÀI 4 KTLT - HK2 - 2018 - 2019
+✅ Saved problem 205: BÀI 3 KTLT - HK2 - 2018 - 2019
+✅ Saved problem 206: BÀI 2 KTLT - HK2 - 2018 - 2019
+✅ Saved problem 207: BÀI 1 KTLT - HK2 - 2018 - 2019
+✅ Saved problem 208: Chương 06 - Bài 15 - ChiaKeo
+✅ Saved problem 209: Chương 06 - Bài 12 - LCS(s1, s2)
+✅ Saved problem 210: Chương 06 - Bài 11 - LIS(list)
+✅ Saved problem 211: Chương 06 - Bài 10 - ReverseWords(s)
+✅ Saved problem 212: Chương 06 - Bài 05 - MatrixProduct
+✅ Saved problem 213: Chương 06 - Bài 04 - RemoveDuplicates(list)
+✅ Saved problem 214: Chương 05 - Bài 12 - AllPermutation(list)
+✅ Saved problem 215: Chương 05 - Bài 06 - F(n)
+✅ Saved problem 216: Chương 05 - Bài 05 - CountBit1(n)
+✅ Saved problem 217: Chương 05 - Bài 01 - AllToBinary(n)
+✅ Saved problem 218: Chương 04 - Bài 18 - IsValidParenthesesString
+✅ Saved problem 219: Chương 04 - Bài 15 - TSP(n)
+✅ Saved problem 220: Chương 04 - Bài 11 - AllBinaryString(n)
+✅ Saved problem 221: EMuX
+✅ Saved problem 222: Chương 04 - Bài 10 - FindMode
+✅ Saved problem 223: Chương 04 - Bài 07 - SumOfNumbersInString
+✅ Saved problem 224: Chương 04 - Bài 05 - Comb(k, n)
+✅ Saved problem 225: Chương 04 - Bài 03 - Factorial(n)
+✅ Saved problem 226: KMBQT
+✅ Saved problem 227: FIND
+✅ Saved problem 228: NOTBB
+✅ Saved problem 229: SORT
+✅ Saved problem 230: Bai3_TroiLanCanCheo
+✅ Saved problem 231: KTLT_Bai1_TuongTuEMuX
+✅ Saved problem 232: CuoiKy_CLC_KTLT_HK2_2019_Bai6
+✅ Saved problem 233: CuoiKy_CLC_KTLT_HK2_2019_Bai5_TongPSTrongMang
+✅ Saved problem 234: CuoiKy_CLC_KTLT_HK2_2019_Bai3
+✅ Saved problem 235: CuoiKy_CLC_KTLT_HK2_2019_Bai2
+✅ Saved problem 236: CuoiKy_CLC_KTLT_HK2_2019_Bai1
+✅ Saved problem 237: Bai3_DiemLomMax
+✅ Saved problem 238: MEETING
+✅ Saved problem 239: RPS
+✅ Saved problem 240: EQUATION
+✅ Saved problem 241: Bai5_Tim so nhi phan min
+✅ Saved problem 242: Bai4_DemDongTangNghiemNgat
+✅ Saved problem 243: Bai3_TimNguyenToMaxTrongChuoi
+✅ Saved problem 244: Bai2
+✅ Saved problem 245: NMLT_Bai1_NhomMau
+✅ Saved problem 246: 11_YLonHonX_GK1_14_15_7
+✅ Saved problem 247: 10_MT_Chia5Bien_CK1_12_13_5
+✅ Saved problem 248: NORMALIZATION
+✅ Saved problem 249: YENNGUA
+✅ Saved problem 250: COUNTBIT
+✅ Saved problem 251: BIRTHDAY
+✅ Saved problem 252: TRIANGLE
+✅ Saved problem 253: 8_M1C_ChuTrinh_CK1_14_15
+✅ Saved problem 254: 7_MT_MaxDongGiua_CK1_13_14
+✅ Saved problem 255: SUMSTR
+✅ Saved problem 256: BONUS50
+✅ Saved problem 257: MINMAX
+✅ Saved problem 258: BEAUTY
+✅ Saved problem 259: TONGKET
+✅ Saved problem 260: 1_XepLoai_CK1_14_15_4
+✅ Saved problem 261: 5_TongDX_GK1_16_17_35
+✅ Saved problem 262: 4_ToaDo_CK2_16_17_35
+✅ Saved problem 263: 6_M1C_DemKoSNTLonX_GK2_09_10_3
+✅ Saved problem 264: 3_M1C_DangSong_GK1_13_14_3
+✅ Saved problem 265: 2_ChuSoBnSNT_GK1_14_15_3
+✅ Saved problem 266: Tong1DenK
+✅ Saved problem 267: TBCHoanHao
+✅ Saved problem 268: MaxHoanHao
+✅ Saved problem 269: XetTamGiacTheoGoc
+✅ Saved problem 270: BCNN
+✅ Saved problem 271: SoDoiXungMax
+✅ Saved problem 272: TinhTienTaxi
+✅ Saved problem 273: ViTriNguyenToMin
+✅ Saved problem 274: ThueThuNhap
+✅ Saved problem 275: SoChinhPhuongMax
+✅ Saved problem 276: TinhTienDien
+✅ Saved problem 277: CapSoCong
+✅ Saved problem 278: MeCungKC
+❌ Error at index 279: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+❌ Error at index 280: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+❌ Error at index 281: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+❌ Error at index 282: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+❌ Error at index 283: Message: no such element: Unable to locate element: {"method":"tag name","selector":"div"}
+  (Session info: chrome=136.0.7103.59); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x560815389406 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153892fa <unknown>
+#7 0x5608153bb40e <unknown>
+#8 0x5608153e1135 <unknown>
+#9 0x5608153bb013 <unknown>
+#10 0x560815387b3b <unknown>
+#11 0x5608153887a1 <unknown>
+#12 0x560815864b9b <unknown>
+#13 0x560815868a8a <unknown>
+#14 0x56081584c912 <unknown>
+#15 0x560815869604 <unknown>
+#16 0x56081583174f <unknown>
+#17 0x56081588d678 <unknown>
+#18 0x56081588d856 <unknown>
+#19 0x56081589e666 <unknown>
+#20 0x7032d1a9caa4 <unknown>
+#21 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 284: TinhToan
+ Saved problem 285: OkViTri
+✅ Saved problem 286: KhoDoc
+✅ Saved problem 287: SumAB
+✅ Saved problem 288: BPrime
+✅ Saved problem 289: TBCSoHoanHao
+✅ Saved problem 290: TimMaxMaTranSauKhiLoaiDongK
+✅ Saved problem 291: CuoiKy2012_Bai4_DiemLoiNhoNhat
+✅ Saved problem 292: TinhTienDien
+✅ Saved problem 293: CuoiKy2012_Bai2_XoaKyTuTrongChuoi
+✅ Saved problem 294: ChinhPhuongMax
+✅ Saved problem 295: DuongDiROBOT
+✅ Saved problem 296: XuatNgayTiepTheo
+✅ Saved problem 297: DemSoNghiemCuaPT2AnSo
+✅ Saved problem 298: LONGPATH
+✅ Saved problem 299: Add2Number
+✅ Saved problem 300: TimSoAmLonNhat
+✅ Saved problem 301: NguyenToMinNhungLonHonX
+✅ Saved problem 302: UCLNPhanNguyenXY
+✅ Saved problem 303: ChuanHoaChuoi
+✅ Saved problem 304: CuoiKy2012_Bai1_TamGiacTheoCanh
+✅ Saved problem 305: DoiHe16Sang10
+✅ Saved problem 306: DemTu
+✅ Saved problem 307: Bai2_UCLNCua2PTMin
+✅ Saved problem 308: TongKyTuSo
+✅ Saved problem 309: DemNguyenTo
+✅ Saved problem 310: Chuoi
+✅ Saved problem 311: RatAttack
+✅ Saved problem 312: ReOrder
+✅ Saved problem 313: THEOVET
+✅ Saved problem 314: TongKyTuSo
+✅ Saved problem 315: ReOrder
+✅ Saved problem 316: TimXXuatHienCuoiCung
+✅ Saved problem 317: CapSo
+✅ Saved problem 318: Restore
+✅ Saved problem 319: FAX
+✅ Saved problem 320: PhuongTrinhBac2
+✅ Saved problem 321: DemNguyenTo
+✅ Saved problem 322: TBCKhongChiaHetChoX
+✅ Saved problem 323: ChenTang
+✅ Saved problem 324: Fibo
+✅ Saved problem 325: Triangle
+✅ Saved problem 326: LuckyNumber
+✅ Saved problem 327: TimMinCuaMaxDong
+❌ Error at index 328: Message: 
+Stacktrace:
+#0 0x56081589f7fa <unknown>
+#1 0x560815343e90 <unknown>
+#2 0x560815395870 <unknown>
+#3 0x560815395a61 <unknown>
+#4 0x5608153e3cb4 <unknown>
+#5 0x5608153bb26d <unknown>
+#6 0x5608153e1135 <unknown>
+#7 0x5608153bb013 <unknown>
+#8 0x560815387b3b <unknown>
+#9 0x5608153887a1 <unknown>
+#10 0x560815864b9b <unknown>
+#11 0x560815868a8a <unknown>
+#12 0x56081584c912 <unknown>
+#13 0x560815869604 <unknown>
+#14 0x56081583174f <unknown>
+#15 0x56081588d678 <unknown>
+#16 0x56081588d856 <unknown>
+#17 0x56081589e666 <unknown>
+#18 0x7032d1a9caa4 <unknown>
+#19 0x7032d1b29c3c <unknown>
+
+✅ Saved problem 329: SoNguyenToNhoNhat
+✅ Saved problem 330: Chuoi
+✅ Saved problem 331: SoHoanHaoMaxNhoHonX
+✅ Saved problem 332: Bai2_UCLNCua2PTMin
+✅ Saved problem 333: TrungBinhCong
+✅ Saved problem 334: Modulo
+✅ Saved problem 335: ChuoiDoiXung
+✅ Saved problem 336: LAMQUEN
+✅ Saved problem 337: Ant
+✅ Saved problem 338: Chen1phantuvaomang
+✅ Saved problem 339: UCLNHaiPhanTuMin
+✅ Saved problem 340: FerryLoading
+✅ Saved problem 341: CuoiKy_KTLT_HK2_2013_Bai4_Camera
+✅ Saved problem 342: SPK2012_Fax
+✅ Saved problem 343: Sudoku
+✅ Saved problem 344: CrossWord
+✅ Saved problem 345: Graph_OrderingTasks
+✅ Saved problem 346: Mang1Chieu
+✅ Saved problem 347: SoThanThien
+✅ Saved problem 348: KetBan
+✅ Saved problem 349: Bai1_TrichSoNguyenTo
+✅ Saved problem 350: NgayThangNam
+✅ Saved problem 351: Graph_0MienCoLap
+✅ Saved problem 352: Alphabet
+✅ Saved problem 353: CuoiKy_KTLT_HK2_2013_Bai2
+✅ Saved problem 354: SPK2012_TongSo
+✅ Saved problem 355: SugerPackage
+✅ Saved problem 356: Triangle
+✅ Saved problem 357: MODM
+✅ Saved problem 358: Graph_BaiCo
+✅ Saved problem 359: ChiecNonKyDieu
+✅ Saved problem 360: DP_ChoThueMay
+✅ Saved problem 361: CuoiKy_KTLT_HK2_2013_Bai1
+✅ Saved problem 362: HUGO
+✅ Saved problem 363: SoNguyen
+✅ Saved problem 364: DP_TamGiacSo
+✅ Saved problem 365: Parade
+✅ Saved problem 366: NMLT_Bai1_TangNghiemNgat
+✅ Saved problem 367: Bigmod
+✅ Saved problem 368: DP_TheCatcher
+✅ Saved problem 369: NumGame
+✅ Saved problem 370: TicTac
+✅ Saved problem 371: Graph_Highway
+✅ Saved problem 372: Levels
+✅ Saved problem 373: Bai3_BanDo
+✅ Saved problem 374: SPK2012_Daydu
+✅ Saved problem 375: Card
+✅ Saved problem 376: Bai2_ChuoiDoiXung
+✅ Saved problem 377: Jump
+✅ Saved problem 378: Mountain
+✅ Saved problem 379: SPK2012_BongRo
+✅ Saved problem 380: DP_BoTriPhongHop
+✅ Saved problem 381: CuoiKy_KTLT_HK2_2013_Bai3
+✅ Finished crawling.
